@@ -1,7 +1,8 @@
 ---
 title: 'Talibã, mulheres e o nome "Bibi": o que é fato, o que é exagero e o que é falso'
-description: 'A história de que o Talibã trocou o nome das mulheres afegãs por "Bibi" viralizou no Brasil e virou briga entre esquerda e direita. Veja o que se sabe sobre o caso de Balkh, quais alegações são falsas ou exageradas e quais restrições contra as mulheres estão documentadas, com data e fonte.'
+description: 'A história de que o Talibã trocou o nome das mulheres afegãs por "Bibi" viralizou no Brasil e virou briga entre esquerda e direita. Veja o que se sabe sobre o caso de Balkh, quais alegações são falsas ou exageradas e quais restrições contra as mulheres estão documentadas, com data e fonte. Atualizado com a volta dos nomes às receitas em Mazar-i-Sharif.'
 pubDate: 'Dec 02 2026'
+updatedDate: 'Dec 14 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-afeganistao-taliba-bibi.jpg'
 ---
@@ -12,13 +13,14 @@ A história chegou ao Brasil e virou disputa política. De um lado, posts acusan
 
 Este artigo faz essa separação. Ele **não defende o Talibã** e **não defende nenhum lado da política brasileira**. A prioridade é o que pode ser comprovado e o que as mulheres afegãs vivem de fato.
 
-**Atenção:** o caso de Balkh ainda está sendo apurado. As informações abaixo valem até 2 de dezembro de 2026.
+**Atualização em 14 de dezembro de 2026:** este artigo foi publicado em 2 de dezembro. Desde então, farmácias de Mazar-i-Sharif, capital de Balkh, disseram que os nomes das mulheres voltaram às receitas, e novas reportagens indicam que a instrução foi verbal. As informações abaixo valem até 14 de dezembro de 2026.
 
 ## Resumo rápido
 
 - **O caso "Bibi":** uma reportagem do Zan Times com o The Guardian, de 12 de novembro, relatou que fiscais do Talibã mandaram hospitais e clínicas de **uma cidade da província de Balkh** chamar as pacientes de "Bibi" em vez do nome, até nas receitas médicas.
 - **O que se confirmou:** uma ONG afegã e fontes médicas ouvidas pela Afghanistan International dizem ter visto "Bibi" no lugar do nome em receitas de alguns hospitais de Balkh. A prática não acontece em todos os hospitais.
-- **O que não se confirmou:** ninguém encontrou um **decreto escrito**. O Talibã nega a ordem, e a BBC não encontrou proibição em hospitais de Balkh, Cabul e Kunduz.
+- **O que não se confirmou:** ninguém encontrou um **decreto escrito**. O Talibã nega a ordem, e a BBC não encontrou proibição em hospitais de Balkh, Cabul e Kunduz. As reportagens mais recentes falam em **instrução verbal** de fiscais.
+- **A novidade:** em 6 e 7 de dezembro, quatro farmácias de Mazar-i-Sharif disseram à Afghanistan International que os nomes reais das mulheres **voltaram a aparecer em todas as receitas**, depois da repercussão internacional do caso.
 - **O que é falso:** que as mulheres do **país inteiro** perderam o nome, que os **documentos de identidade** passaram a trazer "Bibi" e que existe ordem oficial para chamar mulheres de **"cabra" ou "vaca"**. A própria ativista citada como fonte desmentiu essa última parte.
 - **O que é verdade e está documentado:** desde 2021, o Talibã proibiu meninas de estudar depois do 6º ano, mulheres de frequentar universidades, cursos de enfermagem e parteira, e a maioria dos empregos. Em 2026, publicou um código penal e uma lei de casamento que a ONU diz legitimar a violência doméstica e o casamento infantil.
 - **No Brasil:** o tema virou disputa entre esquerda e direita, com alegações exageradas dos dois lados.
@@ -44,16 +46,19 @@ Ou seja: apagar o nome das mulheres não é uma invenção de 2026. O que está 
 - **Até 30 de novembro:** o gabinete do governador de Balkh, o Ministério da Justiça e o Ministério da Saúde Pública do Talibã negam a ordem. A negativa do Ministério da Saúde saiu na noite do dia 30.
 - **29 e 30 de novembro:** a ONG afegã **DROPS** diz que pessoas da sua rede em Balkh viram "Bibi" no lugar do nome em receitas e anotações médicas. A BBC, por outro lado, diz não ter encontrado proibição nos hospitais que checou.
 - **1º de dezembro:** o Guardian acrescenta à reportagem detalhes sobre de onde veio a informação de Balkh, sem retirar o texto. A Afghanistan International publica que pelo menos seis fontes médicas confirmam a prática em alguns hospitais públicos e privados da província.
+- **4 de dezembro:** reportagem do Saudi Gazette traz a fala do porta-voz da Diretoria de Saúde Pública de Balkh, para quem homens e mulheres são registrados pelo nome verdadeiro em todas as unidades de saúde. À BBC, a fundadora do Zan Times, Zahra Nader, diz que as entrevistas foram feitas em maio, em Mazar-i-Sharif, que dois médicos falaram em ordem verbal do Ministério da Virtude e que a equipe não viu nenhum decreto escrito.
+- **6 e 7 de dezembro:** quatro farmácias de Mazar-i-Sharif dizem à Afghanistan International que os nomes reais das mulheres voltaram a aparecer em todas as receitas nos últimos dias. Segundo o site, a mudança veio depois da repercussão internacional, com intervenção de autoridades do Talibã.
 
 ## O que se sabe sobre Balkh até agora
 
 <div class="promessas-lista">
 <div class="promessa-card">
-<div class="promessa-bloco"><span class="promessa-rotulo">Relatos que confirmam a prática</span><p><strong>Zan Times e The Guardian:</strong> fiscais do Ministério da Virtude mandaram usar "Bibi" em hospitais e clínicas de uma cidade de Balkh, inclusive nas receitas. <strong>DROPS:</strong> pessoas da sua rede viram "Bibi" em receitas e anotações médicas. <strong>Afghanistan International:</strong> pelo menos seis fontes médicas dizem que a ordem é cumprida em alguns hospitais públicos e privados. Uma das imagens publicadas mostra uma receita com o nome "esposa do engenheiro"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">Negativas e checagens</span><p><strong>Talibã:</strong> o gabinete do governador de Balkh disse que ninguém deu essa ordem, e o Ministério da Saúde Pública chamou as reportagens de infundadas, em 30 de novembro. <strong>BBC:</strong> médicos e funcionários em Balkh, Cabul e Kunduz disseram que as mulheres continuam registradas pelo nome do documento. Um médico de um hospital público de Balkh disse que não recebeu nenhuma ordem</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">Relatos que confirmam a prática</span><p><strong>Zan Times e The Guardian:</strong> fiscais do Ministério da Virtude mandaram usar "Bibi" em hospitais e clínicas de uma cidade de Balkh, inclusive nas receitas. <strong>DROPS:</strong> pessoas da sua rede viram "Bibi" em receitas e anotações médicas. <strong>Afghanistan International:</strong> pelo menos seis fontes médicas dizem que a ordem é cumprida em alguns hospitais públicos e privados. Uma das imagens publicadas mostra uma receita com o nome "esposa do engenheiro". Em 7 de dezembro, o site acrescentou que, segundo suas fontes, fiscais do Ministério da Virtude repetiram a instrução em setembro, outubro e novembro</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">Negativas e checagens</span><p><strong>Talibã:</strong> o gabinete do governador de Balkh disse que ninguém deu essa ordem, e o Ministério da Saúde Pública chamou as reportagens de infundadas, em 30 de novembro. <strong>BBC:</strong> médicos e funcionários em Balkh, Cabul e Kunduz disseram que as mulheres continuam registradas pelo nome do documento. Um médico de um hospital público de Balkh disse que não recebeu nenhuma ordem. <strong>Saúde de Balkh:</strong> o porta-voz da diretoria provincial disse que todos os pacientes são registrados pelo nome verdadeiro. <strong>EFE:</strong> dois funcionários disseram à agência que uma autoridade local pode ter dado a instrução, mas que não é política nacional</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">O ponto em comum</span><p>Nenhum dos lados apresentou um <strong>decreto escrito</strong>. A fundadora da DROPS, Mariam Safi, disse que não existe ordem escrita e que nem as mulheres de Balkh sabem se a prática veio de uma instrução verbal, de uma reunião de médicos ou de decisões dos próprios médicos</p></div>
-<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Há relatos da prática em parte de Balkh, mas não há decreto comprovado</span></p></div>
-<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Zan Times (12 de novembro de 2026), Afghanistan International (30 de novembro e 1º de dezembro), KabulNow (1º de dezembro), BBC via Lupa Media e Chequeado (30 de novembro e 1º de dezembro), Daily Waadaa (1º de dezembro)</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">A volta dos nomes</span><p>Em 6 e 7 de dezembro, quatro farmácias de Mazar-i-Sharif disseram que os nomes reais voltaram a aparecer em todas as receitas. A Afghanistan International diz que a instrução era <strong>verbal, não escrita</strong>, e aparentemente não valia para todos os hospitais da província. Fontes médicas relatam mais pressão para não falar com a imprensa. Segundo um médico do hospital regional de Balkh, guardas armados passaram a impedir a saída dos funcionários durante o expediente</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Há relatos de instrução verbal em parte de Balkh, sem decreto escrito. Em dezembro, os nomes voltaram às receitas em Mazar-i-Sharif</span></p></div>
+<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Zan Times (12 de novembro de 2026), Afghanistan International (30 de novembro, 1º e 7 de dezembro), KabulNow (1º de dezembro), BBC via Lupa Media e Chequeado (30 de novembro e 1º de dezembro), Daily Waadaa (1º de dezembro), Saudi Gazette (4 de dezembro)</p></div>
 </div>
 </div>
 
@@ -64,7 +69,7 @@ Um detalhe ajuda a entender por que as duas versões podem coexistir: no Afegani
 <div class="promessas-lista">
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"O Talibã decretou que as mulheres de Balkh devem ser chamadas de Bibi"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Há relatos de que isso acontece em receitas de alguns hospitais de Balkh. Não foi encontrado nenhum decreto escrito, e o Talibã nega a ordem</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Há relatos de que isso aconteceu em receitas de alguns hospitais de Balkh, por instrução verbal de fiscais. Não foi encontrado nenhum decreto escrito, o Talibã nega a ordem, e em dezembro os nomes voltaram às receitas em Mazar-i-Sharif</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-parcial">Não comprovado como decreto</span></p></div>
 </div>
 
@@ -160,7 +165,7 @@ Para ouvir todos os lados, estas são as posições do próprio Talibã:
 - Em dezembro de 2021, Akhundzada publicou um decreto dizendo que **"a mulher não é uma propriedade"** e que nenhuma mulher pode ser obrigada a casar.
 - Sobre o código penal de 2026, Zabihullah Mujahid disse que ele segue a sharia e a escola hanafita, e que as pessoas devem estudá-lo em vez de criticá-lo. O Ministério da Justiça afirmou que se opor às leis é se opor à lei islâmica, o que pode levar a processo.
 - Chamou de "absurdos" os mandados do Tribunal Penal Internacional e disse que eles não mudam o compromisso do governo com a sharia.
-- Sobre o caso "Bibi", o Ministério da Saúde Pública disse que as reportagens querem enganar a opinião pública e espalhar mensagens negativas entre os afegãos que vivem fora do país.
+- Sobre o caso "Bibi", o Ministério da Saúde Pública disse que as reportagens querem enganar a opinião pública e espalhar mensagens negativas entre os afegãos que vivem fora do país. O gabinete do governador de Balkh disse que ninguém na província deu ordem para retirar o nome das mulheres, e o Ministério da Justiça disse que nenhum decreto foi emitido.
 
 Vale registrar: o Afeganistão é hoje o **único país do mundo** que proíbe sistematicamente meninas no ensino médio e mulheres na universidade, segundo a ONU Mulheres. Até agosto de 2026, só a **Rússia** reconhecia formalmente o governo do Talibã, desde julho de 2025.
 
@@ -184,15 +189,15 @@ Ou seja: houve quem defendesse o Talibã no Brasil, mas não é correto dizer qu
 ## Onde as versões não batem
 
 - **A fonte do "cabra" e "vaca":** em 26 de novembro, Laleh Osmany escreveu que apagar o nome das mulheres "é política oficial, inclusive nos registros médicos". Em 28 de novembro, esclareceu que nunca disse que o Talibã mandou chamar mulheres de "cabra" ou "vaca". Ou seja, ela mantém a denúncia sobre os nomes, mas nega a parte dos animais.
-- **Ordem verbal ou decisão dos médicos:** a DROPS diz que a prática existe, mas não sabe se veio do Talibã ou dos próprios médicos. A Afghanistan International diz que fontes médicas falam em ordem cumprida. O Talibã nega qualquer ordem.
-- **A data da ordem:** o Zan Times diz que a ordem foi dada "três meses antes" da reportagem, mas também "pouco antes do Eid al-Adha", que em 2026 foi no fim de maio, cerca de seis meses antes. As duas informações não batem.
+- **Ordem verbal ou decisão dos médicos:** a DROPS diz que a prática existe, mas não sabe se veio do Talibã ou dos próprios médicos. A Afghanistan International diz que fontes médicas falam em instrução verbal de fiscais do Ministério da Virtude. Dois funcionários ouvidos pela EFE disseram que uma autoridade local pode ter dado a instrução. O Talibã nega qualquer ordem.
+- **A data da ordem:** o Zan Times diz que a ordem foi dada "três meses antes" da reportagem, mas também "pouco antes do Eid al-Adha", que em 2026 foi no fim de maio, cerca de seis meses antes. A fundadora do site disse depois à BBC que as entrevistas foram feitas em maio, o que combina com a referência ao Eid.
 - **Os números:** checagens e reportagens usaram "mais de 100", "144" e "230" decretos. O número oficial da ONU Mulheres é "mais de 100".
 - **A checagem também erra:** a mortalidade materna "50% maior" apareceu como fato até em análises de checagem, quando é uma projeção.
 
 ## O que ainda não se sabe
 
-- Se existe uma ordem do Ministério da Virtude em Balkh, mesmo que verbal, e quem a deu.
-- Em quantos hospitais e clínicas a prática acontece e desde quando.
+- Quem deu a instrução verbal relatada em Balkh e se ela foi suspensa em todos os hospitais ou só em Mazar-i-Sharif.
+- Em quantos hospitais e clínicas a prática aconteceu e por quanto tempo.
 - Se a prática pode se espalhar para outras províncias, como teme a DROPS.
 - Qual é o texto oficial completo do código penal de 2026, que o Talibã não publicou integralmente.
 - Se o Talibã vai reabrir as escolas para meninas, como promete desde 2022.
@@ -202,6 +207,7 @@ Ou seja: houve quem defendesse o Talibã no Brasil, mas não é correto dizer qu
 - Exagerar o que o Talibã faz não ajuda as mulheres afegãs. Quando uma história falsa é desmentida, ela dá argumento para quem quer dizer que "tudo é mentira", inclusive o que é verdade.
 - Negar ou minimizar também não ajuda. A falta de um decreto escrito não apaga as restrições que estão documentadas em lei e em relatórios da ONU.
 - No Afeganistão, muitas regras nascem como ordem verbal ou costume. Por isso, a pergunta certa nem sempre é "existe decreto?", mas "isso está acontecendo com as mulheres?".
+- A volta dos nomes às receitas reforça os relatos de que a prática aconteceu em parte de Balkh, mas não muda o fato de que nenhuma ordem escrita apareceu.
 - O Talibã não é de esquerda nem de direita no sentido brasileiro. É um movimento fundamentalista religioso. Usar o sofrimento das afegãs para atacar adversários no Brasil desvia o foco de quem está sofrendo.
 
 ## Perguntas para pensar
@@ -216,6 +222,7 @@ Ou seja: houve quem defendesse o Talibã no Brasil, mas não é correto dizer qu
 - A reportagem do Zan Times com o The Guardian, de 12 de novembro de 2026, relatou ordem para usar "Bibi" no lugar do nome das mulheres em hospitais de uma cidade de Balkh.
 - Nenhum decreto escrito foi encontrado. O Talibã nega a ordem, e a BBC não encontrou proibição em Balkh, Cabul e Kunduz.
 - A ONG DROPS e fontes ouvidas pela Afghanistan International relatam a prática em parte dos hospitais de Balkh.
+- Em 6 e 7 de dezembro de 2026, farmácias de Mazar-i-Sharif disseram que os nomes reais das mulheres voltaram às receitas.
 - Laleh Osmany disse em 28 de novembro que nunca afirmou existir ordem oficial para chamar mulheres de "cabra" ou "vaca".
 - Desde 2021, meninas não podem estudar depois do 6º ano, e mulheres não podem frequentar universidades nem cursos de enfermagem e parteira.
 - O código penal de janeiro de 2026 e o Decreto 18, de maio de 2026, foram criticados pela ONU por legitimar a violência doméstica e o casamento infantil.
@@ -226,6 +233,8 @@ Ou seja: houve quem defendesse o Talibã no Brasil, mas não é correto dizer qu
 
 - Zan Times, em parceria com The Guardian, "Afghan women told to 'go home' after de facto ban on male doctors treating them" (12 de novembro de 2026)
 - Afghanistan International, sobre a DROPS (30 de novembro de 2026) e sobre as fontes médicas de Balkh (1º de dezembro de 2026)
+- Afghanistan International, "Taliban Back Down Over Erasure Of Women's Names" (7 de dezembro de 2026, republicado pela Genocide Watch)
+- Saudi Gazette, "Afghan officials reject reports of Taliban ban on women's names", com a fala de Zahra Nader à BBC (4 de dezembro de 2026)
 - KabulNow, "Taliban Reject Reports of Order to Replace Women's Names With 'Bibi' in Medical Records" (1º de dezembro de 2026)
 - Daily Waadaa, "'Bibi', 'goat' and 'cow': Separating fact from claims about naming Afghan women" (1º de dezembro de 2026)
 - Lupa Media, republicado por Chequeado e Efecto Cocuyo, "¿Los talibanes prohibieron los nombres de las mujeres en Afganistán?" (30 de novembro e 1º de dezembro de 2026)
