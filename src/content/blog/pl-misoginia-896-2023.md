@@ -2,6 +2,7 @@
 title: 'PL da Misoginia: o que o projeto diz de verdade e o que é boato'
 description: 'O projeto que coloca a misoginia na Lei do Racismo pode ser votado na Câmara antes do recesso. Veja o que diz o texto atual, o que mudou desde o Senado, o que cada lado defende e quais histórias que circulam são falsas ou exageradas.'
 pubDate: 'Dec 15 2026'
+updatedDate: 'Dec 16 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-pl-misoginia.jpg'
 ---
@@ -12,7 +13,7 @@ Nas redes, o assunto chega cheio de versões: que pastores seriam presos por ler
 
 Este artigo separa o que o projeto diz do que foi acrescentado no caminho. Ele **não defende a aprovação nem a rejeição** do projeto.
 
-**Atenção:** o texto ainda pode mudar no plenário. As informações abaixo valem até 15 de dezembro de 2026.
+**Atualização em 16 de dezembro de 2026:** o projeto não foi votado na terça (15). Hugo Motta tenta um acordo para votá-lo junto com a PEC da maioridade penal, e a relatora disse que deve devolver ao texto uma pena maior para quem lucra espalhando ódio contra mulheres. O texto ainda pode mudar no plenário. As informações abaixo valem até a manhã de 16 de dezembro de 2026.
 
 ## Resumo rápido
 
@@ -22,7 +23,7 @@ Este artigo separa o que o projeto diz do que foi acrescentado no caminho. Ele *
 - **As penas no texto atual:** de **1 a 3 anos** de reclusão e multa para quem praticar, induzir ou incitar misoginia. De **2 a 5 anos** quando o crime acontece em redes sociais ou outros meios de grande alcance, e também para a injúria contra uma mulher por ela ser mulher.
 - **O que é falso:** que o projeto prende pastores por ler a Bíblia e que perguntar sobre TPM vira crime. Não há prova de que empresas demitiram mulheres por causa dele.
 - **O que é debate real:** se a expressão "hostilidade degradante" é clara o bastante, e se faz sentido dar à misoginia as regras do racismo, como não ter fiança e não prescrever.
-- **Próximos passos:** o projeto tramita em urgência e precisa de maioria simples no plenário. Como o parecer muda o texto do Senado, se for aprovado assim ele volta para os senadores antes de ir à sanção.
+- **Próximos passos:** o projeto tramita em urgência e precisa de maioria simples no plenário. Hugo Motta negocia votá-lo junto com a PEC da maioridade penal. Como o parecer muda o texto do Senado, se for aprovado assim ele volta para os senadores antes de ir à sanção.
 
 ## O que diz o projeto
 
@@ -66,17 +67,19 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 - **Maio:** a Câmara cria um grupo de trabalho, coordenado por Tabata Amaral.
 - **16 de junho:** o grupo aprova o parecer da relatora.
 - **1º de julho:** o plenário da Câmara aprova a urgência do projeto, por **293 votos a 158**.
+- **7 e 14 de julho:** a votação é adiada por falta de consenso entre os líderes. Tabata Amaral disse que o PL foi a única bancada que não quis conversar sobre o projeto.
 - **2 de dezembro:** Tabata apresenta o novo parecer de plenário, com mudanças para reduzir a resistência.
 - **9 a 11 de dezembro:** a Frente Parlamentar Católica pede a retirada do projeto da pauta, e a CNBB envia carta a Hugo Motta pedindo um debate público antes da votação.
 - **10, 11 e 14 de dezembro:** o projeto entra na pauta do plenário, mas não é votado.
 - **14 de dezembro:** o líder do governo no Congresso, Randolfe Rodrigues (PT-AP), coloca o projeto entre as prioridades da semana.
-- **15 de dezembro:** a votação ainda depende de acordo entre os líderes e Hugo Motta.
+- **15 de dezembro:** Tabata Amaral diz ao SBT News que espera um texto de consenso e que o aumento de pena para quem lucra com ódio contra mulheres, retirado em versão anterior, deve voltar. À noite, segundo a Folhapress, o presidente da bancada evangélica, Gilberto Nascimento (Podemos-SP), articulava o adiamento da votação. O projeto não foi votado.
+- **16 de dezembro:** Hugo Motta tenta um acordo entre governo e oposição para votar o PL da Misoginia e a PEC da maioridade penal. A negociação parte da ideia de que, se uma das propostas for ao plenário, a outra também vai.
 
 ## O que cada lado defende
 
 **Quem defende o projeto:**
 
-- **Tabata Amaral:** diz que o texto foi refeito para dar mais segurança jurídica e que quem participa de debates ou faz críticas legítimas não será alcançado. Também disse que aceita deixar a liberdade religiosa explícita, mas não aceita uma exceção para crimes cometidos em ambiente religioso.
+- **Tabata Amaral:** diz que o texto foi refeito para dar mais segurança jurídica e que quem participa de debates ou faz críticas legítimas não será alcançado. Também disse que aceita deixar a liberdade religiosa explícita, mas não aceita uma exceção para crimes cometidos em ambiente religioso. Em 15 de dezembro, disse que o projeto não vem para criminalizar "babaquice" nem ideias ultrapassadas, e sim quem lucra espalhando ódio contra mulheres.
 - **Governo:** a ministra das Mulheres, Márcia Lopes, disse que Lula pediu pessoalmente a Hugo Motta a aprovação do projeto.
 - **Ministério Público Federal:** uma nota técnica da Procuradoria Federal dos Direitos do Cidadão apoia o projeto e diz que a proteção atual não tem impedido a violência de chegar ao desfecho fatal.
 - **O argumento dos números:** em 2025, o Brasil registrou **1.571 feminicídios**, o maior número desde que o crime passou a existir na lei, em 2015, segundo o Fórum Brasileiro de Segurança Pública. Isso aconteceu no mesmo ano em que as mortes violentas em geral caíram ao menor nível em 13 anos.
@@ -84,7 +87,7 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 **Quem é contra ou pede mudanças:**
 
 - **Frente Parlamentar Católica**, presidida por Luiz Gastão (PSD-CE): pede a retirada do projeto da pauta, por medo de que pregações e ensinamentos sobre casamento e família virem alvo de processo. Diz repudiar a violência contra mulheres e defende fortalecer as leis que já existem.
-- **Frente Parlamentar Evangélica**, com a presidente eleita Greyce Elias (PL-MG): diz que o texto é subjetivo e gera insegurança jurídica. Em agosto, a frente defendia uma lei própria para a misoginia, fora da Lei do Racismo.
+- **Frente Parlamentar Evangélica**, presidida por Gilberto Nascimento (Podemos-SP), que articula o adiamento da votação: a presidente eleita da frente, Greyce Elias (PL-MG), diz que o texto é subjetivo e gera insegurança jurídica. Em agosto, a frente defendia uma lei própria para a misoginia, fora da Lei do Racismo.
 - **CNBB:** reafirma o compromisso com a dignidade das mulheres, mas diz que a definição de misoginia merece um exame mais cuidadoso e pede debate com especialistas e entidades religiosas.
 - **Deputadas de oposição:** Julia Zanatta (PL-SC) alertou para riscos à liberdade de expressão e religiosa. Adriana Ventura (Novo-SP) disse que tornar a misoginia imprescritível é uma medida grave.
 - **Juristas e institutos:** a professora de Direito Penal da USP Janaína Paschoal diz que as condutas ligadas à misoginia já têm previsão na lei. O Instituto Isabel diz que "hostilidade degradante" não tem critério objetivo e deixaria cada juiz decidir caso a caso.
@@ -144,7 +147,8 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 
 ## O que ainda não se sabe
 
-- Se o projeto será votado antes do recesso, que começa em 23 de dezembro.
+- Se o projeto será votado antes do recesso, que começa em 23 de dezembro, e se a votação ficará ligada à da PEC da maioridade penal.
+- Se o aumento de pena para quem lucra com ódio contra mulheres realmente volta ao texto, e com qual pena.
 - Se o texto de Tabata Amaral terá votos para passar ou se sofrerá novas mudanças no plenário.
 - Como os juízes interpretariam a expressão "hostilidade degradante", caso a lei seja aprovada.
 - Se o Senado aceitará as mudanças da Câmara quando o texto voltar para lá.
@@ -192,6 +196,10 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 - ACI Digital e CNN Brasil, sobre a carta da CNBB (14 de dezembro de 2026)
 - Gazeta do Paraná, "Misoginia pode virar crime com pena de até cinco anos de prisão; entenda o que muda nas redes sociais" (14 de dezembro de 2026)
 - RT Notícia e Metrópoles, sobre a pauta da última semana (15 de dezembro de 2026)
+- SBT News, "PL da Misoginia mira influenciadores que lucram com ódio, diz relatora" (15 de dezembro de 2026)
+- ICL Notícias, com Folhapress, "Bancada evangélica tenta barrar projeto que criminaliza misoginia" (15 de dezembro de 2026)
+- Correio Braziliense, "Câmara adia votação de projeto que criminaliza a misoginia" (7 de julho de 2026), e Jornal de Brasília, sobre o adiamento de 14 de julho
+- Brasil em Folhas e Brasil 247, sobre a negociação de Hugo Motta para votar misoginia e maioridade penal (16 de dezembro de 2026)
 - Lupa, "PL que criminaliza misoginia vira alvo de campanha digital com fakes e apelos ao medo" e Observatório Lupa (11 de maio de 2026)
 - Lupa, "Vídeo tira de contexto PL da misoginia para sugerir perseguição religiosa" (17 de junho de 2026)
 - Boatos.org, sobre a prisão de padres e pastores (julho de 2026)
