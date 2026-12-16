@@ -1,8 +1,8 @@
 ---
 title: 'Linha do tempo: os atos de 8 de janeiro de 2023 e seus desdobramentos'
-description: 'Uma cronologia factual dos atos de 8 de janeiro de 2023 em Brasília, das investigações, da condenação de Jair Bolsonaro e aliados, da Lei da Dosimetria, suspensa pelo STF, e do julgamento marcado para dezembro de 2026.'
+description: 'Uma cronologia factual dos atos de 8 de janeiro de 2023 em Brasília, das investigações, da condenação de Jair Bolsonaro e aliados, da Lei da Dosimetria e do julgamento em que o STF validou a lei, em dezembro de 2026.'
 pubDate: 'Sep 23 2026'
-updatedDate: 'Nov 22 2026'
+updatedDate: 'Dec 16 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-linha-do-tempo-8-de-janeiro.jpg'
 ---
@@ -15,7 +15,7 @@ Poucos eventos recentes geram tanta discussão quanto o 8 de janeiro de 2023. Po
 - **Os participantes:** até abril de 2026, segundo o STF, **1.402 pessoas** tinham sido condenadas, somando penas de prisão, penas alternativas e acordos de não persecução penal.
 - **A "trama golpista":** em setembro de 2025, a Primeira Turma do STF condenou Jair Bolsonaro a **27 anos e 3 meses** de prisão. A condenação transitou em julgado em novembro de 2025.
 - **Onde está Bolsonaro:** depois de cumprir pena numa unidade da Polícia Militar no Complexo da Papuda, ele está em **prisão domiciliar humanitária** desde março de 2026, decisão mantida em julho.
-- **Lei da Dosimetria:** promulgada em maio de 2026 depois da derrubada do veto de Lula, permite reduzir penas. Foi **suspensa** pelo ministro Alexandre de Moraes no dia seguinte, e o STF marcou o julgamento da validade da lei para **dezembro de 2026**.
+- **Lei da Dosimetria:** promulgada em maio de 2026 depois da derrubada do veto de Lula, permite reduzir penas. Ficou suspensa por decisão do ministro Alexandre de Moraes até o julgamento. Em **15 de dezembro de 2026**, o STF **validou a lei**. A redução **não é automática**: cada condenado precisa pedir o recálculo da pena.
 - **Anistia:** não foi aprovada pelo Congresso.
 
 ## Antes do 8 de janeiro (outubro a dezembro de 2022)
@@ -79,23 +79,24 @@ Bolsonaro também está **inelegível até 2030**, por uma decisão separada do 
 
 ## A Lei da Dosimetria
 
-O **PL da Dosimetria** (PL 2.162/2023) muda o Código Penal e a Lei de Execução Penal. Quando vários crimes contra o Estado democrático são cometidos num mesmo contexto, como no 8 de janeiro, o juiz deve aplicar só a pena mais grave, em vez de somar todas. O texto também prevê redução de pena para quem participou dos atos sem papel de liderança ou financiamento.
+O **PL da Dosimetria** (PL 2.162/2023) muda o Código Penal e a Lei de Execução Penal. Quando alguém é condenado por golpe de Estado e por abolição violenta do Estado democrático no mesmo contexto, o juiz aplica só a pena mais grave, aumentada de um sexto até a metade, em vez de somar as duas. O texto também reduz de um terço a dois terços a pena de quem cometeu crimes em meio a uma multidão, sem papel de liderança ou financiamento, diminui, para réus primários, de 25% para um sexto da pena o tempo mínimo para mudar de regime nesses crimes e permite abater dias de pena por trabalho ou estudo também na prisão domiciliar.
 
 - **8 de janeiro de 2026:** Lula **veta integralmente** o projeto.
 - **30 de abril de 2026:** o Congresso **derruba o veto**. Alguns trechos ficaram de fora, para não estender os benefícios a crimes da Lei Antifacção, sancionada em março.
 - **8 de maio de 2026:** o presidente do Senado, Davi Alcolumbre, promulga a **Lei 15.402/2026**. No mesmo dia, a Associação Brasileira de Imprensa e a federação PSOL-Rede apresentam ações no STF contra a lei (ADIs 7966 e 7967). Depois, PT, PCdoB e PV apresentam outra ação.
 - **9 de maio de 2026:** Moraes, relator das ações, **suspende a aplicação da lei** às execuções penais do 8 de janeiro até o plenário julgar a validade da norma, por segurança jurídica.
 - **19 de novembro de 2026:** Moraes libera as quatro ações para julgamento. Segundo reportagens, o julgamento no plenário virtual foi marcado para **4 a 15 de dezembro de 2026**.
+- **15 de dezembro de 2026:** o STF **valida a lei**. Cinco ministros acompanham integralmente o relator, Moraes, e Flávio Dino e André Mendonça acompanham com ressalvas. Luiz Fux reconhece a validade da lei, mas diverge da interpretação do relator. O presidente do STF, Edson Fachin, vota para derrubar a mudança na progressão de regime, por problemas na tramitação. Por isso, a maioria das reportagens fala em **8 votos a 2**, e alguns veículos contam 9 a 1.
 
-A redução de pena **não é automática**: mesmo que a lei seja mantida, cada condenado precisa pedir ao STF que recalcule a sua pena.
+A redução de pena **não é automática**: cada condenado precisa pedir ao STF que recalcule a sua pena, e Moraes analisa caso a caso. No voto, ele defendeu que as penas continuem somadas quando os crimes vierem de mais de uma ação. Veja o que isso pode mudar para Bolsonaro em [Lei da Dosimetria: o que o STF decidiu e o que muda para Bolsonaro](/blog/lei-da-dosimetria-stf-bolsonaro).
 
 ## E a anistia?
 
-Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os condenados pelo 8 de janeiro, incluindo, em algumas versões, o próprio Bolsonaro. A anistia é diferente da redução de pena e do indulto (que é dado pelo presidente da República). Até a data desta atualização, **nenhuma anistia foi aprovada**. A Lei da Dosimetria acabou sendo o caminho aprovado pelo Congresso.
+Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os condenados pelo 8 de janeiro, incluindo, em algumas versões, o próprio Bolsonaro. A anistia é diferente da redução de pena e do indulto (que é dado pelo presidente da República). Até a data desta atualização, **nenhuma anistia foi aprovada**. A Lei da Dosimetria acabou sendo o caminho aprovado pelo Congresso. No julgamento de dezembro, Moraes escreveu no voto que uma anistia ou um indulto para esses crimes seria inconstitucional. Fux e Mendonça discordaram desse ponto, e Mendonça lembrou que a anistia não era o assunto das ações. Parlamentares do PL dizem que vão continuar defendendo a anistia.
 
 ## Os dois lados do debate
 
-**Quem defende as condenações** argumenta que os atos foram uma tentativa concreta de impedir o funcionamento das instituições eleitas, que houve planejamento e financiamento e que as penas foram decididas pelo tribunal competente, com direito de defesa. Para esse grupo, a Lei da Dosimetria e a anistia enfraquecem a resposta a ataques contra a democracia, e o STF deve analisar se a lei foi feita para beneficiar pessoas específicas.
+**Quem defende as condenações** argumenta que os atos foram uma tentativa concreta de impedir o funcionamento das instituições eleitas, que houve planejamento e financiamento e que as penas foram decididas pelo tribunal competente, com direito de defesa. Para esse grupo, a Lei da Dosimetria e a anistia enfraquecem a resposta a ataques contra a democracia.
 
 **Quem critica as condenações** argumenta que muitos participantes receberam penas altas, de mais de uma década, sem ter papel de liderança, por crimes que exigem uso de violência ou grave ameaça. Questiona o julgamento pelo STF, e não pela primeira instância, e o fato de Moraes ser ao mesmo tempo relator e citado como alvo nos planos investigados. Para esse grupo, a Lei da Dosimetria corrige excessos e foi aprovada pelo Congresso, que tem a palavra final sobre leis penais.
 
@@ -103,20 +104,19 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 
 - **Quantos foram presos.** Os números de presos no dia 8 e no dia 9 variam entre as fontes, porque misturam detidos no local, no acampamento e os liberados depois da triagem. O número usado aqui é o de condenados, divulgado pelo próprio STF.
 - **"Bolsonaro está solto."** Não está. Ele cumpre a pena em prisão domiciliar humanitária, com monitoramento e restrições, por decisão de Moraes.
-- **"A Lei da Dosimetria já reduziu as penas."** Não reduziu. A aplicação está suspensa desde 9 de maio de 2026, e cada condenado ainda precisaria fazer o pedido individual.
+- **"A Lei da Dosimetria já reduziu as penas."** Ainda não. O STF validou a lei em 15 de dezembro de 2026, mas cada condenado precisa pedir o recálculo, e Moraes decide caso a caso.
 - **O papel do general Gonçalves Dias.** As imagens do Planalto foram interpretadas de formas opostas: como omissão, por críticos do governo, e como tentativa de conduzir os invasores para fora, segundo a defesa do general. Ele deixou o cargo em abril de 2023.
 
 ## O que ainda não se sabe
 
-- Se o STF vai manter a Lei da Dosimetria no julgamento marcado para dezembro, e com quais ajustes.
-- Quanto cada condenado, incluindo Bolsonaro, poderia ter a pena reduzida se a lei for mantida.
+- Quanto cada condenado, incluindo Bolsonaro, terá a pena reduzida, já que os pedidos serão analisados um a um.
 - Qual será a decisão sobre o pedido de revisão criminal de Bolsonaro.
 - Se o novo Congresso, a partir de 2027, vai voltar a discutir a anistia.
 
 ## Como ler
 
 - **Ao ver "condenados do 8 de janeiro",** confira se a notícia fala dos participantes dos atos ou dos réus da ação da trama golpista. São processos diferentes.
-- **Ao ver "pena reduzida",** pergunte se a decisão é sobre a Lei da Dosimetria, que está suspensa, ou sobre outra regra, como progressão de regime.
+- **Ao ver "pena reduzida",** confira se a notícia fala de um recálculo já decidido para aquele condenado ou só da validação da lei pelo STF.
 - **Ao ver "anistia",** confira se o texto fala mesmo de perdão coletivo ou da redução de penas.
 
 ## Perguntas para pensar
@@ -132,7 +132,7 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 - Até abril de 2026: 1.402 condenados pelos atos (431 com prisão, 419 com penas alternativas, 552 acordos), segundo o STF.
 - 11 de setembro de 2025: Bolsonaro condenado a 27 anos e 3 meses pela Primeira Turma do STF, por 4 a 1. Trânsito em julgado em 25 de novembro de 2025.
 - Desde 24 de março de 2026, Bolsonaro cumpre pena em prisão domiciliar humanitária, mantida em 3 de julho.
-- Lei 15.402/2026 (Dosimetria): promulgada em 8 de maio de 2026 e suspensa em 9 de maio por Moraes; julgamento no STF marcado para 4 a 15 de dezembro de 2026, segundo reportagens.
+- Lei 15.402/2026 (Dosimetria): promulgada em 8 de maio de 2026, suspensa em 9 de maio por Moraes e validada pelo STF em 15 de dezembro de 2026. A redução depende de pedido individual.
 - Bolsonaro está inelegível até 2030 por decisão do TSE de 2023.
 
 ## Fontes consultadas para este artigo
@@ -143,8 +143,9 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 - Agência Senado, "Promulgada lei que possibilita redução de penas pelo 8 de janeiro" (8 de maio de 2026)
 - Lei 15.402, de 8 de maio de 2026 (Planalto) e página do Veto 3/2026 no Congresso Nacional
 - Congresso em Foco e Correio da Manhã, sobre a liberação das ações para julgamento (19 de novembro de 2026)
+- SBT News, Correio Braziliense, Migalhas, Conjur e CNN Brasil, sobre o julgamento que validou a Lei da Dosimetria (15 e 16 de dezembro de 2026)
 - Band, Conjur, O Liberal e O Povo, sobre a condenação, os recursos e o trânsito em julgado da ação penal da trama golpista
 - Gazeta do Povo, sobre a trajetória da prisão de Bolsonaro
 - Relatório final da CPMI do 8 de janeiro (Congresso Nacional, outubro de 2023)
 
-Veja também: [Virada no segundo turno de 2026](/blog/virada-segundo-turno-2026), [Decisões monocráticas do STF](/blog/decisoes-monocraticas-stf) e [O que é foro privilegiado](/blog/foro-privilegiado).
+Veja também: [Lei da Dosimetria: o que o STF decidiu e o que muda para Bolsonaro](/blog/lei-da-dosimetria-stf-bolsonaro), [Virada no segundo turno de 2026](/blog/virada-segundo-turno-2026), [Decisões monocráticas do STF](/blog/decisoes-monocraticas-stf) e [O que é foro privilegiado](/blog/foro-privilegiado).
