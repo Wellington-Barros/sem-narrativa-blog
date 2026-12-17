@@ -1,19 +1,19 @@
 ---
 title: 'PL da Misoginia: o que o projeto diz de verdade e o que é boato'
-description: 'O projeto que coloca a misoginia na Lei do Racismo pode ser votado na Câmara antes do recesso. Veja o que diz o texto atual, o que mudou desde o Senado, o que cada lado defende e quais histórias que circulam são falsas ou exageradas.'
+description: 'O projeto que coloca a misoginia na Lei do Racismo teve a votação adiada para 2027 na Câmara. Veja o que diz o texto atual, o que mudou desde o Senado, o que cada lado defende e quais histórias que circulam são falsas ou exageradas.'
 pubDate: 'Dec 15 2026'
-updatedDate: 'Dec 16 2026'
+updatedDate: 'Dec 17 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-pl-misoginia.jpg'
 ---
 
-O **PL da Misoginia** voltou ao centro da Câmara nesta última semana de votações de 2026. O governo quer votar o projeto antes do recesso. A oposição e as frentes católica e evangélica querem tirá-lo da pauta.
+O **PL da Misoginia** esteve no centro da Câmara na última semana de votações de 2026. O governo queria votar o projeto antes do recesso. A oposição e as frentes católica e evangélica queriam tirá-lo da pauta. Em 16 de dezembro, a votação ficou para 2027.
 
 Nas redes, o assunto chega cheio de versões: que pastores seriam presos por ler a Bíblia, que perguntar sobre TPM daria cadeia, que qualquer crítica a uma mulher viraria crime. Do outro lado, aparece a ideia de que quem questiona o texto está do lado da violência contra a mulher.
 
 Este artigo separa o que o projeto diz do que foi acrescentado no caminho. Ele **não defende a aprovação nem a rejeição** do projeto.
 
-**Atualização em 16 de dezembro de 2026:** o projeto não foi votado na terça (15). Hugo Motta tenta um acordo para votá-lo junto com a PEC da maioridade penal, e a relatora disse que deve devolver ao texto uma pena maior para quem lucra espalhando ódio contra mulheres. O texto ainda pode mudar no plenário. As informações abaixo valem até a manhã de 16 de dezembro de 2026.
+**Atualização em 17 de dezembro de 2026:** a votação ficou para 2027. Em 16 de dezembro, a maioria dos líderes partidários rejeitou votar o projeto antes do recesso, e Hugo Motta adiou a análise. A PEC da maioridade penal também ficou para o ano que vem. O texto ainda pode mudar até a votação. As informações abaixo valem até 17 de dezembro de 2026.
 
 ## Resumo rápido
 
@@ -23,7 +23,7 @@ Este artigo separa o que o projeto diz do que foi acrescentado no caminho. Ele *
 - **As penas no texto atual:** de **1 a 3 anos** de reclusão e multa para quem praticar, induzir ou incitar misoginia. De **2 a 5 anos** quando o crime acontece em redes sociais ou outros meios de grande alcance, e também para a injúria contra uma mulher por ela ser mulher.
 - **O que é falso:** que o projeto prende pastores por ler a Bíblia e que perguntar sobre TPM vira crime. Não há prova de que empresas demitiram mulheres por causa dele.
 - **O que é debate real:** se a expressão "hostilidade degradante" é clara o bastante, e se faz sentido dar à misoginia as regras do racismo, como não ter fiança e não prescrever.
-- **Próximos passos:** o projeto tramita em urgência e precisa de maioria simples no plenário. Hugo Motta negocia votá-lo junto com a PEC da maioridade penal. Como o parecer muda o texto do Senado, se for aprovado assim ele volta para os senadores antes de ir à sanção.
+- **Próximos passos:** a votação ficou para 2027, sem data marcada. O projeto continua em urgência e precisa de maioria simples no plenário. Como o parecer muda o texto do Senado, se for aprovado assim ele volta para os senadores antes de ir à sanção.
 
 ## O que diz o projeto
 
@@ -73,14 +73,14 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 - **10, 11 e 14 de dezembro:** o projeto entra na pauta do plenário, mas não é votado.
 - **14 de dezembro:** o líder do governo no Congresso, Randolfe Rodrigues (PT-AP), coloca o projeto entre as prioridades da semana.
 - **15 de dezembro:** Tabata Amaral diz ao SBT News que espera um texto de consenso e que o aumento de pena para quem lucra com ódio contra mulheres, retirado em versão anterior, deve voltar. À noite, segundo a Folhapress, o presidente da bancada evangélica, Gilberto Nascimento (Podemos-SP), articulava o adiamento da votação. O projeto não foi votado.
-- **16 de dezembro:** Hugo Motta tenta um acordo entre governo e oposição para votar o PL da Misoginia e a PEC da maioridade penal. A negociação parte da ideia de que, se uma das propostas for ao plenário, a outra também vai.
+- **16 de dezembro:** Hugo Motta tenta um acordo entre governo e oposição para votar o PL da Misoginia e a PEC da maioridade penal. A negociação parte da ideia de que, se uma das propostas for ao plenário, a outra também vai. Segundo o g1, Tabata Amaral mostrou aos líderes uma versão alternativa, sem o trecho que diz que a liberdade de crença não impede a punição, mas o líder do governo, Paulo Pimenta (PT-RS), recusou a mudança. Na reunião de líderes, a maioria rejeita votar os dois temas antes do recesso, e Motta adia ambos para 2027. Ele disse que as propostas ainda dividem a Casa e que a votação vai esperar "o tempo certo".
 
 ## O que cada lado defende
 
 **Quem defende o projeto:**
 
-- **Tabata Amaral:** diz que o texto foi refeito para dar mais segurança jurídica e que quem participa de debates ou faz críticas legítimas não será alcançado. Também disse que aceita deixar a liberdade religiosa explícita, mas não aceita uma exceção para crimes cometidos em ambiente religioso. Em 15 de dezembro, disse que o projeto não vem para criminalizar "babaquice" nem ideias ultrapassadas, e sim quem lucra espalhando ódio contra mulheres.
-- **Governo:** a ministra das Mulheres, Márcia Lopes, disse que Lula pediu pessoalmente a Hugo Motta a aprovação do projeto.
+- **Tabata Amaral:** diz que o texto foi refeito para dar mais segurança jurídica e que quem participa de debates ou faz críticas legítimas não será alcançado. Também disse que aceita deixar a liberdade religiosa explícita, mas não aceita uma exceção para crimes cometidos em ambiente religioso. Em 15 de dezembro, disse que o projeto não vem para criminalizar "babaquice" nem ideias ultrapassadas, e sim quem lucra espalhando ódio contra mulheres. Depois do adiamento, disse em nota que a bancada feminina foi deixada de lado, que os direitos das mulheres viraram moeda de troca e que vai continuar a luta.
+- **Governo:** a ministra das Mulheres, Márcia Lopes, disse que Lula pediu pessoalmente a Hugo Motta a aprovação do projeto. Em 16 de dezembro, o líder do governo, Paulo Pimenta, recusou a versão alternativa de Tabata. Segundo o g1, ele disse que a mudança desfigurava o núcleo da proposta, porque fé e opinião não deveriam servir de escudo para crimes.
 - **Ministério Público Federal:** uma nota técnica da Procuradoria Federal dos Direitos do Cidadão apoia o projeto e diz que a proteção atual não tem impedido a violência de chegar ao desfecho fatal.
 - **O argumento dos números:** em 2025, o Brasil registrou **1.571 feminicídios**, o maior número desde que o crime passou a existir na lei, em 2015, segundo o Fórum Brasileiro de Segurança Pública. Isso aconteceu no mesmo ano em que as mortes violentas em geral caíram ao menor nível em 13 anos.
 
@@ -147,7 +147,8 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 
 ## O que ainda não se sabe
 
-- Se o projeto será votado antes do recesso, que começa em 23 de dezembro, e se a votação ficará ligada à da PEC da maioridade penal.
+- Quando o projeto volta à pauta em 2027, e se a votação continuará ligada à da PEC da maioridade penal.
+- Se a versão alternativa de Tabata Amaral, que não foi apresentada oficialmente, vai voltar à mesa.
 - Se o aumento de pena para quem lucra com ódio contra mulheres realmente volta ao texto, e com qual pena.
 - Se o texto de Tabata Amaral terá votos para passar ou se sofrerá novas mudanças no plenário.
 - Como os juízes interpretariam a expressão "hostilidade degradante", caso a lei seja aprovada.
@@ -173,6 +174,7 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 - O PL 896/2023, da senadora Ana Paula Lobato (PSB-MA), inclui a misoginia na Lei do Racismo.
 - O Senado aprovou o projeto em 24 de março de 2026, por 67 votos a 0.
 - Na Câmara, o projeto tramita em urgência desde 1º de julho de 2026, aprovada por 293 votos a 158.
+- Em 16 de dezembro de 2026, Hugo Motta adiou a votação no plenário para 2027, depois de a maioria dos líderes rejeitar votar o projeto antes do recesso.
 - O parecer de Tabata Amaral, de 2 de dezembro de 2026, prevê penas de 1 a 3 anos, e de 2 a 5 anos quando o crime é cometido pela internet ou em grandes meios.
 - O parecer inclui uma garantia expressa à liberdade de crença e de culto.
 - O texto não menciona a Bíblia, a TPM nem demissões.
@@ -185,6 +187,9 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 - CNN Brasil, "Senado aprova projeto que equipara misoginia ao racismo" (24 de março de 2026)
 - InfoMoney e BBC News Brasil, sobre a votação no Senado (25 de março de 2026)
 - Agência Pública, sobre a votação no Senado e os ataques nas redes (março de 2026)
+- Gazeta do Povo, "Motta adia votação do PL da Misoginia por falta de acordo entre líderes" (16 de dezembro de 2026)
+- CBN Caruaru, "Câmara deixa votação do PL da misoginia e PEC da redução da maioridade penal para 2027" (17 de dezembro de 2026)
+- SpaceMoney, com informações do g1, "Sem acordo, Câmara adia votação do projeto sobre misoginia" (17 de dezembro de 2026)
 - Agência Câmara, "Grupo de trabalho aprova relatório final sobre criminalização da misoginia" (16 de junho de 2026) e pauta do plenário (15 de dezembro de 2026)
 - CNN Brasil, "Plenário da Câmara aprova urgência do PL da Misoginia" (1º de julho de 2026)
 - Gazeta do Povo, sobre a urgência (julho de 2026) e sobre o parecer de dezembro, com a nota técnica do Instituto Isabel (9 de dezembro de 2026)
@@ -207,4 +212,4 @@ Segundo a Agência Câmara, a equiparação ao racismo torna a misoginia **inafi
 - Procuradoria Federal dos Direitos do Cidadão (MPF), nota técnica sobre o PL 896/2023 (2026)
 - Fórum Brasileiro de Segurança Pública, 20º Anuário Brasileiro de Segurança Pública, via Correio Braziliense, CNN Brasil e Band (23 de julho de 2026)
 
-Veja também: [Como nascem e se espalham as fake news políticas](/blog/fake-news-politicas) e [Redução da maioridade penal: o que diz a PEC 32/2015](/blog/reducao-maioridade-penal-pec-32-2015), o outro tema que disputa a pauta da Câmara nesta semana.
+Veja também: [Como nascem e se espalham as fake news políticas](/blog/fake-news-politicas) e [Redução da maioridade penal: o que diz a PEC 32/2015](/blog/reducao-maioridade-penal-pec-32-2015), que também ficou para 2027.

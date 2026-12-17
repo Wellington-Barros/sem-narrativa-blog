@@ -1,15 +1,17 @@
 ---
 title: 'Redução da maioridade penal: o que a PEC 32/2015 propõe, como é a regra hoje e o que dizem os dois lados'
-description: 'A comissão especial da Câmara aprovou em 8 de dezembro, por 22 votos a 7, a PEC que reduz a maioridade penal de 18 para 16 anos para todos os crimes. Veja o que diz o texto aprovado, como é a regra hoje, o que cada lado defende, o que mostram as pesquisas e o que falta para a mudança valer.'
+description: 'A comissão especial da Câmara aprovou em 8 de dezembro, por 22 votos a 7, a PEC que reduz a maioridade penal de 18 para 16 anos para todos os crimes, mas a votação no plenário ficou para 2027. Veja o que diz o texto aprovado, como é a regra hoje, o que cada lado defende, o que mostram as pesquisas e o que falta para a mudança valer.'
 pubDate: 'Nov 30 2026'
-updatedDate: 'Dec 11 2026'
+updatedDate: 'Dec 17 2026'
 category: 'Como Funciona'
 heroImage: '../../assets/capa-reducao-maioridade-penal.jpg'
 ---
 
-A redução da maioridade penal de 18 para 16 anos deu mais um passo no Congresso. Em **8 de dezembro**, a comissão especial da Câmara que analisa a **PEC 32/2015** aprovou, por **22 votos a 7**, o parecer do relator, deputado **Mendonça Filho (PL-PE)**. O texto vale para **todos os crimes** e agora depende do **plenário da Câmara**.
+A redução da maioridade penal de 18 para 16 anos deu mais um passo no Congresso. Em **8 de dezembro**, a comissão especial da Câmara que analisa a **PEC 32/2015** aprovou, por **22 votos a 7**, o parecer do relator, deputado **Mendonça Filho (PL-PE)**. O texto vale para **todos os crimes** e agora depende do **plenário da Câmara**, onde a votação ficou para **2027**.
 
 O tema é antigo, divide opiniões e mexe com quem tem filhos, com quem já foi vítima de violência e com quem trabalha no sistema de justiça. Este artigo explica **como é a regra hoje**, **o que a PEC propõe**, **o que cada lado defende** e **o que ainda falta acontecer**. Ele **não defende nem critica a proposta** e **não recomenda voto**.
+
+**Atualização em 17 de dezembro de 2026:** a votação no plenário ficou para 2027. Em 16 de dezembro, a maioria dos líderes partidários rejeitou votar a PEC antes do recesso, e Hugo Motta adiou a análise, junto com a do PL da Misoginia.
 
 **Atualização em 11 de dezembro de 2026:** este artigo foi publicado em 30 de novembro, antes da votação na comissão. Ele foi atualizado com o texto aprovado, o resultado da votação e os próximos passos. **A maioridade penal continua sendo de 18 anos** até a PEC passar pela Câmara e pelo Senado e ser regulamentada por lei.
 
@@ -22,7 +24,7 @@ O tema é antigo, divide opiniões e mexe com quem tem filhos, com quem já foi 
 - **O que o governo defende:** o Ministério da Justiça defendeu na Câmara a redução **só para crimes hediondos**. Em outubro, Lula disse ser favorável à redução para 16 anos nesses casos. Na comissão, o governo orientou voto **contra** o texto aprovado.
 - **Quem é contra:** a associação de juízes da infância, o MPF e parte dos deputados dizem que a mudança pode aumentar o recrutamento de jovens por facções e que a idade de 18 anos não poderia ser mudada por ser **cláusula pétrea**.
 - **As pesquisas:** o Datafolha de outubro de 2026 mostrou **80%** de apoio à redução, perto do menor nível da série iniciada em 2003.
-- **Próximos passos:** a inclusão da PEC na pauta do plenário deve ser discutida na reunião de líderes de **15 de dezembro**. Ela precisa de **308 votos** em dois turnos na Câmara e de **49 votos** em dois turnos no Senado.
+- **Próximos passos:** em **16 de dezembro**, Hugo Motta deixou a votação no plenário para **2027**, sem data marcada. A PEC precisa de **308 votos** em dois turnos na Câmara e de **49 votos** em dois turnos no Senado.
 
 ## Como é a regra hoje
 
@@ -57,8 +59,8 @@ A **internação** é a medida mais dura e só pode ser aplicada em três situa�
 <div class="promessa-bloco"><span class="promessa-rotulo">Como saiu da CCJ</span><p>O relator na CCJ, deputado Coronel Assis (PL-MT), retirou as mudanças na área civil. O texto passou a tratar só da responsabilidade criminal a partir dos 16 anos</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Propostas que tramitam junto</span><p><strong>PEC 8/2026:</strong> redução só em casos excepcionais, como crimes hediondos e de extrema crueldade contra pessoas e animais. <strong>PEC 9/2026:</strong> redução para 16 anos em todos os crimes, e responsabilidade criminal a partir dos 12 anos para crimes com violência, grave ameaça, hediondos e contra a vida</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Texto aprovado na comissão</span><p>Substitutivo de Mendonça Filho, que reúne a PEC 32/2015 e as PECs 8/2026 e 9/2026. Reduz a maioridade penal para 16 anos em todos os crimes, com regras diferentes para jovens de 16 e 17 anos. Menores de 16 continuam no ECA</p></div>
-<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Aprovada na comissão especial em 8 de dezembro. Aguarda o plenário da Câmara</span></p></div>
-<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Ficha de tramitação da Câmara, Money Times (10 de junho de 2026), Congresso em Foco e Agência Brasil (8 de dezembro de 2026)</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Aprovada na comissão especial em 8 de dezembro. A votação no plenário ficou para 2027</span></p></div>
+<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Ficha de tramitação da Câmara, Money Times (10 de junho de 2026), Congresso em Foco e Agência Brasil (8 de dezembro de 2026), Gazeta do Povo e CBN Caruaru (16 e 17 de dezembro de 2026)</p></div>
 </div>
 </div>
 
@@ -75,6 +77,8 @@ A **internação** é a medida mais dura e só pode ser aplicada em três situa�
 - **2 de dezembro de 2026:** Mendonça Filho apresentou o parecer na comissão especial. Um pedido de vista coletivo adiou a votação.
 - **8 de dezembro de 2026:** a comissão especial aprovou o parecer, por **22 votos a 7**.
 - **9 de dezembro de 2026:** a assessoria de Hugo Motta informou que a inclusão da PEC na pauta do plenário será discutida na reunião de líderes da semana seguinte. A Câmara deu prioridade ao pacote de ajuste fiscal do governo.
+- **15 de dezembro de 2026:** Motta diz que a PEC não entrou na pauta e que vai conversar individualmente com os líderes.
+- **16 de dezembro de 2026:** Motta tenta votar a PEC junto com o PL da Misoginia, como um sinal ao governo e à oposição. Na reunião de líderes, a maioria rejeita votar os dois temas antes do recesso, e a votação fica para **2027**. Segundo Motta, as duas propostas ainda dividem a Casa e não estão maduras para votação.
 
 ## O que diz o texto aprovado na comissão
 
@@ -109,7 +113,7 @@ A posição do governo mudou ao longo do ano:
 - **Outubro de 2026:** Lula disse na TV Globo ser favorável à redução para 16 anos em crimes hediondos, falando "como cidadão". Ele criticou a proposta de 14 anos.
 - **10 de novembro de 2026:** na comissão especial, representantes do Ministério da Justiça defenderam a redução **só para crimes hediondos**. Segundo eles, uma mudança para todos os crimes poderia levar a encarceramento em massa e facilitar o recrutamento de jovens por facções.
 - **8 de dezembro de 2026:** na votação da comissão especial, a liderança do governo orientou voto **contra**, segundo a Band. O PT tentou, sem sucesso, um acordo para limitar a PEC. Como alternativa, o partido defende aumentar o tempo de internação no ECA.
-- **Depois da votação:** deputados do PT e o presidente do partido, Edinho Silva, combinaram pedir a Hugo Motta que deixe a PEC fora da pauta neste ano. Segundo o Correio Braziliense, integrantes do governo defendem que a discussão fique para 2027.
+- **Depois da votação:** deputados do PT e o presidente do partido, Edinho Silva, combinaram pedir a Hugo Motta que deixe a PEC fora da pauta neste ano. Segundo o Correio Braziliense, integrantes do governo defendem que a discussão fique para 2027. Em 16 de dezembro, foi o que aconteceu.
 
 O governo também defende medidas complementares, como punir adultos que recrutam menores e rever os limites de internação do ECA.
 
@@ -176,7 +180,7 @@ Esses caminhos mudam o ECA ou limitam a mudança na Constituição, sem reduzir 
 
 ## O que ainda não se sabe
 
-- Se Hugo Motta coloca a PEC na pauta do plenário antes do recesso, que começa em 23 de dezembro, ou se ela fica para 2027.
+- Quando a PEC volta à pauta do plenário em 2027, e se a votação continuará ligada à do PL da Misoginia.
 - Se a PEC terá os 308 votos necessários no plenário da Câmara, nos dois turnos.
 - Como seria, na prática, o tratamento menos severo para jovens de 16 e 17 anos. Isso ficaria para a lei de regulamentação.
 - Se haverá referendo. As reportagens sobre o texto aprovado não citam um.
@@ -208,6 +212,7 @@ Esses caminhos mudam o ECA ou limitam a mudança na Constituição, sem reduzir 
 - O número de adolescentes com restrição de liberdade caiu de 26,8 mil em 2015 para cerca de 13 mil em 2025, segundo o Sinase.
 - O Datafolha de outubro de 2026 mostrou 80% de apoio à redução. Em junho, foram 79%, o menor número da série iniciada em 2003.
 - Para mudar a Constituição, são necessários 308 votos na Câmara e 49 no Senado, em dois turnos em cada Casa.
+- Em 16 de dezembro de 2026, Hugo Motta adiou a votação no plenário para 2027.
 
 ## Fontes consultadas para este artigo
 
@@ -246,6 +251,9 @@ Esses caminhos mudam o ECA ou limitam a mudança na Constituição, sem reduzir 
 - Correio Braziliense, "PEC da Maioridade Penal pode ser votada na próxima semana" (9 de dezembro de 2026)
 - Diário do Centro do Mundo, "PT aciona Motta e tenta adiar votação da PEC da maioridade penal" (9 de dezembro de 2026)
 - Revista Oeste, sobre o calendário da Câmara antes do recesso (5 de dezembro de 2026)
+- O Tempo, sobre a declaração de Hugo Motta de que a PEC não entrou na pauta (15 de dezembro de 2026)
+- Gazeta do Povo, CBN Caruaru e Manchete Rio, sobre o adiamento para 2027 (16 e 17 de dezembro de 2026)
+- SpaceMoney, com informações do g1, sobre a avaliação de Hugo Motta (17 de dezembro de 2026)
 - NSC Total, sobre a retirada da consulta popular da PEC da Segurança (março de 2026)
 
-Veja também: [PEC da Segurança Pública aprovada: o que muda e o que ficou de fora](/blog/pec-da-seguranca-publica-o-que-muda), [Como funciona uma PEC](/blog/pec-como-funciona) e [PEC, lei, medida provisória e decreto: qual é a diferença](/blog/pec-lei-medida-provisoria-decreto-diferenca).
+Veja também: [PEC da Segurança Pública aprovada: o que muda e o que ficou de fora](/blog/pec-da-seguranca-publica-o-que-muda), [Como funciona uma PEC](/blog/pec-como-funciona), [PEC, lei, medida provisória e decreto: qual é a diferença](/blog/pec-lei-medida-provisoria-decreto-diferenca) e [PL da Misoginia: o que o projeto diz de verdade e o que é boato](/blog/pl-misoginia-896-2023), que também ficou para 2027.
