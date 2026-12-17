@@ -2,7 +2,7 @@
 title: 'Linha do tempo: os atos de 8 de janeiro de 2023 e seus desdobramentos'
 description: 'Uma cronologia factual dos atos de 8 de janeiro de 2023 em Brasília, das investigações, da condenação de Jair Bolsonaro e aliados, da Lei da Dosimetria e do julgamento em que o STF validou a lei, em dezembro de 2026.'
 pubDate: 'Sep 23 2026'
-updatedDate: 'Dec 16 2026'
+updatedDate: 'Dec 17 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-linha-do-tempo-8-de-janeiro.jpg'
 ---
@@ -87,6 +87,7 @@ O **PL da Dosimetria** (PL 2.162/2023) muda o Código Penal e a Lei de Execuçã
 - **9 de maio de 2026:** Moraes, relator das ações, **suspende a aplicação da lei** às execuções penais do 8 de janeiro até o plenário julgar a validade da norma, por segurança jurídica.
 - **19 de novembro de 2026:** Moraes libera as quatro ações para julgamento. Segundo reportagens, o julgamento no plenário virtual foi marcado para **4 a 15 de dezembro de 2026**.
 - **15 de dezembro de 2026:** o STF **valida a lei**. Cinco ministros acompanham integralmente o relator, Moraes, e Flávio Dino e André Mendonça acompanham com ressalvas. Luiz Fux reconhece a validade da lei, mas diverge da interpretação do relator. O presidente do STF, Edson Fachin, vota para derrubar a mudança na progressão de regime, por problemas na tramitação. Por isso, a maioria das reportagens fala em **8 votos a 2**, e alguns veículos contam 9 a 1.
+- **16 de dezembro de 2026:** a defesa de Bolsonaro pede a Moraes que a pena caia de 27 anos e 3 meses para **22 anos, 1 mês e 10 dias**.
 
 A redução de pena **não é automática**: cada condenado precisa pedir ao STF que recalcule a sua pena, e Moraes analisa caso a caso. No voto, ele defendeu que as penas continuem somadas quando os crimes vierem de mais de uma ação. Veja o que isso pode mudar para Bolsonaro em [Lei da Dosimetria: o que o STF decidiu e o que muda para Bolsonaro](/blog/lei-da-dosimetria-stf-bolsonaro).
 
@@ -144,6 +145,7 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 - Lei 15.402, de 8 de maio de 2026 (Planalto) e página do Veto 3/2026 no Congresso Nacional
 - Congresso em Foco e Correio da Manhã, sobre a liberação das ações para julgamento (19 de novembro de 2026)
 - SBT News, Correio Braziliense, Migalhas, Conjur e CNN Brasil, sobre o julgamento que validou a Lei da Dosimetria (15 e 16 de dezembro de 2026)
+- SBT News, sobre o pedido de recálculo da defesa de Bolsonaro (17 de dezembro de 2026)
 - Band, Conjur, O Liberal e O Povo, sobre a condenação, os recursos e o trânsito em julgado da ação penal da trama golpista
 - Gazeta do Povo, sobre a trajetória da prisão de Bolsonaro
 - Relatório final da CPMI do 8 de janeiro (Congresso Nacional, outubro de 2023)

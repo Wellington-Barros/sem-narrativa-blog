@@ -1,7 +1,7 @@
 ---
 title: 'Lei da Dosimetria: o que o STF decidiu e o que muda para Bolsonaro'
 description: 'O STF validou a lei que muda o cálculo das penas do 8 de janeiro e da trama golpista. Veja o que a lei muda, como votou cada ministro, quanto a pena de Bolsonaro pode cair e o que é verdade no que circula.'
-pubDate: 'Dec 16 2026'
+pubDate: 'Dec 17 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-lei-dosimetria.jpg'
 ---
@@ -10,7 +10,7 @@ Em **15 de dezembro de 2026**, o Supremo Tribunal Federal terminou o julgamento 
 
 Nas redes, a notícia chegou de jeitos opostos: que o STF teria aprovado uma anistia, que a pena de Bolsonaro já teria caído, que o Supremo teria proibido qualquer anistia no futuro. Este artigo separa o que foi decidido do que ainda depende de cada pedido. Ele **não defende nem ataca a lei**.
 
-**Atenção:** as informações abaixo valem até 16 de dezembro de 2026. Os pedidos de recálculo das penas ainda serão analisados.
+**Atenção:** as informações abaixo valem até 17 de dezembro de 2026. Os pedidos de recálculo das penas ainda serão analisados.
 
 ## Resumo rápido
 
@@ -18,7 +18,7 @@ Nas redes, a notícia chegou de jeitos opostos: que o STF teria aprovado uma ani
 - **O que muda:** quem foi condenado por golpe de Estado e por abolição violenta do Estado democrático no mesmo contexto deixa de ter as duas penas somadas. A lei também reduz penas de quem agiu em meio a uma multidão e acelera a mudança de regime.
 - **O julgamento:** o STF validou a lei. A maioria dos jornais fala em **8 votos a 2**.
 - **Não é automático:** cada condenado precisa pedir o recálculo, e quem decide é o ministro **Alexandre de Moraes**, caso a caso.
-- **Bolsonaro:** a pena de **27 anos e 3 meses** pode cair para cerca de **22 anos**, segundo cálculos publicados pela imprensa. Mas Moraes indicou um critério que pode limitar essa redução.
+- **Bolsonaro:** na quarta-feira (16), a defesa pediu que a pena de **27 anos e 3 meses** caia para **22 anos, 1 mês e 10 dias**. Moraes ainda vai decidir, e indicou no voto um critério que pode limitar essa redução.
 - **Não é anistia:** as condenações continuam. O que muda é o tamanho da pena e o tempo para mudar de regime.
 
 ## O que a lei muda
@@ -53,15 +53,15 @@ Bolsonaro foi condenado em setembro de 2025 pela Primeira Turma do STF. Hoje, el
 | Dano qualificado | 2 anos e 6 meses |
 | Deterioração de patrimônio tombado | 2 anos e 6 meses |
 
-**A conta que circula:** pela regra nova, a pena de abolição violenta (6 anos e 6 meses) deixaria de ser somada, e a de golpe (8 anos e 2 meses) ganharia um aumento de um sexto até a metade. Com o aumento mínimo, a pena total cairia para **22 anos, 1 mês e 10 dias**. Com o aumento máximo, ficaria em **24 anos e 10 meses**. A defesa estima que a pena pode ficar em pouco mais de **19 anos**.
+**A conta da defesa:** pela regra nova, a pena de abolição violenta (6 anos e 6 meses) deixaria de ser somada, e a de golpe (8 anos e 2 meses) ganharia um aumento de um sexto até a metade. Com o aumento mínimo, a pena total cairia para **22 anos, 1 mês e 10 dias**, e é esse o valor que a defesa pediu. Com o aumento máximo, ficaria em **24 anos e 10 meses**. Dos 22 anos pedidos, 19 anos, 7 meses e 10 dias são de reclusão e 2 anos e 6 meses são de detenção, o que pode explicar por que algumas estimativas falavam em pouco mais de 19 anos.
 
-**A mudança de regime:** pela regra antiga, ele precisaria cumprir cerca de **7 anos** em regime fechado antes de pedir para mudar de regime. Com uma pena de 22 anos e a fração de um sexto, o prazo cairia para cerca de **3 anos e 8 meses**. Moraes lembrou no voto que a progressão continua dependendo também da avaliação do comportamento do condenado e da decisão do juiz.
+**A mudança de regime:** pela regra antiga, era preciso cumprir 25% da pena para mudar de regime. A lei baixa essa fração para um sexto nos crimes de golpe e de abolição violenta, e a defesa pediu a fração menor só para esses dois crimes. Segundo O Globo, se o pedido for aceito, Bolsonaro poderia ir para o semiaberto no fim de 2028. A data é uma estimativa: Moraes lembrou no voto que a progressão continua dependendo também da avaliação do comportamento do condenado e da decisão do juiz.
 
 **O que pode limitar a redução:** Moraes defendeu que as penas continuem somadas quando os crimes vierem de mais de uma ação. Segundo a CNN Brasil, no STF há quem veja nesse critério uma forma de manter as penas de Bolsonaro, já que a condenação tratou de iniciativas golpistas em momentos diferentes do mandato.
 
 **A redução por multidão:** como foi condenado como líder da trama, Bolsonaro não deve receber esse benefício.
 
-**Os próximos passos:** a defesa, liderada pelo advogado Celso Vilardi, deve pedir o recálculo ainda nesta semana. Quem decide é Moraes, que cuida da execução da pena de Bolsonaro.
+**O pedido:** na quarta-feira (16), a defesa pediu a Moraes o recálculo da pena, uma redução de 5 anos, 1 mês e 20 dias. Também pediu a correção da guia de execução e um novo cálculo do tempo já cumprido. O advogado Paulo Cunha Bueno, que anunciou o pedido, disse que a redução não atende tudo o que a defesa quer, porque ela continua questionando a condenação. Quem decide é Moraes, que cuida da execução da pena de Bolsonaro. Até lá, a pena original continua valendo.
 
 ## E os condenados do 8 de janeiro
 
@@ -91,13 +91,13 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"A pena de Bolsonaro já caiu para 22 anos"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Ainda não caiu. O STF só decidiu que a lei vale. A defesa precisa pedir o recálculo, e Moraes vai decidir. Os 22 anos são uma estimativa da imprensa, e o próprio voto de Moraes traz um critério que pode manter a soma das penas</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Ainda não caiu. O STF decidiu que a lei vale, e a defesa pediu esse recálculo na quarta-feira (16). Agora é Moraes quem decide, e o próprio voto dele traz um critério que pode manter a soma das penas. Até a decisão, a pena continua de 27 anos e 3 meses</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-nao">Ainda não aconteceu</span></p></div>
 </div>
 
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"Bolsonaro vai poder mudar de regime já no fim de 2027"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Essa estimativa apareceu na imprensa, mas foi feita antes do voto de Moraes. Ela depende de a pena ser reduzida, da fração que for aplicada e da avaliação do juiz sobre o comportamento do condenado. Hoje, ninguém sabe a data</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Essa data apareceu na imprensa antes do voto de Moraes. Com o pedido da defesa, O Globo calcula o fim de 2028, se o pedido for aceito. Tudo depende de a pena ser reduzida, da fração aplicada e da avaliação do juiz sobre o comportamento do condenado. Hoje, ninguém sabe a data</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-parcial">Depende da decisão de Moraes</span></p></div>
 </div>
 
@@ -123,14 +123,14 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 ## Onde as versões não batem
 
 - **O placar.** A maioria das reportagens fala em 8 a 2, e alguns veículos falam em 9 a 1, por causa do voto de Fux.
-- **A nova pena de Bolsonaro.** As estimativas vão de pouco mais de 19 anos, pela conta da defesa, a 24 anos e 10 meses, com o aumento máximo. Também há quem avalie que o critério de Moraes pode manter a soma das penas.
-- **A data da mudança de regime.** As datas que circulam foram calculadas antes do voto de Moraes e mudam conforme a pena que ele fixar.
+- **A nova pena de Bolsonaro.** A defesa pede 22 anos, 1 mês e 10 dias, com o aumento mínimo. Com o aumento máximo, seriam 24 anos e 10 meses. Também há quem avalie que o critério de Moraes pode manter a soma das penas.
+- **A data da mudança de regime.** As datas vão do fim de 2027, em estimativas feitas antes do voto de Moraes, ao fim de 2028, no cálculo do O Globo com o pedido da defesa. Todas mudam conforme a pena que Moraes fixar.
 
 ## O que ainda não se sabe
 
 - Se Moraes vai considerar que os crimes de Bolsonaro vieram de uma única ação ou de várias.
 - Qual aumento ele vai aplicar à pena de golpe: um sexto, a metade ou algo entre os dois.
-- Quando a defesa vai fazer o pedido e quanto tempo a decisão vai levar.
+- Quanto tempo Moraes vai levar para decidir o pedido da defesa.
 - Se o Congresso vai revisar a lei, como pediu Flávio Dino.
 - Se o novo Congresso, a partir de 2027, vai voltar a discutir a anistia.
 
@@ -155,7 +155,7 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 - Em 15 de dezembro de 2026, o STF validou a lei. A maioria das reportagens fala em 8 votos a 2.
 - A redução não é automática: cada condenado precisa pedir o recálculo.
 - Bolsonaro foi condenado a 27 anos e 3 meses em setembro de 2025 e cumpre pena em prisão domiciliar humanitária.
-- As estimativas da nova pena de Bolsonaro vão de pouco mais de 19 anos, pela conta da defesa, a 24 anos e 10 meses.
+- Em 16 de dezembro de 2026, a defesa de Bolsonaro pediu que a pena caia para 22 anos, 1 mês e 10 dias.
 - Segundo a Asfav, até 453 condenados do 8 de janeiro podem ser beneficiados pela nova regra de progressão.
 
 ## Fontes consultadas para este artigo
@@ -168,9 +168,12 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 - Metrópoles e Revista Fórum, sobre o voto de Fux (15 de dezembro de 2026)
 - Rádio Pampa, "Supremo valida a Lei da Dosimetria; saiba o que pode mudar na pena de Bolsonaro" (16 de dezembro de 2026)
 - Manchete Rio e Agenda do Poder, sobre a estimativa de 22 anos e da progressão (16 de dezembro de 2026)
-- Diário do Centro do Mundo, sobre a faixa de 22 anos e 1 mês a 24 anos e 10 meses e a defesa de Celso Vilardi (dezembro de 2026)
+- Diário do Centro do Mundo, sobre a faixa de 22 anos e 1 mês a 24 anos e 10 meses (dezembro de 2026)
 - Vermelho, sobre a estimativa da defesa (7 de dezembro de 2026)
-- Band e Vero Notícias, sobre o pedido de redução da defesa de Bolsonaro (16 de dezembro de 2026)
+- Band e Vero Notícias, sobre a expectativa do pedido da defesa (16 de dezembro de 2026)
+- SBT News, "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos" (17 de dezembro de 2026)
+- Revista Oeste e Bahia.ba, sobre o anúncio de Paulo Cunha Bueno (17 de dezembro de 2026)
+- O Globo, "Defesa de Bolsonaro pede redução de pena no caso da trama golpista" (17 de dezembro de 2026)
 - O Povo e Metrópoles, sobre a Asfav e o levantamento de beneficiados (dezembro de 2026)
 - Nill Júnior, "PT e oposição criticam maioria no STF pela validade da Lei da Dosimetria, mas por razões distintas" (6 de dezembro de 2026)
 - SBT News, Jornal do Brasil e Diário de Pernambuco, sobre as penas de cada crime na condenação de Bolsonaro (11 de setembro de 2025)
