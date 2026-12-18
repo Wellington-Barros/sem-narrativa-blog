@@ -52,8 +52,6 @@ O caso é um dos desaparecimentos mais conhecidos do país e virou a série docu
 - **2026:** no Senado, o projeto ganha o número PL 3.543/2025 e passa por três comissões. Teve relatórios favoráveis de Izalci Lucas (PL-DF), na de Ciência e Tecnologia, de Damares Alves (Republicanos-DF), na de Direitos Humanos, e de Eduardo Girão (Novo-CE), na de Segurança Pública.
 - **15 de dezembro de 2026:** o plenário do Senado aprova o projeto em votação simbólica, e o texto vai para a sanção.
 
-**O que não conseguimos confirmar:** nas redes, circula que Vitor citou o sistema americano durante a entrevista e que Danilo disse, no ar, que levaria a sugestão ao Kim. O resumo oficial do SBT sobre o programa não menciona esse trecho. O que está confirmado é a versão do próprio Kim: a pauta chegou até ele por Danilo, depois da entrevista com a família Belfort.
-
 ## Quem fez o quê
 
 | Quem | O que fez |
