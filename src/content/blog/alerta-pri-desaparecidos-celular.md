@@ -52,6 +52,22 @@ O caso é um dos desaparecimentos mais conhecidos do país e virou a série docu
 - **2026:** no Senado, o projeto ganha o número PL 3.543/2025 e passa por três comissões. Teve relatórios favoráveis de Izalci Lucas (PL-DF), na de Ciência e Tecnologia, de Damares Alves (Republicanos-DF), na de Direitos Humanos, e de Eduardo Girão (Novo-CE), na de Segurança Pública.
 - **15 de dezembro de 2026:** o plenário do Senado aprova o projeto em votação simbólica, e o texto vai para a sanção.
 
+## O caminho do projeto na Câmara
+
+Uma ideia de 2017 só foi aprovada em 2025. O motivo está no jeito como a Câmara organiza os projetos.
+
+- **2017, a proposta original:** em 13 de dezembro de 2017, o deputado Delegado Francischini apresentou o projeto, apelidado de "Âmber Brasileiro". O texto já previa que as operadoras mandariam por SMS um alerta imediato e gratuito para os usuários da região do desaparecimento e que as redes sociais publicariam o aviso. Mas valia só para crianças e adolescentes.
+- **Parado num bloco:** quando há vários projetos sobre o mesmo assunto, a Câmara os "apensa", ou seja, junta todos a um projeto principal, e eles andam juntos. O PL 9.348/2017 foi juntado a um bloco de mais de 20 projetos sobre desaparecidos, encabeçado por um projeto de 1999, o PL 1.858/1999. Num bloco desse tamanho, nada anda rápido.
+- **2023, troca de bloco:** em 31 de janeiro de 2023, o projeto de 1999 foi arquivado no fim da legislatura. O PL 9.348/2017 passou para outro bloco, encabeçado pelo PL 1.211/2003, e continuou parado.
+- **Mais deputados com a mesma ideia:** de 2020 a 2024, projetos parecidos foram juntados ao do Francischini, de autoria de Luiz Philippe de Orleans e Bragança, Delegado Antônio Furtado, Professor Joziel, Tenente Coronel Zucco e Sonize Barbosa, entre outros.
+- **A separação:** em 2023, Luiz Philippe pediu que o projeto dele e o PL 9.348/2017 fossem separados do bloco. A Câmara separou o PL 9.348/2017 e os projetos juntados a ele, que passaram a ter caminho próprio, pelas comissões de Ciência e Tecnologia, de Família e de Constituição e Justiça.
+- **2024, o pedido de urgência:** deputados de vários partidos, entre eles líderes de bancada, apresentaram um requerimento de urgência para o projeto. Assinaram Altineu Côrtes (PL), Antonio Brito (PSD), Bibo Nunes (PL), Elmar Nascimento (União), Kim Kataguiri (União), Laura Carneiro (PSD), Mendonça Filho (União) e Rogéria Santos (Republicanos). Com urgência, o projeto pula as comissões e vai direto ao plenário.
+- **Julho de 2025, a votação:** a urgência foi aprovada por unanimidade, e o projeto entrou na pauta por acordo entre os líderes. Em 15 de julho, Kim foi designado relator em plenário, e o texto dele foi aprovado.
+
+**Por que o Kim foi o relator:** com urgência, o relator dá o parecer no plenário, no lugar das comissões, e quem o escolhe é o presidente da Câmara. Kim era o deputado empenhado no tema. Segundo ele, foram oito meses de conversa com os líderes partidários e com o presidente da Câmara até a aprovação da urgência.
+
+**O que o texto do Kim mudou:** a ideia do alerta no celular já estava no projeto de 2017. O substitutivo estendeu o alerta a idosos e pessoas com deficiência, incluiu operadoras e aplicativos nos acordos previstos na lei de busca de desaparecidos, previu o uso da localização do celular da pessoa desaparecida com ordem judicial e uma autoridade federal para coordenar os alertas, e deu o nome Alerta Pri.
+
 ## Quem fez o quê
 
 | Quem | O que fez |
@@ -59,7 +75,8 @@ O caso é um dos desaparecimentos mais conhecidos do país e virou a série docu
 | Delegado Francischini | Apresentou o projeto original na Câmara, em 2017 |
 | Vitor Belfort e família | Contaram a história de Priscila no The Noite e participaram das conversas sobre o alerta |
 | Danilo Gentili | Segundo Kim, levou a ideia até ele e o colocou em contato com a família Belfort |
-| Kim Kataguiri | Foi o relator na Câmara, reescreveu o texto e deu o nome Alerta Pri |
+| Deputados de PL, PSD, União e Republicanos | Assinaram o pedido de urgência que levou o projeto ao plenário |
+| Kim Kataguiri | Assinou o pedido de urgência, foi o relator na Câmara, reescreveu o texto e deu o nome Alerta Pri |
 | Izalci Lucas, Damares Alves e Eduardo Girão | Deram pareceres favoráveis nas comissões do Senado |
 | Presidente Lula | Vai decidir se sanciona ou veta o projeto |
 
@@ -138,6 +155,9 @@ O **Amber Alert** foi criado em **1996**, no Texas, depois do sequestro e assass
 - Senado Federal, página de tramitação do PL 3.543/2025
 - Agência Câmara, "Câmara aprova projeto que aperfeiçoa sistema de alerta sobre desaparecimento de criança, idoso ou pessoa com deficiência" (16 de julho de 2025)
 - Congresso em Foco, "Câmara aprova alerta digital em casos de crianças desaparecidas" (16 de julho de 2025)
+- Câmara dos Deputados, íntegra e fichas de tramitação do PL 9.348/2017, dos projetos apensados a ele (PL 303/2020, PL 611/2021, PL 1.337/2021, PL 24/2023, PL 4.966/2024 e outros) e do PL 5.996/2019, e página da sessão que aprovou o REQ 4.955/2024, de urgência
+- Teletime, sobre a inclusão do projeto na pauta por acordo de líderes (12 de julho de 2025)
+- Núcleo Jornalismo, "Aprovado na Câmara projeto que cria alerta por SMS e redes sociais em desaparecimentos" (24 de julho de 2025)
 - NC News e O Brasil de Cima, sobre a aprovação no Senado (16 e 17 de dezembro de 2026)
 - Kim Kataguiri, publicação na rede X sobre a aprovação do Alerta Pri (dezembro de 2026)
 - SBT, "Vitor Belfort fala sobre o desaparecimento da irmã Priscila: 'Um enterro todo dia'", sobre o The Noite de 17 de setembro de 2024
