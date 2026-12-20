@@ -1,12 +1,14 @@
 ---
-title: 'Fim da escala 6x1: o que a Emenda 141 garante, o que o STF decidiu e o que muda em 16 de dezembro'
-description: 'A Emenda Constitucional 141 acabou com a escala 6x1 e reduz a jornada de 44 para 40 horas em duas etapas. Veja o calendário, a liminar do ministro Flávio Dino que manteve 16 de dezembro e flexibilizou as folgas, o julgamento que vai recomeçar no plenário presencial do STF, as críticas dos dois lados, quem fica de fora e por que é falso o boato de que o governo recuou.'
+title: 'Fim da escala 6x1: o que a Emenda 141 garante, o que o STF decidiu e o que mudou em 16 de dezembro'
+description: 'A Emenda Constitucional 141 acabou com a escala 6x1 e reduz a jornada de 44 para 40 horas em duas etapas. Veja o calendário, o julgamento em que o STF manteve, por 8 votos a 2, o início em 16 de dezembro e as regras de transição do ministro Flávio Dino, as críticas dos dois lados, quem fica de fora e por que é falso o boato de que o governo recuou.'
 pubDate: 'Nov 01 2026'
-updatedDate: 'Nov 24 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-fim-da-escala-6x1-emenda-141.jpg'
 ---
 
+> **Atualização (20 de dezembro de 2026):** o STF terminou o julgamento. Em 10 de dezembro, Luiz Fux retirou o pedido de destaque, e o presidente do STF, Edson Fachin, marcou uma sessão virtual extraordinária para 14 e 15 de dezembro. Por **8 votos a 2**, o plenário manteve o início da nova jornada em **16 de dezembro** e confirmou as regras de transição de Flávio Dino, como os dias de até 8h24 sem hora extra. Desde 16 de dezembro, o limite é de **42 horas** semanais, com duas folgas. Veja o trecho "O julgamento final", na seção "O que o STF decidiu".
+>
 > **Atualização (24 de novembro de 2026):** na segunda (23), duas novidades. O Ministério do Trabalho **publicou a Portaria nº 2.041**, com as regras práticas das duas folgas: cada uma de 24 horas seguidas, no máximo seis dias de trabalho seguidos e, no comércio, folga no domingo pelo menos a cada três semanas. E a **Advocacia-Geral da União (AGU)** pediu ao STF que considere a liminar de Flávio Dino desnecessária depois do decreto, ou que o plenário não a confirme. O julgamento continua sem data e a liminar segue valendo. Veja as seções "A portaria do Ministério do Trabalho" e "O que o STF decidiu".
 >
 > **Atualização (19 de novembro de 2026):** o presidente Lula **assinou** o decreto que regulamenta o fim da 6x1. Ele muda o cálculo do salário-hora (divisor 210 a partir de 16 de dezembro e 200 em dezembro de 2027) e permite, por acordo coletivo, distribuir as folgas no mês. Na terça (17), o ministro Flávio Dino decidiu que o STF vai dar a **decisão final** sobre as ações, no plenário presencial, ainda sem data. A liminar continua valendo. Veja as seções "O decreto do governo" e "O que o STF decidiu".
@@ -25,10 +27,10 @@ O texto explica o que a emenda diz, quando cada regra começa a valer, quem fica
 
 - **A regra já é da Constituição:** a Emenda Constitucional 141, de 16 de outubro de 2026, veio da PEC 221/2019. Ela foi aprovada pela Câmara em maio (472 a 22 no primeiro turno e 461 a 19 no segundo) e pelo Senado em 14 de outubro (75 a 1 nos dois turnos).
 - **O que muda:** dois dias de descanso remunerado por semana, um deles preferencialmente no domingo, e jornada máxima de 40 horas semanais e 8 horas por dia, sem redução de salário.
-- **Primeira etapa, em 16 de dezembro de 2026:** o limite cai para **42 horas** e passam a valer as duas folgas. A data foi confirmada pela liminar do STF, que continua valendo.
+- **Primeira etapa, desde 16 de dezembro de 2026:** o limite caiu para **42 horas** e passaram a valer as duas folgas. A data foi confirmada pelo plenário do STF em 15 de dezembro.
 - **O decreto do governo:** assinado em 19 de novembro, ele muda o divisor do salário-hora de 220 para 210 em dezembro de 2026 e para 200 em dezembro de 2027, o que aumenta o valor da hora extra. Também permite, por acordo coletivo, distribuir as folgas no mês, com pelo menos uma por semana.
 - **A portaria do Ministério do Trabalho:** publicada em 23 de novembro, a Portaria nº 2.041 detalha as folgas. Cada uma tem 24 horas seguidas, o trabalhador não pode passar de seis dias seguidos de trabalho e, no comércio, uma das folgas tem de cair no domingo pelo menos a cada três semanas. Nos primeiros 90 dias, a fiscalização deve orientar antes de multar.
-- **O que o STF decidiu:** o ministro Flávio Dino negou o adiamento pedido pela CNC e pela CNI, permitiu jornadas de 8h24 em cinco dias sem hora extra na transição e deixou a negociação coletiva definir quando a folga é tirada, sem poder suprimi-la. A decisão é criticada por empresários, que acham pouco, e por centrais e pelo Congresso, que acham que ela foi longe demais em alguns pontos. O julgamento no plenário virtual foi interrompido por um pedido de destaque do ministro Luiz Fux e vai recomeçar no plenário presencial, ainda sem data. Em 17 de novembro, Dino decidiu que esse julgamento já será o definitivo, sobre a própria Emenda 141. Em 23 de novembro, a AGU pediu que a liminar seja considerada desnecessária depois do decreto. Até o julgamento, a liminar continua valendo.
+- **O que o STF decidiu:** em 12 de novembro, o ministro Flávio Dino negou o adiamento pedido pelas confederações empresariais, permitiu jornadas de 8h24 em cinco dias sem hora extra na transição e deixou a negociação coletiva definir quando a folga é tirada, sem poder suprimi-la. A decisão foi criticada por empresários, que acharam pouco, e por centrais e pelo Congresso, que acharam que ela foi longe demais em alguns pontos. Depois de um pedido de destaque de Luiz Fux, retirado em 10 de dezembro, o plenário julgou o mérito das ações em sessão virtual e, em 15 de dezembro, confirmou as regras de Dino por **8 votos a 2**. Fux e André Mendonça votaram pelo adiamento. Edson Fachin votou pelo início imediato, mas contra as flexibilizações.
 - **Segunda etapa, em dezembro de 2027:** um ano depois da primeira etapa, o limite chega a **40 horas**.
 - **Quem fica de fora:** servidores públicos, trabalhadores autônomos e empregados com diploma de nível superior que ganham pelo menos 2,5 vezes o teto do INSS (cerca de R$ 21,2 mil em 2026), nas condições previstas.
 - **"O governo recuou?":** a Agência Lupa e outros checadores classificaram a alegação como **falsa**. A Secom diz, em nota, que "não há nenhuma proposta que retire direitos em discussão no governo". Uma emenda promulgada não pode ser vetada nem alterada pelo presidente.
@@ -61,15 +63,15 @@ A mudança não acontece toda de uma vez. Pelo texto, são duas etapas:
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Até dezembro de 2026</span><p>Continua valendo a regra antiga: até <strong>44 horas</strong> semanais</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Dois meses após a publicação (dezembro de 2026)</span><p>Limite de <strong>42 horas</strong> semanais e <strong>duas folgas</strong> por semana, a partir de <strong>16 de dezembro</strong>, data confirmada na decisão do STF</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">Durante o ano de transição</span><p>Acordo ou convenção coletiva pode ampliar a jornada diária além de 8 horas para chegar às 42 horas em cinco dias, o que dá 8 horas e 24 minutos por dia. Pela liminar do STF, sem acordo até 15 de dezembro, a empresa também pode fazer isso, sem hora extra pelos 24 minutos</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">Durante o ano de transição</span><p>Acordo ou convenção coletiva pode ampliar a jornada diária além de 8 horas para chegar às 42 horas em cinco dias, o que dá 8 horas e 24 minutos por dia. Pela decisão do STF, sem acordo até 15 de dezembro, a empresa também pode fazer isso, sem hora extra pelos 24 minutos</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Um ano depois (dezembro de 2027)</span><p>Limite de <strong>40 horas</strong> semanais, cerca de 14 meses após a promulgação</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Contratos terceirizados com o poder público</span><p>Têm até <strong>um ano</strong> para serem aditados. Para contratos de transporte público, o STF reduziu o prazo para 180 dias</p></div>
-<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Primeira etapa começa em 16 de dezembro</span></p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Primeira etapa em vigor desde 16 de dezembro de 2026</span></p></div>
 <div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Emenda Constitucional 141/2026, Agência Brasil, Agência Senado, Agência Lupa, Contábeis</p></div>
 </div>
 </div>
 
-**Sobre a data exata da primeira etapa.** O texto oficial fala em **"2 (dois) meses após a publicação"**, e a publicação no Diário Oficial foi em 16 de outubro. Antes, algumas fontes contavam 60 dias e chegavam a 15 de dezembro. A liminar do ministro Flávio Dino resolveu a dúvida: a primeira etapa começa em **16 de dezembro de 2026**, e a segunda, em **16 de dezembro de 2027**.
+**Sobre a data exata da primeira etapa.** O texto oficial fala em **"2 (dois) meses após a publicação"**, e a publicação no Diário Oficial foi em 16 de outubro. Antes, algumas fontes contavam 60 dias e chegavam a 15 de dezembro. A liminar do ministro Flávio Dino, confirmada depois pelo plenário do STF, resolveu a dúvida: a primeira etapa começou em **16 de dezembro de 2026**, e a segunda começa em **16 de dezembro de 2027**.
 
 ## O que o STF decidiu
 
@@ -89,7 +91,7 @@ O relator, ministro **Flávio Dino**, fez uma audiência de conciliação em 10 
 <div class="promessa-bloco"><span class="promessa-rotulo">Transporte público</span><p>O prazo para adaptar contratos de transporte público caiu de um ano para <strong>180 dias</strong>. Para contratos já em vigor, o limite é 14 de abril de 2027, segundo o Diário do Transporte</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Congresso</span><p>Tem <strong>180 dias</strong> para regulamentar regimes diferenciados para certas atividades e para micro e pequenas empresas, sem mexer nas 42 horas e nas duas folgas</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Estatais</span><p>A regra especial dos empregados com diploma e salário alto passa a valer também para empresas públicas e de economia mista que atuam em concorrência</p></div>
-<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-ressalva">Liminar já vale; o julgamento recomeça no plenário presencial, sem data</span></p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-ok">Confirmada pelo plenário do STF em 15 de dezembro de 2026, por 8 votos a 2</span></p></div>
 <div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Notícias STF, O Povo (com Agência Brasil), Diário do Transporte, Diário do Centro do Mundo, O Liberal</p></div>
 </div>
 </div>
@@ -118,7 +120,22 @@ As reportagens consultadas não trazem declaração de Fux explicando o pedido.
 - **As folgas.** Para a AGU, a folga em cada semana e a média de duas folgas por semana no mês fazem parte da proteção mínima à saúde do trabalhador e só poderiam mudar por lei específica.
 - **Os 90 dias para renegociar acordos.** A AGU considera a regra desnecessária, porque a própria emenda já tira o efeito das cláusulas que contrariam a nova jornada.
 
-Ou seja, o governo concorda com a data de 16 de dezembro, que a liminar manteve, mas discorda das flexibilizações que Dino criou. As reportagens consultadas não trazem, até esta atualização, resposta da CNC, da CNI ou do ministro ao pedido da AGU.
+Ou seja, o governo concorda com a data de 16 de dezembro, que a liminar manteve, mas discorda das flexibilizações que Dino criou.
+
+### O julgamento final
+
+*Trecho acrescentado em 20 de dezembro de 2026.*
+
+- **Fux retira o destaque.** Em 10 de dezembro, Fux retirou o pedido de destaque, segundo o Congresso em Foco. Como a pauta presencial do STF estava cheia até o recesso, o presidente da Corte, Edson Fachin, convocou uma sessão virtual extraordinária, de 14 a 15 de dezembro, segundo o Mix Vale e o BRA 1. A votação recomeçou do zero.
+- **O que foi julgado.** O mérito de quatro ações, as ADIs 8041, 8042, 8051 e 8052, apresentadas por confederações empresariais (CNI, CNC e CACB), segundo o Correio Braziliense e a Agência Brasil.
+- **O resultado.** Por **8 votos a 2**, o STF manteve o início em 16 de dezembro e confirmou as regras de transição de Dino, segundo a Agência Brasil. Acompanharam o relator Alexandre de Moraes, Cármen Lúcia, Cristiano Zanin, Gilmar Mendes, Dias Toffoli e Nunes Marques.
+- **O voto de Fachin.** O presidente do STF votou pelo início imediato da nova jornada, mas contra as flexibilizações, segundo a Agência Brasil.
+- **Os votos contrários.** Luiz Fux e André Mendonça votaram pelo adiamento. Para eles, os dois meses que o Congresso deu para a negociação coletiva eram pouco tempo, segundo a Agência Brasil.
+- **O que foi confirmado.** Sem acordo coletivo, as empresas podem dividir as 42 horas em cinco dias de até **8h24**, sem pagar hora extra pelos 24 minutos, até 15 de dezembro de 2027. Acordo ou convenção coletiva pode dar prazos maiores para tirar a segunda folga, sem suprimi-la. Empresas e sindicatos têm 90 dias para renegociar acordos antigos. As informações são da TVT News, do Brasil 61 e do Conselho Federal de Farmácia.
+- **O que disse o relator.** Segundo a TVT News, Dino afirmou que dificuldades operacionais não justificam um adiamento geral e que problemas de adaptação devem ser analisados setor por setor. Segundo a Agência Brasil, ele disse que o STF não deve substituir "as instâncias ordinárias", ou seja, os outros tribunais, nas disputas de cada caso.
+- **PGR e AGU.** A Procuradoria-Geral da República, de Paulo Gonet, defendeu a validade da emenda, mas considerou insuficiente o prazo de dois meses, segundo O Liberal. A AGU, que defende o governo, era contra as flexibilizações, segundo a Agência Brasil.
+
+**A primeira etapa começou.** Desde quarta-feira, 16 de dezembro, valem o limite de 42 horas semanais e as duas folgas, sem redução de salário. O Ministério do Trabalho dá orientações pelo telefone 158 e pelos canais oficiais, segundo o NC News.
 
 ### Criticada pelos dois lados
 
@@ -176,7 +193,7 @@ O Ministério do Trabalho publicou a **Portaria nº 2.041** em edição extra do
 </div>
 </div>
 
-**Um ponto que ainda não está claro.** A portaria exige folga depois de no máximo seis dias de trabalho e média de duas folgas por semana no mês, inclusive nos acordos coletivos. A liminar de Dino, que continua valendo, suspendeu justamente essas duas travas e deixou a negociação coletiva definir prazos maiores. As reportagens consultadas não explicam qual regra prevalece se um acordo usar a flexibilização da liminar. Essa é uma das questões que o plenário do STF deve resolver. O Ministério do Trabalho também anunciou um manual de perguntas e respostas para empresas, empregados e sindicatos, segundo o Diário do Centro do Mundo.
+**Um ponto que ainda não está claro.** A portaria exige folga depois de no máximo seis dias de trabalho e média de duas folgas por semana no mês, inclusive nos acordos coletivos. A liminar de Dino, confirmada pelo plenário em 15 de dezembro, suspendeu justamente essas duas travas e deixou a negociação coletiva definir prazos maiores. As reportagens consultadas, inclusive as do julgamento final, não explicam qual regra prevalece se um acordo usar essa flexibilização. O Ministério do Trabalho também anunciou um manual de perguntas e respostas para empresas, empregados e sindicatos, segundo o Diário do Centro do Mundo.
 
 ## Quem fica de fora ou tem regra diferente
 
@@ -195,7 +212,7 @@ Aqui está a parte que mais gera confusão. Segundo a **Exame** (30 de outubro),
 <div class="promessa-bloco"><span class="promessa-rotulo">Para quem</span><p>Categorias com escalas próprias e longos períodos de folga seguidos, como <strong>petroleiros embarcados</strong>, <strong>aeroviários</strong> e <strong>caminhoneiros</strong>, e jornadas abaixo de 40 horas ou de até 5 horas diárias</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Por quê</span><p>Técnicos dizem que a exigência de média de duas folgas por semana e de pelo menos uma folga a cada sete dias pode inviabilizar escalas como as de plataformas de petróleo. Essa exigência está no próprio texto da emenda, que pede pelo menos um dia de descanso no período máximo de uma semana de trabalho, mesmo nos regimes de compensação</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Contexto</span><p>Segundo a Exame, a proposta faz parte de um acordo com o presidente do Senado, Davi Alcolumbre, para aprovar a PEC principal sem mudanças antes do segundo turno</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">Andamento</span><p>Previsão de texto pronto em <strong>3 de novembro</strong>, quando começaria a coleta de assinaturas. Até a publicação deste artigo, não encontramos o texto protocolado</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">Andamento</span><p>Previsão de texto pronto em <strong>3 de novembro</strong>, quando começaria a coleta de assinaturas. Até 20 de dezembro de 2026, não encontramos o texto protocolado</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-neutro">Em elaboração, ainda não apresentada</span></p></div>
 <div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Exame (30 de outubro de 2026), meutudo (30 de outubro de 2026), A Tarde</p></div>
 </div>
@@ -239,7 +256,8 @@ O fim da 6x1 foi aprovado com ampla maioria, mas o debate sobre os efeitos conti
 
 <div class="promessas-lista">
 <div class="promessa-card">
-<div class="promessa-bloco"><span class="promessa-rotulo">Data da primeira etapa (42 horas)</span><p>Lupa: 16 de dezembro de 2026. Agência Senado: 15 de dezembro. <strong>Resolvido:</strong> a liminar do STF confirmou 16 de dezembro</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">Data da primeira etapa (42 horas)</span><p>Lupa: 16 de dezembro de 2026. Agência Senado: 15 de dezembro. <strong>Resolvido:</strong> o STF confirmou 16 de dezembro</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">Placar final no STF</span><p>Agência Brasil e PDT: 8 a 2, com Fachin entre os votos pelo início imediato. TVT News: 7 a 3, contando Fachin entre os votos divergentes e dizendo que os três defendiam adiar para 3 de fevereiro. Segundo a Agência Brasil, Fachin votou pelo início imediato e foi contra só as flexibilizações. Ficamos com 8 a 2</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">O adiamento pedido pela CNC</span><p>Folha de Pernambuco: primeira etapa em 16 de outubro de 2027 e segunda em outubro de 2028. O Tempo: entidades do comércio pediram adiamento para dezembro de 2027. O pedido foi negado nos dois casos</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Salário dos "hipersuficientes"</span><p>Agência Brasil: R$ 21.188,87. A Tarde: R$ 21.888,88. A regra da emenda é 2,5 vezes o teto do INSS, que em 2026 dá cerca de R$ 21.188,88. O número do A Tarde não bate com a conta</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">Folgas distribuídas no mês</span><p>Migalhas e InfoMoney: a distribuição das folgas no mês é uma exceção que depende de acordo ou convenção coletiva, com pelo menos uma folga por semana. NC News: empresas que não conseguirem dar duas folgas na mesma semana podem garantir pelo menos oito no mês, sem citar o acordo coletivo. O texto do decreto no Diário Oficial é o que vale</p></div>
@@ -250,15 +268,13 @@ O fim da 6x1 foi aprovado com ampla maioria, mas o debate sobre os efeitos conti
 </div>
 </div>
 
-Nenhuma dessas divergências muda o essencial: todas as fontes concordam que a emenda foi promulgada em 16 de outubro e que a jornada cai para 42 horas em dezembro de 2026 e para 40 horas em dezembro de 2027.
+Nenhuma dessas divergências muda o essencial: todas as fontes concordam que a emenda foi promulgada em 16 de outubro, que a jornada caiu para 42 horas em 16 de dezembro de 2026 e que cai para 40 horas em dezembro de 2027.
 
 ## O que ainda não se sabe
 
-- **Quando o STF vai julgar:** o caso vai para o plenário presencial, sem data marcada. Como o julgamento será o definitivo, os ministros podem manter ou derrubar pontos da liminar e até da própria Emenda 141.
-- **Se o julgamento sai antes de 16 de dezembro:** se não sair, a primeira etapa começa com as regras da liminar.
+- **Como a mudança vai funcionar na prática:** nos primeiros 90 dias, a fiscalização deve orientar antes de multar, e as disputas de cada caso vão para os outros tribunais, não para o STF.
 - **Liminar ou portaria:** qual regra vale para um acordo coletivo que use a flexibilização das folgas permitida pela liminar, mas que a portaria proíbe.
 - **Regras para escalas muito especiais:** a primeira portaria não detalha casos como petroleiros embarcados e motoristas de ônibus e caminhão.
-- **A resposta ao pedido da AGU:** o STF ainda não decidiu se a liminar perdeu o objeto, como pede o governo.
 - **A regulamentação no Congresso:** o STF deu 180 dias para regras de micro e pequenas empresas e de atividades com escalas diferentes.
 - **O texto da PEC paralela:** quais categorias entram, o que muda para cada uma e se ela terá as assinaturas necessárias.
 - **O decreto e o projeto de lei do governo:** foram citados pela Exame, mas não encontramos os textos.
@@ -270,8 +286,8 @@ Nenhuma dessas divergências muda o essencial: todas as fontes concordam que a e
 
 - **Emenda promulgada é regra da Constituição.** Ela não depende de sanção do presidente e só muda com outra emenda.
 - **Julgamento definitivo é diferente de liminar.** A liminar é provisória. O julgamento de mérito dá a palavra final do STF sobre as ações.
-- **Destaque não derruba a liminar.** O pedido de Fux só muda onde e quando o caso é julgado. A decisão de Dino continua valendo até o plenário presencial decidir.
-- **Liminar já vale, mas é provisória.** A decisão de Dino tem efeito imediato, mas o plenário do STF pode confirmar, mudar ou derrubar pontos dela.
+- **Destaque não derruba a liminar.** O pedido de Fux só mudou onde e quando o caso seria julgado, e a decisão de Dino continuou valendo. Depois, ele retirou o pedido.
+- **Liminar vale na hora, mas é provisória.** O plenário pode confirmar, mudar ou derrubar pontos dela. No caso da 6x1, confirmou em 15 de dezembro.
 - **Flexibilizar o momento da folga não é tirar a folga.** A liminar permite negociar quando a segunda folga é tirada, mas diz que ela não pode ser suprimida.
 - **"Em discussão" não é "decidido".** A PEC paralela e as ideias de alongar a transição ainda não foram votadas, nem sequer apresentadas.
 - **Regra por setor não é o mesmo que exclusão.** Uma coisa é adaptar a forma de dar as folgas, outra é tirar o direito. As fontes falam da primeira.
@@ -292,10 +308,11 @@ Nenhuma dessas divergências muda o essencial: todas as fontes concordam que a e
 - A Emenda Constitucional 141 foi promulgada pelo Congresso em 16 de outubro de 2026 e publicada no Diário Oficial no mesmo dia, em edição extra.
 - Ela veio da PEC 221/2019 (Reginaldo Lopes, PT-MG), analisada com a PEC 8/2025 (Erika Hilton, PSOL-SP). O relator na Câmara foi Leo Prates (Republicanos-BA), e no Senado, Omar Aziz (PSD-AM).
 - A Câmara aprovou em maio de 2026, por 472 a 22 no primeiro turno e 461 a 19 no segundo. O Senado aprovou em 14 de outubro, por 75 a 1 nos dois turnos.
-- A jornada máxima cai de 44 para 42 horas em 16 de dezembro de 2026 e para 40 horas em 16 de dezembro de 2027.
+- A jornada máxima caiu de 44 para 42 horas em 16 de dezembro de 2026 e cai para 40 horas em 16 de dezembro de 2027.
 - Em 12 de novembro, o ministro Flávio Dino negou o adiamento pedido pela CNC e pela CNI nas ADIs 8041 e 8042, permitiu jornadas de 8h24 em cinco dias sem hora extra na transição, deixou a negociação coletiva definir quando a folga é tirada, deu 90 dias para renegociar acordos e 180 dias para o Congresso regulamentar casos especiais.
 - Até 14 de novembro, quatro ministros votaram para manter a liminar (Dino, Moraes, Cármen Lúcia e Gilmar Mendes). No mesmo dia, o ministro Luiz Fux pediu destaque: os votos deixam de contar, o caso vai para o plenário presencial, ainda sem data, e a liminar continua valendo.
 - Em 17 de novembro, Dino decidiu que o plenário presencial vai julgar o mérito das ações, de forma definitiva. Câmara, Senado e entidades têm 5 dias para se manifestar, e depois a AGU e a PGR têm 2 dias cada.
+- Em 10 de dezembro, Fux retirou o destaque. Em sessão virtual extraordinária, em 14 e 15 de dezembro, o STF julgou o mérito das ADIs 8041, 8042, 8051 e 8052 e confirmou, por 8 votos a 2, o início em 16 de dezembro e as regras de transição de Dino. Fux e André Mendonça votaram pelo adiamento. Fachin votou pelo início imediato, mas contra as flexibilizações.
 - Em 19 de novembro, Lula assinou o decreto que regulamenta a mudança: o divisor do salário-hora passa de 220 para 210 em 16 de dezembro de 2026 e para 200 em 16 de dezembro de 2027.
 - Empresários dizem que a decisão fez pouco. Seis centrais sindicais e as advocacias da Câmara e do Senado criticam pontos como a jornada de 8h24 sem acordo e a flexibilização das folgas.
 - Em 23 de novembro, o Ministério do Trabalho publicou a Portaria nº 2.041: folgas de 24 horas seguidas, no máximo seis dias seguidos de trabalho, folga no domingo pelo menos a cada três semanas no comércio e 90 dias de fiscalização orientadora em cada etapa.
@@ -304,7 +321,7 @@ Nenhuma dessas divergências muda o essencial: todas as fontes concordam que a e
 - Ficam de fora servidores públicos, autônomos e, nas condições previstas, empregados com diploma superior que ganham ao menos 2,5 vezes o teto do INSS.
 - Segundo o Ministério do Trabalho, cerca de 14,9 milhões de trabalhadores cumprem a escala 6x1.
 - A Agência Lupa classificou como falsa a alegação de que o governo recuou. A Secom diz que não há proposta que retire direitos em discussão.
-- Senadores preparam uma PEC paralela para categorias com escalas especiais, ainda não apresentada até a publicação deste artigo.
+- Senadores preparam uma PEC paralela para categorias com escalas especiais. Até 20 de dezembro de 2026, não encontramos o texto protocolado.
 - Confederações empresariais estimam custos altos, e o governo e as centrais defendem a mudança. Este artigo não defende nem critica a emenda e não recomenda voto.
 
 ## Fontes consultadas para este artigo
@@ -362,5 +379,14 @@ Nenhuma dessas divergências muda o essencial: todas as fontes concordam que a e
 - Brasil em Folhas, "Ministério do Trabalho regulamenta fim da escala 6x1" (23 de novembro de 2026)
 - Diário do Centro do Mundo, "Ministério do Trabalho publica primeiras regras para fim da escala 6x1" (23 de novembro de 2026)
 - meutudo, "Teto do INSS em 2026 é de R$ 8.475,55; confira faixas e alíquotas" (valor usado na conta dos 2,5 tetos)
+- Congresso em Foco, "Fux retira pedido de julgamento presencial do fim da escala 6x1 no STF" (10 de dezembro de 2026)
+- Mix Vale, "STF retoma na segunda-feira julgamento sobre o fim da escala 6×1" (11 de dezembro de 2026)
+- BRA 1, "STF mantém fim da escala 6×1 e julgamento fica 3 a 0 contra adiamento da redução da jornada" (15 de dezembro de 2026)
+- Correio Braziliense, "Escala 6x1: Corte deve definir início da nova jornada nesta terça" e "STF forma maioria para manter início da escala 5x2 nesta quarta-feira" (14 e 15 de dezembro de 2026)
+- Exame, "Fim da escala 6x1: STF forma maioria para manter redução da jornada nesta quarta" (15 de dezembro de 2026)
+- O Liberal, "STF forma maioria para escala 5x2 entrar em vigor nesta quarta-feira (16)" (15 de dezembro de 2026)
+- Brasil 61, "Escala 5x2: STF forma maioria para manter início das novas regras" (15 de dezembro de 2026), Conselho Federal de Farmácia, "Maioria do STF mantém para amanhã início da escala 5x2" (15 de dezembro de 2026), e NC News (15 de dezembro de 2026)
+- TVT News, "STF rejeita adiamento da 5x2 e jornada de 42 horas começa nesta quarta" (15 de dezembro de 2026)
+- Agência Brasil, via Sul21, "STF conclui julgamento sobre escala 5X2 com flexibilização de regra" (16 de dezembro de 2026), e PDT, "STF garante fim da escala 6×1 a partir desta quarta-feira (16)" (16 de dezembro de 2026)
 
 Veja também: [Como funciona uma PEC](/blog/pec-como-funciona), [Prospera MEI: o que muda](/blog/prospera-mei-o-que-muda) e [Fake news políticas](/blog/fake-news-politicas).

@@ -2,7 +2,7 @@
 title: 'Como funciona uma PEC (Proposta de Emenda à Constituição)'
 description: 'Entenda de forma simples o que é uma PEC, quem pode propor, quantos votos são necessários, como é o caminho na Câmara e no Senado, o que não pode ser mudado e por que mudar a Constituição é muito mais difícil do que aprovar uma lei comum. Com o exemplo da emenda que acabou com a escala 6x1.'
 pubDate: 'Sep 11 2026'
-updatedDate: 'Nov 22 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Como Funciona'
 heroImage: '../../assets/capa-pec-como-funciona.jpg'
 ---
@@ -16,7 +16,7 @@ A sigla PEC aparece em muitas das notícias mais importantes da política: a PEC
 - **Quantos votos:** **3/5** em cada Casa, em **dois turnos**: 308 de 513 deputados e 49 de 81 senadores, em cada uma das quatro votações.
 - **Sem sanção:** aprovada, a PEC é promulgada pelas Mesas da Câmara e do Senado e vira **Emenda Constitucional**. O presidente da República não pode vetar.
 - **O que não pode mudar:** as **cláusulas pétreas**: federação, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais.
-- **Exemplo recente:** a **Emenda Constitucional 141**, que acabou com a escala 6x1, seguiu esse caminho.
+- **Exemplos recentes:** a **Emenda Constitucional 141**, que acabou com a escala 6x1, e a **Emenda Constitucional 142**, que nasceu da PEC da Segurança Pública, seguiram esse caminho.
 
 ## O que é uma PEC
 
@@ -67,7 +67,9 @@ A palavra "abolir" é importante: o STF entende que esses temas podem ser ajusta
 
 A emenda que acabou com a escala 6x1 mostra o caminho na prática. Ela veio da PEC 221/2019, apresentada na Câmara. Os deputados aprovaram o texto em maio de 2026, por 472 a 22 no primeiro turno e 461 a 19 no segundo, bem acima dos 308 votos exigidos. O Senado aprovou em 14 de outubro, por 75 a 1 nos dois turnos. Dois dias depois, em 16 de outubro, o Congresso promulgou a Emenda Constitucional 141, sem sanção presidencial. Depois disso, a discussão passou para outros caminhos: a regulamentação por **decreto** do governo e o julgamento de ações no **STF**. A história completa, com as datas e as decisões, está no artigo sobre o [fim da escala 6x1](/blog/fim-da-escala-6x1-emenda-141).
 
-O exemplo mostra uma coisa importante: uma emenda promulgada ainda pode ser questionada no STF. O tribunal pode declarar inconstitucional uma emenda que viole cláusula pétrea ou que tenha sido aprovada sem respeitar o rito.
+O exemplo mostra uma coisa importante: uma emenda promulgada ainda pode ser questionada no STF. O tribunal pode declarar inconstitucional uma emenda que viole cláusula pétrea ou que tenha sido aprovada sem respeitar o rito. No caso da 6x1, o STF julgou as ações em 15 de dezembro de 2026 e manteve o calendário da emenda, por 8 votos a 2.
+
+A PEC da Segurança Pública seguiu o mesmo caminho. A Câmara aprovou o texto em março de 2026, e o Senado aprovou a mesma redação em 3 de novembro, por 73 a 0 e 75 a 0. Como não houve mudança, a proposta não voltou para os deputados. O Congresso promulgou a **Emenda Constitucional 142** em 3 de dezembro de 2026. Os detalhes estão no artigo sobre a [PEC da Segurança Pública](/blog/pec-da-seguranca-publica-o-que-muda).
 
 ## Por que tudo isso é tão difícil
 
@@ -82,13 +84,12 @@ Somando as etapas, uma PEC precisa vencer **quatro votações com maioria qualif
 ## Onde as versões não batem
 
 - **"A PEC foi aprovada."** Muitas manchetes usam a expressão depois da primeira votação na Câmara ou no Senado. A PEC só vale depois de aprovada nos dois turnos das duas Casas e promulgada.
-- **"O presidente sancionou a emenda."** Não existe sanção de emenda constitucional. Quando um presidente aparece numa cerimônia de promulgação, ele participa como convidado.
+- **"O presidente sancionou a emenda."** Não existe sanção de emenda constitucional. Quando um presidente aparece numa cerimônia de promulgação, ele participa como convidado. Na promulgação da Emenda 142, em 3 de dezembro de 2026, Lula esteve presente e assinou outro ato na mesma sessão: a medida provisória que cria o Ministério da Segurança Pública.
 
 ## O que ainda não se sabe
 
 - Se a Constituição continuará recebendo emendas no mesmo ritmo das últimas décadas.
-- Como o STF vai julgar as ações contra emendas recentes, como as que tratam da escala 6x1.
-- Quando o Congresso vai promulgar a PEC da Segurança Pública, que já foi aprovada pelas duas Casas (pelo Senado em 3 de novembro de 2026) e aguarda a sessão de promulgação.
+- Se o STF vai ser chamado a analisar pontos da Emenda 142, da segurança pública, como a suspensão dos direitos políticos de presos provisórios, que o Ministério Público Federal considera contrária à presunção de inocência.
 
 ## Como ler
 
@@ -110,7 +111,7 @@ Somando as etapas, uma PEC precisa vencer **quatro votações com maioria qualif
 - Emenda Constitucional não tem sanção nem veto; é promulgada pelas Mesas da Câmara e do Senado.
 - Cláusulas pétreas: federação; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais.
 - Não há emenda durante intervenção federal, estado de defesa ou estado de sítio.
-- A emenda que acabou com a escala 6x1 é a Emenda Constitucional 141.
+- A emenda que acabou com a escala 6x1 é a Emenda Constitucional 141. A que nasceu da PEC da Segurança Pública, promulgada em 3 de dezembro de 2026, é a Emenda Constitucional 142.
 
 ## Fontes consultadas para este artigo
 

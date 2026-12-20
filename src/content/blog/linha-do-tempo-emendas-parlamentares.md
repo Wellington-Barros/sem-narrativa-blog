@@ -2,7 +2,7 @@
 title: 'Linha do tempo: como as emendas parlamentares mudaram desde 2020'
 description: 'Do nascimento do "orçamento secreto" em 2020 até as decisões do STF que suspenderam repasses em 2024 e 2025, entenda a cronologia completa da crise institucional das emendas parlamentares.'
 pubDate: 'Oct 05 2026'
-updatedDate: 'Nov 22 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-linha-do-tempo-emendas-parlamentares.jpg'
 ---
@@ -16,6 +16,7 @@ Já explicamos [como funcionam as emendas parlamentares](/blog/emendas-parlament
 - **2024:** o ministro Flávio Dino suspende emendas até haver rastreabilidade; o Congresso aprova a Lei Complementar 210.
 - **2025:** novas regras, novos bloqueios e críticas de que a falta de transparência continua em outras modalidades.
 - **2026:** o Orçamento reserva cerca de R$ 61 bilhões em emendas, e a lei obriga o governo a pagar R$ 12,7 bilhões antes da eleição.
+- **Dezembro de 2026:** o Congresso aprova o Orçamento de 2027 com um valor recorde de R$ 68,7 bilhões em emendas. O texto vai à sanção de Lula.
 
 ## 2019 e 2020: o nascimento do "orçamento secreto"
 
@@ -57,7 +58,11 @@ Em 21 de dezembro de 2025, num domingo e antes mesmo da sanção presidencial, D
 
 ## 2026: Orçamento recorde em ano eleitoral
 
-O Orçamento de 2026, sancionado em janeiro, reservou cerca de **R$ 61 bilhões** em emendas, dos quais **R$ 49,9 bilhões** sob indicação direta dos parlamentares. A Lei de Diretrizes Orçamentárias obrigou o governo a pagar **R$ 12,7 bilhões** em emendas antes das eleições de outubro. Para 2027, a proposta do governo prevê R$ 44,8 bilhões para emendas individuais e de bancada, valor que o Congresso ainda pode aumentar.
+O Orçamento de 2026, sancionado em janeiro, reservou cerca de **R$ 61 bilhões** em emendas, dos quais **R$ 49,9 bilhões** sob indicação direta dos parlamentares. A Lei de Diretrizes Orçamentárias obrigou o governo a pagar **R$ 12,7 bilhões** em emendas antes das eleições de outubro. Para 2027, a proposta do governo previa R$ 44,8 bilhões para emendas individuais e de bancada.
+
+## Dezembro de 2026: Orçamento de 2027 com emendas recordes
+
+Em 17 de dezembro de 2026, o Congresso aprovou o Orçamento de 2027, com relatoria do senador Eduardo Braga (MDB-AM). Ele reserva **R$ 68,7 bilhões** em emendas, valor recorde, segundo a Gazeta do Povo e o SBT News. Desse total, **R$ 57,4 bilhões** ficam sob indicação direta dos parlamentares: R$ 28,5 bilhões em emendas individuais, R$ 16,3 bilhões de bancada e R$ 12,7 bilhões de comissão, segundo o Metrópoles. Outros R$ 11,3 bilhões foram incluídos em despesas dos ministérios, com indicação de parlamentares. A série do Metrópoles mostra R$ 53,4 bilhões em 2024, R$ 58,4 bilhões em 2025 e R$ 61 bilhões em 2026, uma alta de quase 29% em três anos, sem descontar a inflação. A Emenda Constitucional 143, do ajuste fiscal, permite cortar 10% de certas emendas se a dívida pública crescer em relação ao PIB, por meio de bloqueios durante o ano, segundo a Gazeta do Povo. O texto foi para a sanção de Lula.
 
 ## O argumento do outro lado
 
@@ -74,7 +79,7 @@ Vale registrar que as Mesas Diretoras do Senado e da Câmara, em suas manifesta�
 
 - Se o plenário do STF vai confirmar a decisão de Dino de dezembro de 2025.
 - Quanto das emendas de 2026 foi efetivamente pago, e se as regras de transparência foram cumpridas.
-- Qual será o valor final das emendas no Orçamento de 2027.
+- Se Lula vai vetar emendas na sanção do Orçamento de 2027 e quanto será bloqueado durante o ano pela regra do ajuste fiscal.
 
 ## Como ler
 
@@ -93,6 +98,7 @@ Vale registrar que as Mesas Diretoras do Senado e da Câmara, em suas manifesta�
 - Em 2024, o STF chegou a suspender a execução de emendas parlamentares por tempo indeterminado, até que regras de transparência fossem implementadas.
 - A Lei Complementar 210/2024 criou novas exigências de identificação para as emendas, mas um estudo de 2025 encontrou R$ 1,3 bilhão ainda registrados sem identificação clara do autor.
 - O embate entre STF e Congresso sobre o tema segue em aberto, com decisões e contestações novas ainda em dezembro de 2025.
+- O Orçamento de 2027, aprovado pelo Congresso em 17 de dezembro de 2026, reserva R$ 68,7 bilhões em emendas, valor recorde, com R$ 57,4 bilhões sob indicação direta dos parlamentares.
 
 ## Fontes consultadas para este artigo
 
@@ -102,6 +108,7 @@ Vale registrar que as Mesas Diretoras do Senado e da Câmara, em suas manifesta�
 - Transparência Brasil, nota técnica "Opacidade nas emendas parlamentares perpetua orçamento secreto" (2025), e CartaCapital, sobre os R$ 1,3 bilhão sem identificação de autoria
 - Migalhas, CNN Brasil, Congresso em Foco, Metrópoles, Folhapress (via TNH1) e BandNews, sobre a decisão de Dino de 21 de dezembro de 2025
 - Jovem Pan e Folha de Pernambuco, sobre o Orçamento de 2026
+- Gazeta do Povo, "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas" (17 de dezembro de 2026), Metrópoles, "Congresso aprova Orçamento 2027 com emendas recordes e promessas de Lula" (18 de dezembro de 2026), e SBT News, "Congresso aprova Orçamento de 2027 com superávit acima da meta" (18 de dezembro de 2026)
 - Congresso em Foco, "Do bloqueio à fiscalização: entenda o cerco de Dino sobre as emendas"
 
 Veja também: [Como funcionam as emendas parlamentares](/blog/emendas-parlamentares), [Decisões monocráticas do STF](/blog/decisoes-monocraticas-stf) e [PEC, lei, medida provisória e decreto](/blog/pec-lei-medida-provisoria-decreto-diferenca).

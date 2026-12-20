@@ -2,7 +2,7 @@
 title: 'Linha do tempo: a Reforma Tributária, do projeto à implementação'
 description: 'Da apresentação da PEC 45 em 2019 até o cronograma de transição que vai até 2033, entenda cada etapa da Reforma Tributária brasileira.'
 pubDate: 'Oct 05 2026'
-updatedDate: 'Nov 22 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-linha-do-tempo-reforma-tributaria.jpg'
 ---
@@ -13,7 +13,7 @@ Já mencionamos a Reforma Tributária em outro artigo, quando [verificamos se o 
 
 - **O que muda:** cinco tributos sobre o consumo (PIS, Cofins, IPI, ICMS e ISS) dão lugar à **CBS** (federal), ao **IBS** (estados e municípios) e ao **Imposto Seletivo**.
 - **As leis:** Emenda Constitucional 132 (dezembro de 2023), Lei Complementar 214 (janeiro de 2025) e Lei Complementar 227 (janeiro de 2026), que regulamentou o Comitê Gestor do IBS.
-- **Onde estamos:** 2026 é o ano de teste, com alíquotas simbólicas. Em outubro, o TCU calculou a alíquota de referência da **CBS em 11,3%** para 2027. O Senado pode fixar o valor por resolução até 15 de dezembro.
+- **Onde estamos:** 2026 é o ano de teste, com alíquotas simbólicas. Em outubro, o TCU calculou a alíquota de referência da CBS em 11,3% para 2027. Em dezembro, o Senado fixou o valor em **10,5%**. Na cobrança de 2027, a CBS será de **10,4%**.
 - **Próximo passo:** em **2027**, PIS e Cofins acabam e a CBS passa a ser cobrada de verdade.
 - **Fim da transição:** em **2033**, ICMS e ISS deixam de existir.
 
@@ -51,11 +51,15 @@ Como já era esperado, 2026 é o primeiro ano de convivência entre o sistema an
 
 ## Outubro de 2026: o TCU calcula a CBS
 
-Em 28 de outubro de 2026, o **TCU** aprovou o cálculo da alíquota de referência da **CBS em 11,3%** para 2027, acima das estimativas anteriores, de cerca de 9%. A alíquota é calculada para que a União arrecade o mesmo que arrecadava com PIS e Cofins. Somada à estimativa de 18,7% para o IBS, ainda não oficial, o IVA brasileiro ficaria perto de 30%. O Senado pode fixar a alíquota por resolução até **15 de dezembro de 2026**; se não fizer isso, vale o cálculo do TCU. Os detalhes estão no artigo sobre a [CBS de 11,3%](/blog/cbs-aliquota-11-3-tcu-2027).
+Em 28 de outubro de 2026, o **TCU** aprovou o cálculo da alíquota de referência da **CBS em 11,3%** para 2027, acima das estimativas anteriores, de cerca de 9%. A alíquota é calculada para que a União arrecade o mesmo que arrecadava com PIS e Cofins. Somada à estimativa de 18,7% para o IBS, ainda não oficial, o IVA brasileiro ficaria perto de 30%. O Senado podia fixar a alíquota por resolução até 15 de dezembro de 2026; se não fizesse isso, valeria o cálculo do TCU.
+
+## Dezembro de 2026: o Senado fixa a CBS em 10,5%
+
+Em 9 de dezembro de 2026, o Senado aprovou a alíquota de referência da **CBS em 10,5%** para 2027, com parecer do senador Eduardo Braga (MDB-AM). A Resolução nº 61 foi publicada no Diário Oficial em 11 de dezembro. Para chegar ao número, o relator supôs uma perda menor com sonegação e erros do que a usada pelo TCU e usou só 2024 como ano-base. O Ministério da Fazenda disse concordar e que a arrecadação fica mantida. Como o IBS é cobrado em teste, a 0,1%, a CBS cobrada em 2027 é de **10,4%**. Somada à estimativa de 18,7% para o IBS, a alíquota total ficaria em cerca de 29,2%. Os detalhes estão no artigo sobre a [CBS de 10,5%](/blog/cbs-aliquota-11-3-tcu-2027).
 
 ## 2027: a primeira mudança real
 
-A partir de 2027, a CBS passa a valer de forma efetiva, e o **PIS e a Cofins são extintos**. O Imposto Seletivo também entra em vigor nesse ano.
+A partir de 2027, a CBS passa a valer de forma efetiva, com 10,4% na regra geral, e o **PIS e a Cofins são extintos**. O Imposto Seletivo também entra em vigor nesse ano.
 
 ## 2029 a 2032: a transição do IBS
 
@@ -73,12 +77,12 @@ Em 2033, o processo se encerra. O **ICMS e o ISS são extintos definitivamente**
 
 ## Onde as versões não batem
 
-- **Qual será a alíquota total?** Estimativas mudaram ao longo dos anos. A CBS de 11,3% foi calculada pelo TCU, mas o IBS ainda não foi fixado. Somas como "28%" ou "30%" são projeções.
+- **Qual será a alíquota total?** Estimativas mudaram ao longo dos anos. A CBS de 2027 foi fixada em 10,5% pelo Senado, depois de o TCU calcular 11,3%, mas o IBS ainda não foi fixado. Somas como "28%", "29%" ou "30%" são projeções.
 - **"O imposto vai subir."** A reforma foi desenhada para manter a arrecadação total. Mas isso não impede que alguns produtos e setores paguem mais e outros paguem menos.
 
 ## O que ainda não se sabe
 
-- Se o Senado vai fixar uma alíquota da CBS diferente da calculada pelo TCU.
+- Se os 10,5% vão manter a arrecadação igual à de antes, como diz a Fazenda. O TCU volta a calcular a alíquota a cada ano.
 - Qual será a alíquota de referência do IBS.
 - Como as empresas vão se adaptar à convivência entre os dois sistemas até 2033.
 
@@ -99,7 +103,7 @@ Em 2033, o processo se encerra. O **ICMS e o ISS são extintos definitivamente**
 - A Lei Complementar 214/2025 detalhou as regras e fixou o cronograma de transição entre 2026 e 2033.
 - 2026 é um ano de cobrança simbólica (teste); a mudança efetiva (fim do PIS/Cofins) só começa em 2027.
 - A Lei Complementar 227/2026, sancionada em 13 de janeiro de 2026, regulamentou o Comitê Gestor do IBS.
-- O TCU calculou a alíquota de referência da CBS em 11,3% para 2027 (28 de outubro de 2026).
+- O TCU calculou a alíquota de referência da CBS em 11,3% para 2027 (28 de outubro de 2026). O Senado a fixou em 10,5% (9 de dezembro de 2026, Resolução nº 61). A CBS cobrada em 2027 será de 10,4%.
 - O processo só termina de fato em 2033, com a extinção completa do ICMS e do ISS.
 
 ## Fontes consultadas para este artigo
@@ -110,6 +114,8 @@ Em 2033, o processo se encerra. O **ICMS e o ISS são extintos definitivamente**
 - Migalhas, "Reforma tributária brasileira: status do cronograma"
 - Lei Complementar nº 227, de 13 de janeiro de 2026, e Agência Senado, "Reforma tributária: lei cria Comitê Gestor do IBS e define regras do imposto" (14 de janeiro de 2026)
 - Forbes e Confederação Nacional de Municípios (via Brasil 61), sobre a sanção da LC 227
-- Artigo do Sem Narrativa sobre a CBS de 11,3%, com as fontes do TCU e da Agência Senado
+- Artigo do Sem Narrativa sobre a CBS de 2027, com as fontes do TCU, da Agência Senado e da resolução do Senado
+- Resolução do Senado Federal nº 61, de 10 de dezembro de 2026, e Portal Dori, "Senado fixa em 10,5% a alíquota de referência da CBS para 2027" (14 de dezembro de 2026)
+- Portal da Reforma Tributária, "Relator reduz alíquota da CBS para 10,5% com revisão do 'tax gap' e de anos-base" e "Fazenda confirma acordo com Braga e diz que CBS de 10,5% mantém neutralidade" (9 de dezembro de 2026)
 
-Veja também: [CBS de 11,3% em 2027](/blog/cbs-aliquota-11-3-tcu-2027), [Reforma tributária: 6 mudanças de 2027 checadas](/blog/reforma-tributaria-6-mudancas-2027-checagem) e [O Brasil é o país que mais paga impostos?](/blog/carga-tributaria-brasil).
+Veja também: [CBS de 10,5% em 2027](/blog/cbs-aliquota-11-3-tcu-2027), [Reforma tributária: 6 mudanças de 2027 checadas](/blog/reforma-tributaria-6-mudancas-2027-checagem) e [O Brasil é o país que mais paga impostos?](/blog/carga-tributaria-brasil).

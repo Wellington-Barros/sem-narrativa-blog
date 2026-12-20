@@ -2,20 +2,23 @@
 title: 'As 6 mudanças da reforma tributária em 2027: o que o vídeo com Nikolas Ferreira diz e o que as regras dizem'
 description: 'Um vídeo que viralizou com falas do deputado Nikolas Ferreira lista 6 mudanças que começam em 1º de janeiro de 2027: split payment, CBS, imposto do pecado, Simples Nacional, autônomos e aluguel. Conferimos cada uma com a lei, a Receita Federal e a imprensa. Algumas estão certas, outras precisam de contexto e uma está exagerada para 2027.'
 pubDate: 'Nov 12 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-reforma-tributaria-6-mudancas-2027.jpg'
 ---
 
 Um vídeo publicado pelo perfil **@contrapontoal**, com trechos de falas do deputado federal **Nikolas Ferreira (PL-MG)**, circula nas redes com o título "6 mudanças do governo que entram em vigor em 1º de janeiro de 2027". Ele fala de split payment, CBS, "imposto do pecado", Simples Nacional, autônomos e aluguel, e diz que a situação é "pior do que parece".
 
+**Atualização em 20 de dezembro de 2026:** o Senado fixou em 9 de dezembro a alíquota de referência da CBS em **10,5%** para 2027, abaixo dos 11,3% calculados pelo TCU. Na cobrança de 2027, a CBS será de **10,4%**, por causa do teste do IBS. Os trechos sobre a CBS foram atualizados.
+
 Todas as mudanças fazem parte da **reforma tributária sobre o consumo**. Este artigo confere cada afirmação com a lei, com normas da Receita Federal e com reportagens. Para cada uma, mostramos o que o vídeo diz, o que as regras dizem e um selo. O artigo **não defende nem critica a reforma** e **não recomenda voto**. As opiniões do vídeo (como "o governo virou sócio da sua empresa") ficam separadas dos fatos.
 
 ## Resumo rápido
 
 - **Split payment:** **exagerado para 2027.** O vídeo diz que, "a partir do ano que vem", o governo pega a parte dele de cada venda "sem você escolher". Segundo a Receita Federal, em 2027 o mecanismo começa **opcional**, **só em vendas entre empresas** e **sem cartão**. Para quando ele virar obrigatório, entidades do comércio levantam uma preocupação com o caixa das empresas, e o governo defende o mecanismo contra a sonegação.
-- **CBS no lugar de PIS/Cofins:** **confirmado.** Começa em 2027. A alíquota calculada pelo TCU é de 11,3%, e o Senado tem até 15 de dezembro para fixá-la.
+- **CBS no lugar de PIS/Cofins:** **confirmado.** Começa em 2027. O TCU calculou 11,3%, mas o Senado fixou a alíquota de referência em 10,5%, em 9 de dezembro. Na cobrança de 2027, a CBS será de 10,4%.
 - **Imposto do pecado:** **confirmado, com contexto.** O Imposto Seletivo começa em fevereiro de 2027 sobre cigarros, bebidas alcoólicas e açucaradas, veículos e outros itens. Para 2027, as alíquotas seguem as do IPI atual, convertidas.
-- **Simples Nacional:** **confirmado, com ressalvas.** As empresas tiveram de escolher até 30 de setembro, sem a alíquota definitiva. A escolha pode ser cancelada até o fim de novembro, mas a alíquota da CBS só deve ser fixada até 15 de dezembro.
+- **Simples Nacional:** **confirmado, com ressalvas.** As empresas tiveram de escolher até 30 de setembro, sem a alíquota definitiva. A escolha podia ser cancelada até o fim de novembro, e a alíquota da CBS só foi fixada em 9 de dezembro.
 - **Autônomos:** **em parte.** Quem fatura até cerca de R$ 3.375 por mês fica fora dos novos impostos. Acima disso, a partir de 2027, alguns autônomos precisam de CNPJ, mas como cadastro para fins tributários, não para "virar empresa", segundo a imprensa especializada.
 - **Aluguel e "CPF do imóvel":** **confirmado, com contexto.** Quem tem mais de 3 imóveis alugados e recebe mais de R$ 240 mil por ano paga IBS e CBS a partir de 2027, mas com redução de 70% na alíquota e um desconto de R$ 600 por mês por imóvel residencial. O "CPF do imóvel" é um cadastro, não um imposto.
 - **"Mudanças do governo":** a reforma foi **aprovada pelo Congresso** (emenda constitucional em 2023 e lei complementar em 2024) e sancionada pelo governo. Não foi uma decisão só do Executivo.
@@ -54,14 +57,14 @@ A reforma troca cinco tributos (PIS, Cofins, IPI, ICMS e ISS) por três: a **CBS
 <div class="promessas-lista">
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">O que o vídeo com Nikolas Ferreira diz</span><p>Aparece na lista das 6 mudanças, sem detalhes</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que as regras dizem</span><p>A partir de 2027, a CBS substitui o PIS e a Cofins. Em 28 de outubro de 2026, o TCU calculou a alíquota de referência em <strong>11,3%</strong>. O Senado tem até <strong>15 de dezembro</strong> para fixá-la. Se não fizer isso, vale o cálculo do TCU</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O contexto que falta</span><p>A CBS não é cumulativa: o imposto pago nas etapas anteriores vira crédito. Por isso, comparar os 11,3% direto com as alíquotas atuais de PIS e Cofins não mostra o efeito real para cada setor. A Constituição exige que, na transição, a arrecadação federal sobre o consumo seja equivalente à anterior</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que as regras dizem</span><p>A partir de 2027, a CBS substitui o PIS e a Cofins. Em 28 de outubro de 2026, o TCU calculou a alíquota de referência em 11,3%. Em 9 de dezembro, o Senado fixou <strong>10,5%</strong>. Como o IBS é cobrado em teste, a 0,1%, a CBS cobrada em 2027 é de <strong>10,4%</strong></p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O contexto que falta</span><p>A CBS não é cumulativa: o imposto pago nas etapas anteriores vira crédito. Por isso, comparar os 10,5% direto com as alíquotas atuais de PIS e Cofins não mostra o efeito real para cada setor. A Constituição exige que, na transição, a arrecadação federal sobre o consumo seja equivalente à anterior</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-ok">Confirmado</span></p></div>
-<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>TCU, Brasil 61, nosso artigo sobre a CBS de 11,3%</p></div>
+<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>TCU, Resolução do Senado nº 61/2026, Brasil 61, nosso artigo sobre a CBS</p></div>
 </div>
 </div>
 
-Explicamos em detalhes como o TCU chegou aos 11,3% no artigo [CBS de 11,3% em 2027](/blog/cbs-aliquota-11-3-tcu-2027).
+Explicamos em detalhes como o TCU chegou aos 11,3% e por que o Senado fixou 10,5% no artigo [CBS de 10,5% em 2027](/blog/cbs-aliquota-11-3-tcu-2027).
 
 ### 3. "Imposto do pecado" (Imposto Seletivo)
 
@@ -85,7 +88,7 @@ Explicamos em detalhes como o TCU chegou aos 11,3% no artigo [CBS de 11,3% em 20
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">O que o vídeo com Nikolas Ferreira diz</span><p>"O valor ainda não está fechado, mas a escolha de como pagar teve que ser feita até setembro." "O governo exige a decisão em setembro e informa o preço em dezembro"</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">O que as regras dizem</span><p>Pela Resolução 186/2026 do Comitê Gestor do Simples Nacional, as empresas tiveram de 1º a 30 de setembro para escolher entre o Simples "puro" (IBS e CBS dentro da guia única) e o "híbrido" (IBS e CBS pagos à parte). A alíquota definitiva da CBS não estava fechada, segundo o Brasil 61</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O contexto que falta</span><p>A escolha pode ser <strong>cancelada até o fim de novembro de 2026</strong>, segundo a Legisweb. Mesmo assim, o Senado só fixa a alíquota até 15 de dezembro, então a crítica de decidir sem o número final se mantém. A opção pelo modelo híbrido vale de janeiro a junho de 2027. O MEI não muda: continua pagando o valor fixo mensal</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O contexto que falta</span><p>A escolha pode ser <strong>cancelada até o fim de novembro de 2026</strong>, segundo a Legisweb. Mesmo assim, o Senado só fixou a alíquota em 9 de dezembro, depois desses prazos. Ou seja, as empresas tiveram mesmo de decidir sem o número final. A opção pelo modelo híbrido vale de janeiro a junho de 2027. O MEI não muda: continua pagando o valor fixo mensal</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-ressalva">Confirmado, com ressalvas</span></p></div>
 <div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Brasil 61, Legisweb, Jornal Contábil</p></div>
 </div>
@@ -99,7 +102,7 @@ Explicamos em detalhes como o TCU chegou aos 11,3% no artigo [CBS de 11,3% em 20
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">O que o vídeo com Nikolas Ferreira diz</span><p>"Trabalha por conta própria? Pedreiro, manicure, eletricista. Passou de 3.400 por mês? Entra nos impostos novos, IBS e CBS, em cima do imposto de renda e do INSS de sempre. Quanto vai custar? Ninguém sabe"</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">O que as regras dizem</span><p>O <strong>nanoempreendedor</strong>, pessoa física que fatura menos de <strong>R$ 40.500 por ano</strong> (cerca de R$ 3.375 por mês), não é contribuinte do IBS e da CBS, pelo artigo 26 da Lei Complementar 214. Ele também está dispensado de CNPJ e de nota fiscal até o fim de 2028. Para motoristas e entregadores de aplicativo, conta só <strong>25%</strong> do valor bruto recebido. Acima desse limite, a partir de 1º de janeiro de 2027, autônomos e prestadores que precisam emitir nota com CBS e IBS passam a precisar de CNPJ, segundo o Brasil 61</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O contexto que falta</span><p>O CNPJ exigido é um <strong>cadastro para fins tributários</strong>, não a transformação da pessoa em empresa, segundo o Guia Tributário e o Brasil 61. A Receita prepara um cadastro simplificado, parecido com o do MEI. O MEI (até R$ 81 mil por ano) continua existindo, com o valor fixo mensal. O IBS vai substituir aos poucos o ISS que muitos prestadores já pagam. Quanto ao custo, a CBS foi calculada em 11,3%, e profissionais liberais têm alíquota 30% menor</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O contexto que falta</span><p>O CNPJ exigido é um <strong>cadastro para fins tributários</strong>, não a transformação da pessoa em empresa, segundo o Guia Tributário e o Brasil 61. A Receita prepara um cadastro simplificado, parecido com o do MEI. O MEI (até R$ 81 mil por ano) continua existindo, com o valor fixo mensal. O IBS vai substituir aos poucos o ISS que muitos prestadores já pagam. Quanto ao custo, a alíquota de referência da CBS foi fixada em 10,5% (10,4% na cobrança de 2027), e profissionais liberais têm alíquota 30% menor</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-parcial">Em parte: o limite está certo, mas "virar CNPJ" não é virar empresa</span></p></div>
 <div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>Jornal Contábil, Makro System (citando a LC 214), Brasil 61, Guia Tributário, Suno</p></div>
 </div>
@@ -127,7 +130,7 @@ Especialistas ouvidos pela Gazeta do Povo dizem que proprietários devem repassa
 
 - **Caixa das empresas:** o split payment antecipa a saída do dinheiro e pode apertar o capital de giro, sobretudo das pequenas empresas, segundo a FecomércioSP, a Abat e o economista Igor Barenboin, da Reach Capital, ouvidos pelo Diário do Grande ABC.
 - **Incerteza:** empresas do Simples tiveram de escolher o regime sem a alíquota definitiva, e a CACB diz que isso pode levar empresas a fechar.
-- **Carga alta:** a soma estimada de CBS e IBS fica entre cerca de 26% e 30%, entre as maiores do mundo nas comparações disponíveis.
+- **Carga alta:** a soma estimada de CBS e IBS fica entre cerca de 26% e 29%, entre as maiores do mundo nas comparações disponíveis.
 - **Controle:** críticos, como o vídeo, dizem que o sistema dá ao governo visão sobre os pagamentos das empresas e prioridade para receber.
 
 ### Defensores
@@ -142,12 +145,11 @@ Especialistas ouvidos pela Gazeta do Povo dizem que proprietários devem repassa
 
 - **Quando o split payment vira obrigatório:** o Diário do Grande ABC e a IstoÉ Dinheiro falam em previsão de 2028 para vendas entre empresas. A Convergência Digital diz que, segundo a Receita, "não é correto afirmar" que a obrigatoriedade foi simplesmente adiada para 2028 e que ainda não há data.
 - **Quando o split payment começa:** a Convergência Digital diz 2027. A Capital Aberto e o Diário do Grande ABC dizem "segundo semestre de 2027".
-- **Alíquota total:** o vídeo fala em mais de 26%. O Comitê Gestor do IBS projetou 27,91% em julho (9,21% de CBS mais 18,70% de IBS). Com os 11,3% do TCU para a CBS, a soma passaria de 30%. São estimativas para o fim da transição, em 2033.
+- **Alíquota total:** o vídeo fala em mais de 26%. O Comitê Gestor do IBS projetou 27,91% em julho (9,21% de CBS mais 18,70% de IBS). Com os 11,3% do TCU para a CBS, a soma passaria de 30%. Com os 10,5% fixados pelo Senado, fica em cerca de 29,2%. São estimativas para o fim da transição, em 2033.
 - **Limite do nanoempreendedor:** o vídeo diz R$ 3.400 por mês. O limite legal é anual, de R$ 40.500, que dá cerca de R$ 3.375 por mês.
 
 ## O que ainda não se sabe
 
-- **A alíquota da CBS de 2027:** depende de resolução do Senado até 15 de dezembro.
 - **Quando o split payment será obrigatório** e como vai funcionar nas vendas para consumidores e nos cartões.
 - **Como ficam os autônomos acima do limite** do nanoempreendedor: o cadastro simplificado e as obrigações ainda estão sendo regulamentados.
 - **As alíquotas definitivas do Imposto Seletivo** a partir de 2028, que o governo deve enviar ao Congresso até 31 de maio de 2027.
@@ -172,10 +174,10 @@ Especialistas ouvidos pela Gazeta do Povo dizem que proprietários devem repassa
 ## Fatos Relevantes
 
 - A reforma tributária sobre o consumo foi aprovada pelo Congresso na Emenda Constitucional 132, de 2023 (Senado: 53 a 24; Câmara: 371 a 121 e 365 a 118), e regulamentada pela Lei Complementar 214, sancionada em 16 de janeiro de 2025.
-- Em 2027, a CBS substitui PIS e Cofins. O TCU calculou a alíquota em 11,3%, e o Senado tem até 15 de dezembro para fixá-la. O IBS fica em 0,1% em 2027, e a transição termina em 2033.
+- Em 2027, a CBS substitui PIS e Cofins. O TCU calculou a alíquota em 11,3%, e o Senado a fixou em 10,5% em 9 de dezembro de 2026. A CBS cobrada em 2027 será de 10,4%. O IBS fica em 0,1% em 2027, e a transição termina em 2033.
 - O split payment começa em 2027 de forma opcional, só em operações entre empresas e sem cartões, segundo a Receita Federal. A data em que ele será obrigatório ainda não está definida.
 - O Imposto Seletivo começa em 2 de fevereiro de 2027, pela Medida Provisória 1.399/2026, com alíquotas equivalentes às atuais do IPI para produtos como bebidas, cigarros e veículos.
-- Empresas do Simples tiveram até 30 de setembro de 2026 para escolher o modelo puro ou o híbrido, e podem cancelar a escolha até o fim de novembro.
+- Empresas do Simples tiveram até 30 de setembro de 2026 para escolher o modelo puro ou o híbrido, e podiam cancelar a escolha até o fim de novembro.
 - Pessoas físicas que faturam menos de R$ 40.500 por ano são nanoempreendedoras e ficam fora do IBS e da CBS. Para entregadores e motoristas de aplicativo, conta 25% do valor bruto. Acima do limite, alguns autônomos precisam de CNPJ a partir de 2027, como cadastro tributário.
 - Pessoas físicas com mais de 3 imóveis alugados e mais de R$ 240 mil de aluguel por ano pagam IBS e CBS a partir de 2027, com redução de 70% e desconto de R$ 600 por mês por imóvel residencial.
 - O vídeo viral acerta vários limites e datas, mas exagera o split payment em 2027 e trata o CNPJ de autônomos como se fosse "virar empresa".
@@ -203,5 +205,7 @@ Especialistas ouvidos pela Gazeta do Povo dizem que proprietários devem repassa
 - Correio Braziliense, "Senado confirma em segundo turno a aprovação da reforma tributária" (8 de novembro de 2023)
 - Suno, "Câmara aprova reforma tributária em dois turnos; texto segue para promulgação" (15 de dezembro de 2023)
 - Agência Senado, "País terá nova tributação sobre consumo a partir de 2026" (17 de janeiro de 2025)
+- Resolução do Senado Federal nº 61, de 10 de dezembro de 2026, e Portal Dori, "Senado fixa em 10,5% a alíquota de referência da CBS para 2027" (14 de dezembro de 2026)
+- Contadores.cnt.br, "Resolução fixa alíquota da CBS em 10,5%" (14 de dezembro de 2026), sobre a cobrança de 10,4% em 2027
 
-Veja também: [CBS de 11,3% em 2027](/blog/cbs-aliquota-11-3-tcu-2027) e ["O Brasil é o país que mais paga impostos do mundo"?](/blog/carga-tributaria-brasil).
+Veja também: [CBS de 10,5% em 2027](/blog/cbs-aliquota-11-3-tcu-2027) e ["O Brasil é o país que mais paga impostos do mundo"?](/blog/carga-tributaria-brasil).

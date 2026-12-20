@@ -1,13 +1,15 @@
 ---
-title: 'PEC da Segurança Pública aprovada: o que muda, o que ficou de fora e o que dizem os críticos e os defensores'
-description: 'O Congresso aprovou a PEC da Segurança Pública, que coloca na Constituição o sistema único de segurança, cria regras mais duras para facções e milícias, permite polícias municipais e reserva dinheiro das apostas para a área. Veja o que muda, o caminho até a aprovação, por que a redução da maioridade penal ficou de fora e os argumentos de cada lado.'
+title: 'PEC da Segurança Pública promulgada: o que muda, o que ficou de fora e o que dizem os críticos e os defensores'
+description: 'O Congresso promulgou em 3 de dezembro a Emenda Constitucional 142, que nasceu da PEC da Segurança Pública. Ela coloca na Constituição o sistema único de segurança, cria regras mais duras para facções e milícias, permite polícias municipais e reserva dinheiro das apostas para a área. Veja o que muda, o novo Ministério da Segurança Pública, por que a redução da maioridade penal ficou de fora e os argumentos de cada lado.'
 pubDate: 'Nov 11 2026'
-updatedDate: 'Nov 11 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Como Funciona'
 heroImage: '../../assets/capa-pec-seguranca-publica-2026.jpg'
 ---
 
-Em 3 de novembro de 2026, o Senado aprovou a **PEC da Segurança Pública** (PEC 18/2025) por **73 votos a 0 no primeiro turno** e **75 a 0 no segundo**. Como a Câmara já tinha aprovado o mesmo texto em março, a proposta não volta para os deputados e vai direto para **promulgação**, ou seja, para ser publicada como emenda à Constituição. Ela não passa por sanção do presidente.
+Em 3 de dezembro de 2026, o Congresso promulgou a **Emenda Constitucional 142**, que nasceu da **PEC da Segurança Pública** (PEC 18/2025). O Senado tinha aprovado o texto em 3 de novembro, por **73 votos a 0 no primeiro turno** e **75 a 0 no segundo**, sem mudanças em relação ao que a Câmara aprovou em março. Por isso a proposta não voltou para os deputados e foi direto para a **promulgação**, ou seja, a publicação como emenda à Constituição. Emenda constitucional não passa por sanção do presidente.
+
+**Atualização em 20 de dezembro de 2026:** este artigo foi publicado em 11 de novembro, quando a PEC aguardava a promulgação. Ele foi atualizado com a promulgação, a criação do Ministério da Segurança Pública e o que aconteceu com a redução da maioridade penal.
 
 Este artigo explica o que muda, como o texto chegou até aqui, por que a **redução da maioridade penal ficou de fora** e o que dizem os críticos e os defensores. Ele **não defende nem critica a PEC** e **não recomenda voto**.
 
@@ -23,7 +25,8 @@ Este artigo explica o que muda, como o texto chegou até aqui, por que a **redu�
   - os fundos de segurança e penitenciário passam a ter dinheiro garantido, incluindo 30% da arrecadação das apostas;
   - presos provisórios têm os direitos políticos suspensos.
 - **O que ficou de fora:** a **redução da maioridade penal**. Os senadores decidiram, por **38 a 36**, tratar o tema em propostas separadas.
-- **Quando vale:** o presidente do Congresso, Davi Alcolumbre, disse em 10 de novembro que pretende promulgar a PEC em cerca de **15 dias**, para que Lula, que está na COP31, possa participar.
+- **Quando vale:** a emenda foi promulgada em **3 de dezembro** e publicada no Diário Oficial no mesmo dia. Segundo a Agência Câmara, as regras já estão em vigor, mas vários pontos ainda dependem de leis.
+- **Novo ministério:** na mesma sessão, Lula assinou a medida provisória que cria o **Ministério da Segurança Pública**, separado do Ministério da Justiça. A MP 1.405/2026 saiu no Diário Oficial em 4 de dezembro. O vice-presidente **Geraldo Alckmin** vai comandar a pasta, que deve começar a funcionar em janeiro de 2027. O Congresso ainda precisa aprovar a MP.
 - **Os dois lados:** defensores dizem que o crime organizado é nacional e exige integração e dinheiro garantido. Críticos à direita reclamaram da centralização em Brasília no texto original. Críticos à esquerda e o Ministério Público Federal dizem que o texto final aposta demais em punição e pode ferir direitos.
 
 ## O caminho até a aprovação
@@ -32,6 +35,8 @@ Este artigo explica o que muda, como o texto chegou até aqui, por que a **redu�
 - **Dezembro de 2025:** em audiência na Câmara, o governador de São Paulo, Tarcísio de Freitas, disse que a proposta "fere de morte" a autonomia dos estados e chamou o texto de "cosmético", segundo o Muita Informação. O governador de Goiás, Ronaldo Caiado, disse que o relator apresentou um texto aguardado pelos governadores de direita, mas que ainda havia desafios.
 - **4 de março de 2026:** a Câmara aprovou o texto do relator, **Mendonça Filho**, que mudou bastante a proposta do governo. Segundo o Jornal de Brasília e a Exame, ele fortaleceu os estados, criou a categoria de organização criminosa de alta periculosidade e retirou do texto um referendo sobre a maioridade penal. Só a federação PSOL-Rede orientou voto contra.
 - **3 de novembro de 2026:** o Senado aprovou o texto sem mudanças, por unanimidade. O relator no Senado, **Rogério Carvalho (PT-SE)**, defendeu manter o texto da Câmara para que a PEC não precisasse voltar para os deputados.
+- **3 de dezembro de 2026:** o Congresso promulgou a **Emenda Constitucional 142** em sessão no plenário do Senado, conduzida por Davi Alcolumbre. Participaram Lula, Alckmin, o presidente da Câmara, Hugo Motta, e o presidente do STF, Edson Fachin, segundo o Correio da Manhã e o JuriNews. Na mesma sessão, Lula assinou a MP do novo ministério.
+- **4 de dezembro de 2026:** a **MP 1.405/2026**, que cria o Ministério da Segurança Pública, foi publicada no Diário Oficial, segundo o Estadão Conteúdo.
 
 ## O que muda
 
@@ -64,6 +69,16 @@ Este artigo explica o que muda, como o texto chegou até aqui, por que a **redu�
 
 - O Congresso passa a poder **suspender atos do Conselho Nacional de Justiça (CNJ), do Conselho Nacional do Ministério Público (CNMP) e do governo** que, na avaliação dos parlamentares, passem do poder de regulamentar, em temas penais, penitenciários e de segurança, segundo a Exame e o Ministério Público Federal.
 
+## O novo Ministério da Segurança Pública
+
+O governo vinha dizendo que só criaria o ministério depois da promulgação da PEC. Lula assinou a medida provisória logo depois da sessão, no próprio Congresso, segundo O Povo e a Agência Brasil.
+
+- **O que fica com o novo ministério:** a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal, além do Fundo Nacional de Segurança Pública e do Fundo Penitenciário Nacional, segundo nota da Secom citada pela Folha de Pernambuco.
+- **O que fica com o Ministério da Justiça:** a política de prevenção às drogas, o Fundo Nacional Antidrogas e o Fundo de Defesa dos Direitos Difusos. A Agência Brasileira de Inteligência (Abin), que era ligada à Casa Civil, passa para o Ministério da Justiça, segundo o SBT News e a Folha de Pernambuco.
+- **Quem comanda:** o vice-presidente **Geraldo Alckmin (PSB)**. Segundo a IstoÉ e a NC News, ele assume a pasta no novo mandato de Lula, que começa em janeiro de 2027.
+- **O que falta:** uma medida provisória vale como lei assim que é publicada, mas precisa ser aprovada pela Câmara e pelo Senado para não perder a validade. O prazo é de até 120 dias, segundo o Congresso em Foco, e a contagem fica suspensa durante o recesso do Congresso.
+- **Não é a primeira vez:** o país já teve um Ministério da Segurança Pública em 2018, criado no governo Michel Temer. Em janeiro de 2019, no governo Jair Bolsonaro, ele voltou a ser unido ao Ministério da Justiça, comandado por Sergio Moro, segundo o Congresso em Foco.
+
 ## O que ficou de fora: a maioridade penal
 
 A redução da maioridade penal foi o ponto mais disputado no Senado. Segundo o Correio (Salvador):
@@ -87,8 +102,8 @@ Pela conta, se os três tivessem votado contra a separação, o placar seria de 
 ### O que acontece agora com a maioridade penal
 
 - **No Senado:** em 10 de novembro, Alcolumbre disse que o Senado vota a maioridade penal "se a Câmara votar", segundo a CNN Brasil.
-- **Na Câmara:** uma comissão especial analisa uma PEC que reduz a maioridade para 16 anos. O relator, Mendonça Filho (PL-PE), disse em audiência em 10 de novembro que vai apresentar parecer a favor da redução, com os jovens cumprindo pena separados dos adultos. Ele ainda avalia se a mudança vale só para crimes hediondos ou para outros crimes, e não se opõe a um referendo, segundo o Hoje Diário.
-- **Calendário:** a comissão deve votar até o fim de novembro, e o presidente da Câmara, Hugo Motta, teria se comprometido a levar o texto ao plenário na primeira semana de dezembro, segundo o Hoje Diário.
+- **Na Câmara:** em 8 de dezembro, a comissão especial aprovou, por **22 votos a 7**, o parecer do relator, Mendonça Filho (PL-PE), que reduz a maioridade penal para **16 anos em todos os crimes**, com os jovens cumprindo pena separados dos adultos.
+- **Plenário só em 2027:** em 16 de dezembro, a maioria dos líderes partidários rejeitou votar a PEC antes do recesso, e Hugo Motta deixou a votação no plenário para 2027, sem data. A história completa está no artigo sobre a [redução da maioridade penal](/blog/reducao-maioridade-penal-pec-32-2015).
 - **O governo:** disse que o debate é legítimo e que aceita a redução, de forma excepcional, para crimes hediondos, com unidade separada e regime de ressocialização, segundo o Hoje Diário. O secretário nacional de Segurança Pública, Chico Lucas, alertou que uma redução ampla pode piorar o sistema prisional.
 - **Possível questionamento no STF:** a juíza Kate Braun do Prado lembrou, na audiência, que há interpretações de que a idade prevista no artigo 228 da Constituição não pode ser mudada por emenda (seria uma "cláusula pétrea").
 
@@ -124,10 +139,10 @@ Pela conta, se os três tivessem votado contra a separação, o placar seria de 
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">"A PEC reduziu a maioridade penal"</span><p>Não. O tema foi retirado e vai ser discutido em propostas separadas, na Câmara e no Senado</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">"A PEC tira o poder dos governadores"</span><p>Essa crítica foi feita ao texto original. A Câmara mudou a proposta e deu mais poder aos estados, segundo o relator e reportagens.</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">"Lula ainda precisa sancionar"</span><p>Não. Emenda à Constituição não passa por sanção nem por veto do presidente. Ela é promulgada pelo Congresso</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">"Lula sancionou a PEC"</span><p>Não. Emenda à Constituição não passa por sanção nem por veto do presidente. Ela foi promulgada pelo Congresso em 3 de dezembro. Lula esteve na sessão e assinou outro ato, a medida provisória que cria o Ministério da Segurança Pública</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">"Foi aprovada por todo mundo, então não há polêmica"</span><p>A votação final foi unânime no Senado, mas a separação da maioridade penal passou por 38 a 36. O Ministério Público Federal e parlamentares de esquerda criticam pontos do texto</p></div>
 <div class="promessa-bloco"><span class="promessa-rotulo">"Agora toda cidade vai ter polícia"</span><p>A PEC permite, mas não obriga. O município precisa ter capacidade financeira para manter a polícia municipal</p></div>
-<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-ressalva">Aprovada, à espera da promulgação</span></p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-ok">Promulgada em 3 de dezembro de 2026 como Emenda Constitucional 142</span></p></div>
 </div>
 </div>
 
@@ -140,17 +155,16 @@ Pela conta, se os três tivessem votado contra a separação, o placar seria de 
 
 ## O que ainda não se sabe
 
-- **A data exata da promulgação.** Alcolumbre falou em "uns 15 dias" a partir de 10 de novembro.
 - **Quando as mudanças começam a valer na prática.** Vários pontos, como as polícias municipais e as regras para as organizações de alta periculosidade, dependem de leis que ainda precisam ser aprovadas.
 - **Como fica a divisão do dinheiro** entre União, estados e municípios além da regra dos 50%.
 - **Se o STF vai ser chamado a analisar** pontos como a suspensão dos direitos políticos de presos provisórios, que o Ministério Público Federal considera contrária à presunção de inocência.
-- **O futuro da redução da maioridade penal**, que depende da votação na comissão especial da Câmara, prevista para o fim de novembro, e de uma possível análise do STF.
-- **A criação do Ministério da Segurança Pública:** segundo a CNN, o governo espera a promulgação para separar a pasta da Justiça.
+- **O futuro da redução da maioridade penal**, que depende da votação no plenário da Câmara, adiada para 2027, depois no Senado, e de uma possível análise do STF.
+- **Se o Congresso vai aprovar a MP do Ministério da Segurança Pública** e se vai mudar a divisão de órgãos entre as duas pastas.
 - **Se a PEC vai reduzir a criminalidade.** Não há estudo que meça isso antes de as regras entrarem em vigor.
 
 ## Como ler
 
-- **Aprovada não é o mesmo que em vigor.** A PEC só vale depois de promulgada, e muitos pontos ainda dependem de leis.
+- **Aprovada não é o mesmo que em vigor.** A PEC só passou a valer depois de promulgada, em 3 de dezembro, e muitos pontos ainda dependem de leis.
 - **PEC não passa por sanção.** Por isso, o presidente não pode vetar trechos.
 - **Unanimidade na votação final não quer dizer consenso em tudo.** As disputas aconteceram antes, nas mudanças de texto e na separação da maioridade penal.
 - **Veja de qual versão a crítica está falando.** Muitas críticas de governadores eram ao texto original do governo, que mudou na Câmara.
@@ -168,15 +182,17 @@ Pela conta, se os três tivessem votado contra a separação, o placar seria de 
 
 - A PEC da Segurança Pública (PEC 18/2025) foi enviada pelo governo federal em 2025.
 - A Câmara aprovou o texto em 4 de março de 2026, por 487 a 15 no primeiro turno e 461 a 14 no segundo, com relatoria de Mendonça Filho.
-- O Senado aprovou o mesmo texto em 3 de novembro de 2026, por 73 a 0 e 75 a 0, com relatoria de Rogério Carvalho (PT-SE). A PEC vai à promulgação e não passa por sanção.
+- O Senado aprovou o mesmo texto em 3 de novembro de 2026, por 73 a 0 e 75 a 0, com relatoria de Rogério Carvalho (PT-SE).
+- O Congresso promulgou a Emenda Constitucional 142 em 3 de dezembro de 2026. Emenda constitucional não passa por sanção.
 - O texto coloca o Susp na Constituição, amplia as atribuições da Polícia Federal, permite que a PRF atue em ferrovias e hidrovias e autoriza municípios com capacidade financeira a criar polícias municipais.
 - Facções e milícias passam a ser tratadas como organizações criminosas de alta periculosidade, com penas e regras de progressão mais duras. Presos provisórios têm os direitos políticos suspensos.
 - Os fundos de segurança e penitenciário entram na Constituição, sem bloqueio, com 50% para estados e Distrito Federal. 30% da arrecadação das apostas vai para os fundos.
 - O Congresso pode suspender atos do CNJ, do CNMP e do governo que passem do poder de regulamentar em temas penais e de segurança.
 - A redução da maioridade penal ficou de fora: o Senado separou o tema por 38 a 36, com 1 abstenção. Três senadores do PL não votaram contra a separação: Carlos Portinho (abstenção, que ele atribuiu a erro), Magno Malta (em um voo) e Jorge Seif (ausente). Há propostas da oposição (16 anos, e 14 em crimes graves) e do PT (16 anos em crimes hediondos).
-- Em 10 de novembro, Alcolumbre disse que pretende promulgar a PEC em cerca de 15 dias.
+- Lula assinou em 3 de dezembro a MP 1.405/2026, publicada no dia 4, que cria o Ministério da Segurança Pública. Geraldo Alckmin vai comandar a pasta a partir de janeiro de 2027. A MP ainda precisa ser aprovada pelo Congresso.
+- A comissão especial da Câmara aprovou em 8 de dezembro a redução da maioridade penal para 16 anos em todos os crimes, por 22 a 7. A votação no plenário ficou para 2027.
 - O Ministério Público Federal criticou pontos do texto, como a suspensão de direitos políticos de presos provisórios. O governo e o relator na Câmara defendem a integração e o dinheiro garantido.
-- Este artigo não defende nem critica a PEC e não recomenda voto. Ele reúne o que foi publicado até 10 de novembro de 2026 e atribui cada informação à sua fonte.
+- Este artigo não defende nem critica a PEC e não recomenda voto. Ele reúne o que foi publicado até 20 de dezembro de 2026 e atribui cada informação à sua fonte.
 
 ## Fontes consultadas para este artigo
 
@@ -195,6 +211,15 @@ Pela conta, se os três tivessem votado contra a separação, o placar seria de 
 - Gazeta do Povo, "Como votou cada senador na PEC da Segurança Pública" (3 de novembro de 2026)
 - Hoje Diário, "Relator da PEC defende redução da maioridade penal com separação de jovens e adultos" (11 de novembro de 2026)
 - Exame (Esfera Brasil), "PEC da Segurança Pública: especialistas divergem sobre eficácia da proposta" (23 de outubro de 2025)
+- Agência Gov, sobre a promulgação da Emenda Constitucional 142 (3 de dezembro de 2026)
+- Agência Brasil, "Congresso promulga Emenda com novo pacto federativo para a segurança" e "Lula assina medida provisória que cria Ministério da Segurança Pública" (3 de dezembro de 2026)
+- Correio da Manhã, "PEC da Segurança é promulgada com foco na integração contra o crime" (3 de dezembro de 2026), e JuriNews, "Congresso promulga PEC da Segurança Pública em sessão com chefes dos Três Poderes" (3 de dezembro de 2026)
+- Estratégia Carreira Jurídica, "PEC da Segurança Pública é promulgada: o que muda para a PF?", citando a Agência Câmara (3 de dezembro de 2026)
+- O Povo, "Congresso promulga PEC, e Lula cria Ministério da Segurança Pública" (3 de dezembro de 2026)
+- Folha de Pernambuco, "Polícia Federal, Abin e mais: saiba o que muda com a criação do Ministério da Segurança Pública" (3 de dezembro de 2026)
+- Congresso em Foco, "Lula assina medida provisória que cria Ministério da Segurança Pública" (3 de dezembro de 2026), e IstoÉ, "Lula assina MP que cria Ministério da Segurança Pública; Alckmin comandará pasta" (3 de dezembro de 2026)
+- Estadão Conteúdo, via O Liberal, "Lula publica MP que oficializa a criação do Ministério da Segurança Pública" (4 de dezembro de 2026), SBT News, "Lula publica MP que cria Ministério da Segurança Pública" (4 de dezembro de 2026), e NC News, sobre a MP 1.405/2026 (4 de dezembro de 2026)
+- Para a maioridade penal: Congresso em Foco e Agência Brasil (8 de dezembro de 2026), Gazeta do Povo e CBN Caruaru (16 e 17 de dezembro de 2026)
 - A página do PT com críticas da bancada à PEC apareceu nas buscas, mas não pôde ser aberta.
 
 Veja também: [Como funciona uma PEC](/blog/pec-como-funciona) e [Bolsonaro e Lula no espectro político: o teste dos 12 eixos](/blog/espectro-politico-bolsonaro-lula-12-eixos).

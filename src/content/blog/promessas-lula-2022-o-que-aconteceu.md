@@ -3,12 +3,13 @@ title: 'O que Lula prometeu em 2022 e o que aconteceu no mandato: o que foi cump
 description: 'Dois levantamentos independentes contam as promessas de campanha de Lula em 2022 de formas diferentes. Veja 15 promessas com data, fonte e dados oficiais, o que foi cumprido, o que mudou e o que a checagem não consegue medir.'
 pubDate: 'Oct 28 2026'
 category: 'Fato ou Narrativa'
+updatedDate: 'Dec 20 2026'
 heroImage: '../../assets/capa-promessas-lula-2022-o-que-aconteceu.jpg'
 ---
 
 Depois da eleição de 2026, recebemos uma sugestão do nosso seguidor **Matheus Fiesta** ([@matheusfiesta](https://www.instagram.com/matheusfiesta/) no Instagram): **o que o Lula prometeu antes da campanha, o que prevalece e o que mudou?** A pergunta é boa porque a resposta quase nunca cabe em "cumpriu" ou "não cumpriu".
 
-Este artigo olha para as promessas feitas em 2022, na pré-campanha e na campanha que levou Lula ao terceiro mandato, e compara com o que aconteceu de **1º de janeiro de 2023 até outubro de 2026**. Ele **não** cobre as promessas da campanha de 2026, que ainda vão começar a ser cobradas, e **não recomenda voto** em ninguém.
+Este artigo olha para as promessas feitas em 2022, na pré-campanha e na campanha que levou Lula ao terceiro mandato, e compara com o que aconteceu de **1º de janeiro de 2023 até outubro de 2026**, com uma atualização de dezembro sobre o Ministério da Segurança Pública. Ele **não** cobre as promessas da campanha de 2026, que ainda vão começar a ser cobradas, e **não recomenda voto** em ninguém.
 
 ## Resumo rápido
 
@@ -17,7 +18,7 @@ Este artigo olha para as promessas feitas em 2022, na pré-campanha e na campanh
 - As duas contagens **não se contradizem**: elas medem listas diferentes, em datas diferentes, com critérios próprios.
 - Entre as promessas **mais claras**, a isenção do Imposto de Renda até R$ 5 mil, a reforma tributária e o Bolsa Família de R$ 600 com R$ 150 por criança foram aprovados em lei.
 - Entre as que **mudaram de forma**, o teto de gastos foi substituído por outra regra fiscal, e a "revogação" da reforma trabalhista virou "revisão" que, até onde apuramos, não foi enviada ao Congresso.
-- Entre as que **não saíram do papel**, estão o Ministério da Segurança Pública e a reversão da privatização da Eletrobras.
+- Entre as que **não saíram do papel**, está a reversão da privatização da Eletrobras. O **Ministério da Segurança Pública** foi criado por medida provisória em dezembro de 2026, mas ainda depende do Congresso e só começa a funcionar em 2027.
 - Algumas promessas, como "picanha e cerveja", **não tinham meta nem prazo**, então qualquer nota é interpretação.
 
 ## Como lemos cada promessa
@@ -107,9 +108,9 @@ Para cada item, separamos três coisas: **o que foi dito** em 2022, **o que acon
 </div>
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Promessa (2022)</span><p>Recriar o Ministério da Segurança Pública</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que aconteceu</span><p>PEC parada na Câmara</p></div>
-<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-nao">Não cumprida</span></p></div>
-<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>g1 e coluna de opinião da Gazeta do Povo</p><span class="promessa-rotulo">Classificação externa</span><p>G1: não cumprida</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que aconteceu</span><p>Criado por medida provisória em dezembro de 2026. Depende do Congresso e começa a funcionar em 2027</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Situação</span><p><span class="selo selo-parcial">Em andamento</span></p></div>
+<div class="promessa-bloco promessa-fonte"><span class="promessa-rotulo">Fonte</span><p>MP 1.405/2026 (Agência Brasil, Estadão Conteúdo, Folha de Pernambuco)</p><span class="promessa-rotulo">Classificação externa</span><p>G1 (junho de 2026): não cumprida</p></div>
 </div>
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Promessa (2022)</span><p>Reverter a privatização da Eletrobras</p></div>
@@ -187,14 +188,6 @@ Para cada item, separamos três coisas: **o que foi dito** em 2022, **o que acon
 
 ## Promessas que não saíram do papel
 
-### Ministério da Segurança Pública
-
-**O que foi dito:** recriar o Ministério da Segurança Pública.
-
-**O que aconteceu:** o ministério **não foi recriado**. O g1 classifica a promessa como não cumprida e diz que ela depende da PEC da Segurança. Segundo a coluna da Gazeta do Povo, a PEC apresentada em 2024 estava "aguardando despacho" no plenário da Câmara na última atualização de 22 de junho de 2026. Manchetes de janeiro de 2026, do Bahia Notícias e do Diário de Pernambuco, falam na saída do ministro Ricardo Lewandowski e em dúvidas sobre o futuro da PEC. Não conseguimos abrir esses textos, então não detalhamos o conteúdo.
-
-**O que isso não prova:** que o governo não tenha agido em segurança. O que a checagem mostra é que **esta promessa específica**, de um ministério próprio, não foi concluída.
-
 ### Reverter a privatização da Eletrobras
 
 **O que foi dito:** a campanha falava em reverter a privatização da Eletrobras, concluída em 2022.
@@ -210,6 +203,16 @@ Para cada item, separamos três coisas: **o que foi dito** em 2022, **o que acon
 **O que aconteceu:** o g1 classifica a **revogação integral** dos decretos como **não cumprida**. A coluna da Gazeta do Povo diz que uma norma da CGU encerrou o sigilo centenário automático, mas que ele ainda vale para informações sobre pessoas privadas, e que a agenda da primeira-dama foi colocada sob sigilo de 100 anos em 2023. Essas informações da coluna **não foram checadas por nós em fontes primárias**.
 
 ## Promessas parcialmente alcançadas
+
+### Ministério da Segurança Pública
+
+**O que foi dito:** recriar o Ministério da Segurança Pública.
+
+**O que aconteceu:** o governo condicionou a criação do ministério à PEC da Segurança Pública, enviada ao Congresso em 2025. A Câmara aprovou a PEC em março de 2026, e o Senado, em novembro. Em 3 de dezembro de 2026, logo depois da promulgação da Emenda Constitucional 142, Lula assinou a medida provisória que cria o ministério, publicada no Diário Oficial no dia 4 como **MP 1.405/2026**. A pasta fica com a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal e vai ser comandada pelo vice-presidente **Geraldo Alckmin** a partir de janeiro de 2027. A MP ainda precisa ser aprovada pela Câmara e pelo Senado para não perder a validade.
+
+**Como ler:** quando o g1 classificou a promessa como não cumprida, em junho de 2026, o ministério ainda não existia. Agora ele existe por medida provisória, mas depende do Congresso e só começa a funcionar no quarto mandato. Por isso a nossa leitura passou de "não cumprida" para "em andamento".
+
+**Correção:** a primeira versão deste artigo dizia, com base em uma coluna da Gazeta do Povo, que a PEC da Segurança estava parada na Câmara em junho de 2026. Na verdade, a Câmara já tinha aprovado o texto em 4 de março de 2026.
 
 ### Tirar o Brasil do Mapa da Fome
 
@@ -289,7 +292,7 @@ Não existe resposta única, e este espaço não vai dar uma.
 - O desemprego foi de 7,9% no quarto trimestre de 2022 e de 5,3% no trimestre encerrado em agosto de 2026, o menor para esse trimestre desde 2012, segundo o IBGE.
 - O desmatamento na Amazônia, pelo Prodes, caiu de 11.594 km² em 2022 para 5.796 km² entre agosto de 2024 e julho de 2025.
 - O Brasil ficou abaixo do limite do Mapa da Fome no relatório SOFI 2025 da FAO, que usa médias de três anos (2022 a 2024).
-- O Ministério da Segurança Pública não foi recriado, e a privatização da Eletrobras não foi revertida.
+- A privatização da Eletrobras não foi revertida. O Ministério da Segurança Pública foi criado pela MP 1.405/2026, publicada em 4 de dezembro de 2026, que ainda precisa ser aprovada pelo Congresso.
 - Em 2022, Lula sugeriu, de forma condicional, que talvez não disputasse a reeleição. Em 2026, ele concorreu e foi reeleito com 51,79% dos votos válidos.
 - Este artigo não avalia o governo como bom ou ruim e não recomenda voto.
 
@@ -298,6 +301,10 @@ Não existe resposta única, e este espaço não vai dar uma.
 - g1, projeto Promessas dos Políticos, balanço das promessas de Lula até 30 de junho de 2026 (consultado por meio de reportagens que o reproduzem, como a da Revista Coité, de 14 de agosto de 2026, e a do News Rondônia, de 22 de julho de 2026)
 - Folha de S.Paulo, balanço das promessas de Lula na metade do mandato, republicado pelo Jornal de Brasília (19 de janeiro de 2025)
 - Gazeta do Povo, coluna de opinião "Lula disse, mas não fez", de Fabio Marcelo Calsavara (2 de agosto de 2026)
+- Agência Brasil, "Lula assina medida provisória que cria Ministério da Segurança Pública" (3 de dezembro de 2026)
+- Folha de Pernambuco, "Polícia Federal, Abin e mais: saiba o que muda com a criação do Ministério da Segurança Pública" (3 de dezembro de 2026)
+- Estadão Conteúdo, via O Liberal, "Lula publica MP que oficializa a criação do Ministério da Segurança Pública" (4 de dezembro de 2026), e NC News, sobre a MP 1.405/2026 (4 de dezembro de 2026)
+- Exame, "PEC da Segurança: entenda o que muda com projeto aprovado pela Câmara" (5 de março de 2026)
 - Câmara dos Deputados, "Sancionada lei que recria o programa Bolsa Família" (Lei 14.601, de 2023)
 - Legisweb, "Sancionada isenção do Imposto de Renda para quem ganha até R$ 5 mil por mês" (27 de novembro de 2025)
 - Congresso em Foco, "Lula retoma promessa de isentar IR até R$ 5 mil" (11 de outubro de 2024)
@@ -307,7 +314,6 @@ Não existe resposta única, e este espaço não vai dar uma.
 - Tesouro Nacional, apresentação do resultado fiscal de dezembro de 2025 (janeiro de 2026)
 - InvestNews, "Salário mínimo em 2026" (atualizado em 18 de agosto de 2026)
 - Brasil de Fato, "Dino suspende manobra do Congresso para retomar emendas do orçamento secreto" (21 de dezembro de 2025)
-- Bahia Notícias e Diário de Pernambuco, manchetes sobre a saída do ministro Ricardo Lewandowski e a PEC da Segurança Pública (janeiro de 2026; textos não consultados)
 - Cenário Energia, "STF homologa integralmente acordo entre União e Axia" (12 de dezembro de 2025), e STF, "STF discute homologação de acordo que redefine participação da União na Eletrobras" (27 de novembro de 2025)
 - Jornal do Brasil, "Brasil sai do Mapa da Fome, indica relatório da ONU" (28 de julho de 2025), sobre o relatório SOFI 2025 da FAO
 - Olhar Digital, "Área desmatada na Amazônia é a menor em 11 anos, diz INPE" (30 de outubro de 2025), sobre o Prodes

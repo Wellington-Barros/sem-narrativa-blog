@@ -26,11 +26,11 @@ d.text((x0,60),'EMENDA CONSTITUCIONAL 141, DE 16/10/2026',font=med(20),fill=(200
 d.line([(x0+14,118),(x0+14,500)],fill=(90,86,150,255),width=3)
 PU=(70,60,160); AM=(120,84,20); BL=(40,80,120)
 rows=[('Emenda promulgada','2 folgas e até 40 h, sem corte de salário','CONFIRMADO',white,PU),
-      ('Dezembro de 2026','Limite cai para 42 horas semanais','DADO',(170,205,240),BL),
-      ('Dezembro de 2027','Limite chega a 40 horas semanais','DADO',(170,205,240),BL),
+      ('16 de dezembro de 2026','Limite caiu para 42 horas semanais','EM VIGOR',white,PU),
+      ('16 de dezembro de 2027','Limite chega a 40 horas semanais','PRÓXIMA ETAPA',(170,205,240),BL),
       ('"O governo recuou"','Checagens: falso, a emenda segue valendo','FALSO',(255,140,140),(120,30,40)),
       ('PEC paralela no Senado','Para escalas especiais, não apresentada','PENDENTE',amber,AM),
-      ('Dia exato da 1ª etapa','15 ou 16/12, conforme a fonte','NÃO SE SABE',amber,AM)]
+      ('STF, 15 de dezembro','Manteve a data e a transição por 8 a 2','CONFIRMADO',white,PU)]
 y=108
 for t,txt,tag,col,bg in rows:
     d.ellipse([x0+6,y+10,x0+22,y+26],fill=col+(255,))
@@ -52,7 +52,7 @@ bx0,by0=62,214
 bx1,by1=bx0+bb[2]-bb[0]+34,by0+82
 d.rectangle([bx0,by0,bx1,by1],fill=box)
 d.text((bx0+17,by0+4-bb[1]+8),t,font=f,fill=white)
-for i,s2 in enumerate(['O que já vale, o que muda em','dezembro e se o governo','recuou.']):
+for i,s2 in enumerate(['O que já vale, o que o STF','decidiu e se o governo','recuou.']):
     d.text((72,340+i*42),s2,font=med(33),fill=(235,235,245))
 ov=Image.new('RGBA',(W,H),(0,0,0,0))
 od=ImageDraw.Draw(ov)
@@ -60,5 +60,6 @@ pts=[(x,548+16*math.sin(x/190.0)+8*math.sin(x/70.0)) for x in range(0,W+1,4)]
 od.polygon(pts+[(W,H),(0,H)],fill=(124,76,214,235))
 im=Image.alpha_composite(im.convert('RGBA'),ov).convert('RGB')
 im.save('/home/claude/sem-narrativa-blog/src/assets/capa-fim-da-escala-6x1-emenda-141.jpg',quality=92)
-im.save('/tmp/claude-0/-home-claude/c5e7ca45-0eaf-508c-a000-91a4b7e92bad/scratchpad/capa-6x1.png')
+import sys
+if len(sys.argv)>1: im.save(sys.argv[1])
 print(im.size, bx1)

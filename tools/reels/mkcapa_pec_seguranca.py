@@ -28,7 +28,7 @@ rows=[('2025','GOVERNO','ind','Governo Lula envia a PEC ao Congresso','w'),
       ('4/3','CÂMARA','ind','Aprovada por 487 a 15 e 461 a 14, com mudanças','w'),
       ('3/11','SENADO','ind','Aprovada por 73 a 0 e 75 a 0, sem mudanças','w'),
       ('38 a 36','MAIORIDADE','amb','Redução da maioridade penal fica de fora','a'),
-      ('Próximo','PROMULGAÇÃO','gry','Alcolumbre prevê a sessão em cerca de 15 dias','g')]
+      ('3/12','PROMULGADA','ind','Vira a Emenda Constitucional 142','w')]
 cols={'ind':((70,60,160),white),'amb':((92,66,22),amber),'gry':((62,60,92),(196,196,214))}
 dot={'w':(236,234,248),'a':amber,'g':(120,118,150)}
 y0=130; step=84

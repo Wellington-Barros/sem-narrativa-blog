@@ -23,11 +23,11 @@ F='/usr/share/fonts/opentype/inter/'
 bold=lambda s: ImageFont.truetype(F+'Inter-Bold.otf',s)
 med=lambda s: ImageFont.truetype(F+'Inter-Medium.otf',s)
 white=(255,255,255); amber=(246,184,72)
-d.text((650,64),'APURAÇÃO DA AP ATÉ 10 DE NOVEMBRO DE 2026',font=med(17),fill=(200,200,225))
-rows=[('54','SENADO','ind','Democratas têm pelo menos 54 de 100; republicanos, 44','w'),
-      ('255','CÂMARA','ind','Democratas têm pelo menos 255 de 435; maioria: 218','w'),
-      ('5','GOVERNADORES','ind','Estados que passaram para os democratas','w'),
-      ('2','EM ABERTO','amb','Senado: Mississippi e Alasca, com democratas à frente','a'),
+d.text((650,64),'RESULTADO FINAL, CONTAGEM DA AP',font=med(17),fill=(200,200,225))
+rows=[('56','SENADO','ind','Democratas têm 56 de 100; republicanos, 44','w'),
+      ('9','SENADO','ind','Cadeiras que passaram para os democratas','w'),
+      ('260','CÂMARA','ind','Democratas têm 260 de 435; republicanos, 175','w'),
+      ('6','GOVERNADORES','ind','Estados que passaram para os democratas','w'),
       ('3/1','POSSE','gry','Novo Congresso assume em 2027; Trump segue até 2029','g')]
 cols={'ind':((70,60,160),white),'amb':((92,66,22),amber),'gry':((62,60,92),(196,196,214))}
 dot={'w':(236,234,248),'a':amber,'g':(120,118,150)}
@@ -53,7 +53,7 @@ bb=d.textbbox((0,0),t,font=f)
 bx0,by0=62,222; bx1,by1=bx0+bb[2]-bb[0]+34,by0+78
 d.rectangle([bx0,by0,bx1,by1],fill=box)
 d.text((bx0+17,by0+4-bb[1]+8),t,font=f,fill=white)
-for i,s2 in enumerate(['Os números, o que ainda está','em aberto e o que muda','para Trump.']):
+for i,s2 in enumerate(['Os resultados finais, o que','disseram os eleitores e o que','muda para Trump.']):
     d.text((72,340+i*42),s2,font=med(31),fill=(235,235,245))
 ov=Image.new('RGBA',(W,H),(0,0,0,0)); od=ImageDraw.Draw(ov)
 pts=[(x,560+14*math.sin(x/190.0)+7*math.sin(x/70.0)) for x in range(0,W+1,4)]

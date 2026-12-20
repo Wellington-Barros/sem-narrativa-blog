@@ -1,8 +1,8 @@
 ---
 title: 'Como funcionam as emendas parlamentares'
-description: 'Entenda de forma simples o que são as emendas parlamentares, quanto dinheiro elas movimentam no Orçamento de 2026, os tipos que existem, o que foi o "orçamento secreto" e por que o tema virou disputa entre Congresso, governo e STF.'
+description: 'Entenda de forma simples o que são as emendas parlamentares, quanto dinheiro elas movimentam nos Orçamentos de 2026 e de 2027, os tipos que existem, o que foi o "orçamento secreto" e por que o tema virou disputa entre Congresso, governo e STF.'
 pubDate: 'Sep 11 2026'
-updatedDate: 'Nov 22 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Como Funciona'
 heroImage: '../../assets/capa-emendas-parlamentares.jpg'
 ---
@@ -12,8 +12,8 @@ Você já deve ter visto uma placa de obra com a frase "recurso de emenda parlam
 ## Resumo rápido
 
 - **O que é:** emenda parlamentar é uma mudança que deputados e senadores fazem no Orçamento da União para mandar dinheiro público para obras, serviços ou projetos, geralmente nos estados e cidades onde têm eleitores.
-- **Quanto é:** o Orçamento de 2026 reservou cerca de **R$ 61 bilhões** em emendas. Desse total, **R$ 49,9 bilhões** ficam sob indicação direta dos parlamentares.
-- **Os três tipos:** individuais (R$ 26,6 bilhões em 2026), de bancada estadual (R$ 11,2 bilhões) e de comissão (R$ 12,1 bilhões). As duas primeiras são de pagamento obrigatório.
+- **Quanto é:** o Orçamento de 2026 reservou cerca de **R$ 61 bilhões** em emendas. Desse total, **R$ 49,9 bilhões** ficam sob indicação direta dos parlamentares. Para 2027, o Congresso aprovou em 17 de dezembro um valor recorde de **R$ 68,7 bilhões**, dos quais **R$ 57,4 bilhões** sob indicação direta. O Orçamento de 2027 ainda depende da sanção de Lula.
+- **Os três tipos:** individuais (R$ 26,6 bilhões em 2026 e R$ 28,5 bilhões em 2027), de bancada estadual (R$ 11,2 bilhões e R$ 16,3 bilhões) e de comissão (R$ 12,1 bilhões e R$ 12,7 bilhões). As duas primeiras são de pagamento obrigatório.
 - **O "orçamento secreto":** foi o uso das emendas de relator, entre 2020 e 2022, sem transparência sobre quem pedia o dinheiro. O STF declarou o modelo inconstitucional em dezembro de 2022.
 - **O debate:** quem defende diz que as emendas aproximam o dinheiro das necessidades locais. Quem critica diz que o volume cresceu demais e tira do governo a capacidade de planejar.
 
@@ -25,7 +25,7 @@ As emendas são essas mudanças. Durante a tramitação, deputados e senadores i
 
 Depois que o Orçamento é aprovado e sancionado, cabe ao governo **executar** o gasto, ou seja, empenhar e pagar. É nessa etapa que surgem boa parte das disputas, porque nem toda emenda tem pagamento obrigatório.
 
-## Quanto dinheiro está em jogo em 2026
+## Quanto dinheiro está em jogo em 2026 e em 2027
 
 O Orçamento de 2026 (Lei 15.346, de 2026) foi aprovado pelo Congresso em dezembro de 2025 e sancionado em janeiro, com veto a cerca de R$ 400 milhões em emendas. Os números principais:
 
@@ -33,7 +33,15 @@ O Orçamento de 2026 (Lei 15.346, de 2026) foi aprovado pelo Congresso em dezemb
 - **Sob indicação direta dos parlamentares:** R$ 49,9 bilhões, divididos entre emendas individuais (R$ 26,6 bilhões), de bancada (R$ 11,2 bilhões) e de comissão (R$ 12,1 bilhões).
 - **O restante,** cerca de R$ 11,5 bilhões, foi incluído por emendas em despesas dos ministérios e fica sob controle do governo.
 
-Para comparação, o valor aprovado foi de cerca de R$ 53 bilhões no Orçamento de 2025. Para 2027, a proposta enviada pelo governo em agosto de 2026 prevê R$ 44,8 bilhões só para as emendas individuais e de bancada. Nos últimos anos, o Congresso tem aprovado valores maiores do que os previstos na proposta inicial.
+Para comparação, o valor aprovado foi de cerca de R$ 53 bilhões no Orçamento de 2025.
+
+**O Orçamento de 2027.** O Congresso aprovou o Orçamento de 2027 na noite de 17 de dezembro de 2026, em sessão conjunta, com relatoria do senador **Eduardo Braga (MDB-AM)**. Ele reserva **R$ 68,7 bilhões** em emendas, valor recorde, segundo a Gazeta do Povo e o SBT News:
+
+- **Sob indicação direta dos parlamentares:** R$ 57,4 bilhões. São R$ 28,5 bilhões em emendas individuais, R$ 16,3 bilhões de bancada e R$ 12,7 bilhões de comissão, segundo o Metrópoles. Somados, os três dão R$ 57,5 bilhões, por causa do arredondamento.
+- **O restante,** R$ 11,3 bilhões, foi incluído em despesas dos ministérios. Os parlamentares indicaram esses gastos, mas, segundo Braga, eles ficam sob gestão do Executivo.
+- **Comparado com a proposta do governo:** a proposta enviada em agosto previa R$ 44,8 bilhões para as emendas individuais e de bancada. O valor aprovado para essas duas ficou igual. O que cresceu foram as emendas de comissão e os valores incluídos nos ministérios.
+- **Um corte possível:** a Emenda Constitucional 143, do ajuste fiscal, promulgada em 11 de dezembro, prevê que certas emendas recebam 90% do valor, ou seja, um corte de 10%, se a dívida pública crescer em relação ao PIB. O relator manteve os valores cheios no texto. Eventuais cortes devem ser feitos por bloqueio durante o ano, segundo a Gazeta do Povo.
+- **Próximo passo:** o texto vai para a sanção de Lula, que pode vetar trechos.
 
 ## Os três tipos de emenda
 
@@ -67,13 +75,14 @@ Em 2026, um ponto novo chamou atenção: a Lei de Diretrizes Orçamentárias obr
 
 ## Onde as versões não batem
 
-- **"R$ 61 bilhões" ou "R$ 49,9 bilhões"?** Os dois números aparecem no noticiário. O primeiro soma tudo o que entrou no Orçamento por emendas. O segundo considera só o que fica sob indicação direta dos parlamentares. Os R$ 11,5 bilhões de diferença foram incluídos por emendas, mas ficam sob gestão dos ministérios.
+- **"R$ 61 bilhões" ou "R$ 49,9 bilhões"?** Os dois números aparecem no noticiário. O primeiro soma tudo o que entrou no Orçamento por emendas. O segundo considera só o que fica sob indicação direta dos parlamentares. Os R$ 11,5 bilhões de diferença foram incluídos por emendas, mas ficam sob gestão dos ministérios. Em 2027, vale a mesma lógica para os R$ 68,7 bilhões e os R$ 57,4 bilhões.
+- **Quanto foi em 2025?** Usamos cerca de R$ 53 bilhões. O Metrópoles fala em R$ 58,4 bilhões em 2025 e R$ 53,4 bilhões em 2024. As reportagens consultadas não explicam a diferença.
 - **Emenda é "verba do deputado"?** Não exatamente. O dinheiro é público e é executado pelo governo, por estados ou por municípios. O parlamentar indica o destino, mas não administra o recurso.
 
 ## O que ainda não se sabe
 
 - Quanto do valor previsto para 2026 será efetivamente **pago** até o fim do ano. Valor aprovado e valor pago costumam ser diferentes.
-- Qual será o valor final das emendas no **Orçamento de 2027**, que ainda está em análise no Congresso.
+- Se Lula vai **vetar** emendas na sanção do Orçamento de 2027 e quanto pode ser **bloqueado** durante o ano pela regra do ajuste fiscal.
 - Se as novas regras de transparência vão resolver as críticas sobre as emendas de comissão e as emendas Pix, ou se o STF vai voltar a intervir.
 
 ## Como ler
@@ -97,7 +106,7 @@ Em 2026, um ponto novo chamou atenção: a Lei de Diretrizes Orçamentárias obr
 - Emendas individuais são obrigatórias desde a Emenda Constitucional 86, de 2015, e as de bancada desde a Emenda Constitucional 100, de 2019. Metade das individuais deve ir para a saúde.
 - O STF declarou inconstitucional o uso das emendas de relator, o "orçamento secreto", em dezembro de 2022, por 6 votos a 5.
 - A Lei Complementar 210, de 2024, criou regras de transparência e rastreabilidade para as emendas.
-- A proposta de Orçamento de 2027 prevê R$ 44,8 bilhões para emendas individuais e de bancada.
+- O Orçamento de 2027, aprovado pelo Congresso em 17 de dezembro de 2026, reserva R$ 68,7 bilhões em emendas, valor recorde: R$ 57,4 bilhões sob indicação direta (R$ 28,5 bilhões individuais, R$ 16,3 bilhões de bancada e R$ 12,7 bilhões de comissão) e R$ 11,3 bilhões em despesas dos ministérios. O texto vai à sanção.
 
 ## Fontes consultadas para este artigo
 
@@ -109,5 +118,8 @@ Em 2026, um ponto novo chamou atenção: a Lei de Diretrizes Orçamentárias obr
 - Lei Complementar 210, de 2024
 - STF, julgamento das ADPFs 850, 851, 854 e 1014 (emendas de relator, dezembro de 2022)
 - Hoje em Dia e Jornal Grande Bahia, sobre a proposta de Orçamento de 2027 (agosto de 2026)
+- Gazeta do Povo, "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas" (17 de dezembro de 2026)
+- Metrópoles, "Congresso aprova Orçamento 2027 com emendas recordes e promessas de Lula" (18 de dezembro de 2026)
+- SBT News, "Congresso aprova Orçamento de 2027 com superávit acima da meta" (18 de dezembro de 2026), e SP Diário, "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas parlamentares" (18 de dezembro de 2026)
 
 Veja também: [Linha do tempo das emendas parlamentares](/blog/linha-do-tempo-emendas-parlamentares), [PEC, lei, medida provisória e decreto: qual é a diferença](/blog/pec-lei-medida-provisoria-decreto-diferenca) e [Decisões monocráticas do STF](/blog/decisoes-monocraticas-stf).
