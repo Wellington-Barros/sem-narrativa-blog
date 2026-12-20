@@ -1,23 +1,26 @@
 ---
 title: 'O que aconteceu no Paraguai: a crise do Ueno Bank, a destituição de Santiago Peña e a prisão do ex-presidente'
-description: 'Em 3 de novembro de 2026 o Ueno Bank foi tomado pelo banco central do Paraguai, e milhões de pessoas ficaram sem acesso às contas. Em quatro dias, o presidente Santiago Peña anunciou a renúncia, foi destituído pelo Senado por 44 a 0 e teve a prisão preventiva decretada. Veja a linha do tempo, o que está confirmado, o que são acusações e o que ainda não se sabe.'
+description: 'Em 3 de novembro de 2026 o Ueno Bank foi tomado pelo banco central do Paraguai, e milhões de pessoas ficaram sem acesso às contas. Em quatro dias, o presidente Santiago Peña anunciou a renúncia, foi destituído pelo Senado por 44 a 0 e teve a prisão preventiva decretada. Depois, foi levado a uma prisão militar, e a investigação chegou à esposa, ao irmão e a um ex-ministro. Veja a linha do tempo, o que está confirmado, o que são acusações e o que ainda não se sabe.'
 pubDate: 'Nov 06 2026'
-updatedDate: 'Nov 11 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-paraguai-ueno-bank-crise-2026.jpg'
 ---
 
+> **Atualização (20 de dezembro de 2026):** Peña continua em prisão preventiva, agora na prisão militar de Viñas Cué, para onde foi levado em 16 de novembro. O Ministério Público ampliou as acusações contra ele, e a investigação passou a incluir a ex-primeira-dama Leticia Ocampos, o irmão Francisco Peña e o ex-ministro da Economia Carlos Fernández Valdovinos. Veja a seção "Depois da prisão".
+>
 > **Atualização (11 de novembro de 2026):** na sexta-feira, 6 de novembro, o Senado destituiu Santiago Peña por 44 votos a 0, e o vice, Pedro Alliana, assumiu a Presidência. No sábado, 7, um juiz decretou a prisão preventiva de Peña, que foi formalmente acusado (imputado) pelo Ministério Público. O artigo foi reescrito para incluir esses fatos.
 
 Em 3 de novembro de 2026, o banco central do Paraguai tomou o controle de um banco digital chamado **Ueno Bank**. Milhões de pessoas ficaram sem conseguir usar suas contas, e o dinheiro de aposentadorias também ficou preso. Em quatro dias, o problema do banco virou a maior crise política do país em anos: o presidente **Santiago Peña** anunciou que renunciaria, a Câmara aprovou o impeachment, o Senado o tirou do cargo e a Justiça mandou prendê-lo de forma preventiva.
 
-Este artigo organiza os fatos em ordem cronológica e separa o que **está confirmado**, o que é **acusação** e o que **ainda não se sabe**. Quando uma informação vem de uma única fonte, o texto avisa. Tudo aqui reflete o que foi publicado até 10 de novembro de 2026.
+Este artigo organiza os fatos em ordem cronológica e separa o que **está confirmado**, o que é **acusação** e o que **ainda não se sabe**. Quando uma informação vem de uma única fonte, o texto avisa. Tudo aqui reflete o que foi publicado até 20 de dezembro de 2026.
 
 ## Resumo rápido
 
 - **O que está confirmado:** o banco central do Paraguai (BCP) tomou o Ueno Bank, as contas foram bloqueadas e o fundo de garantia começou a devolver o dinheiro. A Câmara votou 78 a 0 pelo impeachment de Peña, e o **Senado o destituiu por 44 a 0** em 6 de novembro. **Pedro Alliana**, que era o vice, assumiu e governa até agosto de 2028.
 - **A renúncia não valeu:** Peña anunciou a renúncia em vídeo no dia 5, mas o Congresso nunca a votou. Como foi destituído, ele **perdeu o direito a ser senador vitalício** e a proteção legal que vem com o cargo.
-- **A Justiça:** em 7 de novembro, o juiz Humberto Otazú decretou a **prisão preventiva** de Peña, que está detido numa unidade militar em Assunção. O Ministério Público o acusa formalmente (imputação) de lesão de confiança e administração em proveito próprio. O ex-presidente do banco central, Carlos Carvallo, também está preso.
+- **A Justiça:** em 7 de novembro, o juiz Humberto Otazú decretou a **prisão preventiva** de Peña. Desde 16 de novembro, ele está na **prisão militar de Viñas Cué**, em Assunção. O Ministério Público o acusa formalmente (imputação) de lesão de confiança, administração em proveito próprio, associação criminosa, lavagem de dinheiro, corrupção passiva agravada e enriquecimento ilícito. Segundo o ABC Color, a prisão preventiva pode durar até novembro de 2027. O ex-presidente do banco central, Carlos Carvallo, também está preso.
+- **A família e o governo:** o irmão de Peña, Francisco, e o ex-ministro da Economia Carlos Fernández Valdovinos tiveram a prisão preventiva decretada. A ex-primeira-dama Leticia Ocampos está em prisão domiciliar com tornozeleira.
 - **O que Peña diz:** nega qualquer irregularidade, segundo a MercoPress, e não quis depor. A defesa afirma que ele não participou das operações do banco e que não há risco de fuga.
 - **Importante:** prisão preventiva e acusação formal **não são condenação**. Peña ainda não foi julgado pela Justiça.
 
@@ -81,6 +84,20 @@ O banco central anunciou que tomou o Ueno. Segundo a Euronews, o aplicativo, os 
 - **Busca e apreensão:** o Ministério Público fez buscas na casa de Peña em San Bernardino, a cerca de 50 km de Assunção, segundo a Folha de Pernambuco, com informações de agências. A reportagem não diz o que foi levado.
 - **Prejuízo:** o Ministério Público estimou um prejuízo **preliminar de US$ 809,5 milhões**, somando depósitos em moeda local e recursos em dólar de órgãos públicos, como o instituto de previdência (IPS), Itaipu, Yacyretá e a estatal de energia ANDE, segundo o O Liberal, com informações do ABC Color.
 
+## Depois da prisão: de 16 de novembro a 20 de dezembro
+
+*Seção acrescentada em 20 de dezembro de 2026.*
+
+- **16 de novembro, a prisão militar:** o juiz Osmar Legal mandou transferir Peña do Regimento Escolta Presidencial para a prisão militar de Viñas Cué, em Assunção. A decisão veio depois que o ministro da Defesa, Óscar González, confirmou que havia uma academia montada só para Peña no regimento, segundo o Diario Vanguardia e o ADN Digital. No mesmo dia, Pedro Alliana destituiu o comandante do regimento. Era o aniversário de 48 anos de Peña, segundo o ABC Color. A defesa chamou a transferência de "arbitrariedade", segundo o mesmo jornal.
+- **20 de novembro, os celulares:** o juiz Osmar Legal autorizou extrair os dados dos três celulares apreendidos com Peña, num período de janeiro de 2023 a novembro de 2026, segundo o La Patilla.
+- **23 a 25 de novembro, o irmão:** Francisco Peña, irmão do ex-presidente, e a esposa dele, Rocío Caballero Bosch, foram detidos em 23 de novembro. Em 25 de novembro, o juiz Osmar Legal decretou a prisão preventiva de Francisco, suspeito de lavagem de dinheiro e associação criminosa numa operação imobiliária de 2,7 milhões de euros feita por meio da empresa PEAR S.R.L., segundo a Europa Press. Rocío ficou em prisão domiciliar com tornozeleira, segundo o 24 Horas. A suspeita surgiu do depoimento de Julio Rey, ex-vice-presidente do Ueno, que também está preso, segundo o ABC Color, citado pela Primicias.
+- **24 de novembro, mais acusações:** o Ministério Público ampliou a imputação contra Santiago Peña, que passou a incluir lavagem de dinheiro e corrupção passiva agravada, segundo o Noticias NQN.
+- **27 e 28 de novembro, o ex-ministro:** Carlos Fernández Valdovinos, ministro da Economia de Peña de agosto de 2023 a março de 2026, se entregou à Justiça e teve a prisão preventiva decretada, na antiga penitenciária de Tacumbú. Ele é acusado de administração em proveito próprio, lavagem de dinheiro, corrupção passiva agravada e associação criminosa. Os promotores dizem que ele teria autorizado a aplicação de cerca de US$ 38,8 milhões de dinheiro público no Ueno e assinado em agosto um contrato de consultoria com o Grupo Vázquez, segundo a Vanguardia e o Canal 12 Misiones.
+- **1 e 2 de dezembro, a ex-primeira-dama:** Leticia Ocampos foi detida em 1º de dezembro e, no dia seguinte, acusada junto com Peña de enriquecimento ilícito e lavagem de dinheiro, numa nova causa sobre a casa de veraneio do casal em San Bernardino. Segundo a Vanguardia, a investigação encontrou pagamentos em dinheiro vivo de cerca de US$ 350 mil para a casa. O próprio Ministério Público pediu prisão domiciliar, por não ver risco de fuga, e o juiz Osmar Legal a decretou com tornozeleira, além de congelar os bens dela, segundo a EFE e o Latin Times.
+- **6 de dezembro, o prazo da prisão:** segundo o ABC Color, a acusação de enriquecimento ilícito aumentou o prazo possível da prisão preventiva de Peña de 6 meses para 1 ano, até novembro de 2027.
+
+No total, cerca de vinte pessoas foram presas no caso até o começo de dezembro, segundo a EFE, citada pelo Emol. Não encontramos manifestação da defesa de Peña sobre as novas acusações. **Todas são acusações, e não condenações.**
+
 ## O novo governo e o dinheiro dos clientes
 
 - Alliana prometeu ressarcir os clientes afetados, com atenção aos mais vulneráveis, segundo a EFE.
@@ -140,7 +157,7 @@ A diferença importa, segundo a AP e a MercoPress:
 
 ## Investigações
 
-Segundo a AP, o procurador-geral, Emiliano Rolón Fernández, mandou abrir três investigações criminais sobre a crise do Ueno. Elas examinam a fiscalização do banco, o tratamento dado à quebra e a aplicação de dinheiro público no banco. Depois da destituição, Peña e Carvallo foram **formalmente acusados (imputados)**, e o juiz decretou a prisão preventiva dos dois. Segundo a Folha de Pernambuco, oito dirigentes do banco estão detidos.
+Segundo a AP, o procurador-geral, Emiliano Rolón Fernández, mandou abrir três investigações criminais sobre a crise do Ueno. Elas examinam a fiscalização do banco, o tratamento dado à quebra e a aplicação de dinheiro público no banco. Depois da destituição, Peña e Carvallo foram **formalmente acusados (imputados)**, e o juiz decretou a prisão preventiva dos dois. Segundo a Folha de Pernambuco, oito dirigentes do banco estavam detidos em 8 de novembro. Até o começo de dezembro, eram cerca de vinte presos no caso, segundo a EFE, incluindo parentes de Peña e um ex-ministro.
 
 **Imputação é o começo do processo, não o fim.** A Justiça ainda vai analisar as provas, e os acusados ainda podem se defender e recorrer.
 
@@ -162,8 +179,8 @@ Segundo o El Argentino Diario, o juiz Rodrigo Estigarribia proibiu a venda ou a 
 
 ## O que ainda não se sabe
 
-- **Se a defesa vai recorrer** da prisão preventiva ou levar o julgamento político à Suprema Corte e a tribunais internacionais, como disse que poderia fazer. Até 10 de novembro, não encontramos recurso apresentado.
-- **Quanto tempo Peña ficará preso** e quando o processo vai a julgamento.
+- **Se a defesa vai recorrer** da prisão preventiva ou levar o julgamento político à Suprema Corte e a tribunais internacionais, como disse que poderia fazer. Até 20 de dezembro, não encontramos decisão sobre recurso dele.
+- **Quanto tempo Peña ficará preso** e quando o processo vai a julgamento. Segundo o ABC Color, a prisão preventiva pode durar até novembro de 2027.
 - **Se as acusações serão provadas.** A imputação e a prisão preventiva não significam que Peña é culpado.
 - **O que foi apreendido** na casa de San Bernardino.
 - **Quanto do dinheiro dos clientes e do dinheiro público será recuperado**, e em quanto tempo. O prejuízo de US$ 809,5 milhões é uma estimativa preliminar da Promotoria.
@@ -209,7 +226,10 @@ Este espaço não vai dar uma resposta pronta.
 - Peña nega irregularidades e não quis depor. A defesa diz que ele não participou das operações do banco e contesta a legalidade do julgamento político.
 - O Ministério Público estimou prejuízo preliminar de US$ 809,5 milhões e acusa Peña de ter recebido dois empréstimos do Ueno, de cerca de US$ 500 mil, em maio de 2024. São acusações ainda não julgadas.
 - Até o fim da semana, cerca de 1,2 milhão de pessoas receberam cerca de US$ 160 milhões do fundo de garantia, segundo o governo e o banco central.
-- Este artigo não afirma que Peña cometeu crime nem avalia o mérito das acusações. Ele reúne o que foi publicado até 10 de novembro de 2026 e atribui cada informação à sua fonte.
+- Em 16 de novembro, Peña foi transferido para a prisão militar de Viñas Cué, depois da denúncia de uma academia montada para ele no Regimento Escolta Presidencial.
+- As acusações contra Peña foram ampliadas e passaram a incluir associação criminosa, lavagem de dinheiro, corrupção passiva agravada e enriquecimento ilícito. Segundo o ABC Color, a prisão preventiva pode durar até novembro de 2027.
+- O irmão de Peña, Francisco (25 de novembro), e o ex-ministro da Economia Carlos Fernández Valdovinos (28 de novembro) tiveram a prisão preventiva decretada. A ex-primeira-dama Leticia Ocampos está em prisão domiciliar com tornozeleira desde 2 de dezembro.
+- Este artigo não afirma que Peña ou qualquer outro acusado cometeu crime nem avalia o mérito das acusações. Ele reúne o que foi publicado até 20 de dezembro de 2026 e atribui cada informação à sua fonte.
 
 ## Fontes consultadas para este artigo
 
@@ -227,6 +247,13 @@ Este espaço não vai dar uma resposta pronta.
 - Minuto60, "Expresidente de Paraguay Santiago Peña, en prisión preventiva: ¿qué viene para él?" (novembro de 2026)
 - O Liberal, "Paraguai: MP estima prejuízo de US$ 809 mi em caso Ueno; Justiça bloqueia bens de Peña" (8 de novembro de 2026, com informações do ABC Color e da Reuters)
 - Folha de Pernambuco, "Ministério Público faz busca e apreensão na casa do ex-presidente do Paraguai" (8 de novembro de 2026)
+- ABC Color, "Defensa de Santiago Peña denuncia arbitrariedad y daño a la integridad psíquica por cambio de reclusorio" (21 de novembro de 2026) e "Caso Ueno: Santiago Peña estará con prisión preventiva hasta noviembre de 2027" (6 de dezembro de 2026)
+- Diario Vanguardia, "Regalo de cumpleaños: cortan los privilegios de Peña y ordenan su traslado a Viñas Cue" (16 de novembro de 2026), e ADN Digital, "Se acabaron los privilegios: Peña irá a la prisión de Viñas Cué" (16 de novembro de 2026)
+- La Patilla, "Juez paraguayo autoriza extraer información de los tres teléfonos móviles de Santiago Peña" (20 de novembro de 2026)
+- Europa Press, via Diario Estrategia, "En prisión provisional el hermano del expresidente de Paraguay Santiago Peña por el caso Ueno Bank" (25 de novembro de 2026), 24 Horas (Chile), sobre Rocío Caballero Bosch, La Estrella de Panamá, sobre a detenção de 23 de novembro, e Primicias, com informações do ABC Color
+- Noticias NQN, "La causa Ueno Bank suma nuevas acusaciones contra el expresidente Santiago Peña y su entorno familiar" (24 de novembro de 2026)
+- EFE, via Diario de Yucatán, sobre a prisão preventiva de Carlos Fernández Valdovinos (28 de novembro de 2026), Vanguardia, sobre os US$ 38,8 milhões (28 de novembro de 2026), e Canal 12 Misiones, sobre o contrato com o Grupo Vázquez
+- EFE, via Emol, "Ordenan arresto domiciliario con tobillera para la exprimera dama paraguaya por caso Ueno Bank" (3 de dezembro de 2026), Vanguardia, sobre os pagamentos em dinheiro (2 de dezembro de 2026), e Latin Times (2 de dezembro de 2026)
 - A CNN não pôde ser aberta por restrição do próprio site. Reportagens de Infobae, NBC News e UPI apareceram nas buscas, mas não foram abertas para este artigo.
 
 Veja também: [Como funciona um processo de impeachment](/blog/processo-de-impeachment) e [O que é foro privilegiado e por que ele existe](/blog/foro-privilegiado).

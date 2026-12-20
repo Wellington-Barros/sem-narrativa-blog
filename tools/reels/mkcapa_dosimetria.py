@@ -27,7 +27,7 @@ d.text((650,64),'O QUE CIRCULA SOBRE A LEI',font=med(17),fill=(200,200,225))
 red=(210,73,63); grn=(46,158,91); orn=(208,138,28); blu=(96,140,232)
 rows=[('STF aprovou anistia','A lei muda o cálculo e não apaga condenações','FALSO',red),
       ('A pena de Bolsonaro já caiu','Cada condenado precisa pedir o recálculo','AINDA NÃO',red),
-      ('Pena cai para 22 anos','Conta da imprensa, e Moraes ainda decide','ESTIMATIVA',orn),
+      ('Pena cai para 22 anos','É o pedido da defesa, e Moraes ainda decide','PEDIDO',orn),
       ('STF proibiu qualquer anistia','Está no voto de Moraes, e dois ministros discordaram','EXAGERADO',orn),
       ('STF validou a lei','15 de dezembro, por 8 votos a 2','FATO',grn)]
 y=118

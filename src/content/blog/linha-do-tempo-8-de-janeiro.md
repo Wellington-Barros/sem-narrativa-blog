@@ -1,8 +1,8 @@
 ---
 title: 'Linha do tempo: os atos de 8 de janeiro de 2023 e seus desdobramentos'
-description: 'Uma cronologia factual dos atos de 8 de janeiro de 2023 em Brasília, das investigações, da condenação de Jair Bolsonaro e aliados, da Lei da Dosimetria e do julgamento em que o STF validou a lei, em dezembro de 2026.'
+description: 'Uma cronologia factual dos atos de 8 de janeiro de 2023 em Brasília, das investigações, da condenação de Jair Bolsonaro e aliados, da Lei da Dosimetria, do julgamento em que o STF validou a lei, em dezembro de 2026, e das primeiras penas recalculadas.'
 pubDate: 'Sep 23 2026'
-updatedDate: 'Dec 17 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-linha-do-tempo-8-de-janeiro.jpg'
 ---
@@ -15,7 +15,7 @@ Poucos eventos recentes geram tanta discussão quanto o 8 de janeiro de 2023. Po
 - **Os participantes:** até abril de 2026, segundo o STF, **1.402 pessoas** tinham sido condenadas, somando penas de prisão, penas alternativas e acordos de não persecução penal.
 - **A "trama golpista":** em setembro de 2025, a Primeira Turma do STF condenou Jair Bolsonaro a **27 anos e 3 meses** de prisão. A condenação transitou em julgado em novembro de 2025.
 - **Onde está Bolsonaro:** depois de cumprir pena numa unidade da Polícia Militar no Complexo da Papuda, ele está em **prisão domiciliar humanitária** desde março de 2026, decisão mantida em julho.
-- **Lei da Dosimetria:** promulgada em maio de 2026 depois da derrubada do veto de Lula, permite reduzir penas. Ficou suspensa por decisão do ministro Alexandre de Moraes até o julgamento. Em **15 de dezembro de 2026**, o STF **validou a lei**. A redução **não é automática**: cada condenado precisa pedir o recálculo da pena.
+- **Lei da Dosimetria:** promulgada em maio de 2026 depois da derrubada do veto de Lula, permite reduzir penas. Ficou suspensa por decisão do ministro Alexandre de Moraes até o julgamento. Em **15 de dezembro de 2026**, o STF **validou a lei**. A redução **não é automática**: cada condenado precisa pedir o recálculo da pena. Moraes começou a recalcular as penas em 17 de dezembro. O pedido de Bolsonaro ainda não foi decidido.
 - **Anistia:** não foi aprovada pelo Congresso.
 
 ## Antes do 8 de janeiro (outubro a dezembro de 2022)
@@ -73,7 +73,10 @@ Em paralelo, a Procuradoria-Geral da República denunciou um grupo acusado de pl
 - **2 e 6 de março de 2026:** Moraes nega novo pedido de prisão domiciliar, e a Primeira Turma confirma a decisão por unanimidade.
 - **24 de março de 2026:** depois de uma internação, Moraes concede **prisão domiciliar humanitária** por 90 dias, a contar da alta médica, com parecer favorável da PGR.
 - **12 de maio de 2026:** a defesa apresenta ao STF um pedido de **revisão criminal**, para tentar reverter a condenação.
+- **16 de junho de 2026:** a Procuradoria-Geral da República se manifesta contra a revisão criminal, por não ver fatos novos que justifiquem o pedido, segundo a Gazeta do Povo e a InfoMoney.
 - **3 de julho de 2026:** Moraes mantém Bolsonaro em prisão domiciliar humanitária, citando a melhora do quadro clínico e a ausência de falta grave.
+- **7 de outubro de 2026:** o ministro Nunes Marques, relator das duas revisões criminais apresentadas pela defesa, diz que só vai analisar o caso depois da eleição e que pretende levá-lo ao plenário, em data a ser marcada pelo presidente do STF, Edson Fachin, segundo o Congresso em Foco.
+- **12 de novembro de 2026:** a PGR se manifesta contra o novo pedido de revisão criminal. Para o procurador-geral, Paulo Gonet, a defesa não apresentou elementos capazes de justificar a revisão, segundo o Congresso em Foco.
 
 Bolsonaro também está **inelegível até 2030**, por uma decisão separada do TSE, de 2023, sobre a reunião em que ele questionou o sistema eleitoral diante de embaixadores estrangeiros. Na eleição de 2026, ele apoiou a candidatura do filho, o senador Flávio Bolsonaro, que perdeu o 2º turno para Lula.
 
@@ -88,6 +91,8 @@ O **PL da Dosimetria** (PL 2.162/2023) muda o Código Penal e a Lei de Execuçã
 - **19 de novembro de 2026:** Moraes libera as quatro ações para julgamento. Segundo reportagens, o julgamento no plenário virtual foi marcado para **4 a 15 de dezembro de 2026**.
 - **15 de dezembro de 2026:** o STF **valida a lei**. Cinco ministros acompanham integralmente o relator, Moraes, e Flávio Dino e André Mendonça acompanham com ressalvas. Luiz Fux reconhece a validade da lei, mas diverge da interpretação do relator. O presidente do STF, Edson Fachin, vota para derrubar a mudança na progressão de regime, por problemas na tramitação. Por isso, a maioria das reportagens fala em **8 votos a 2**, e alguns veículos contam 9 a 1.
 - **16 de dezembro de 2026:** a defesa de Bolsonaro pede a Moraes que a pena caia de 27 anos e 3 meses para **22 anos, 1 mês e 10 dias**.
+- **17 e 18 de dezembro de 2026:** Moraes começa a recalcular as penas dos condenados do 8 de janeiro, com prioridade para quem está preso e para as penas menores. São 37 revisões no primeiro dia e mais 30 no segundo, num total de 67, segundo a Agência Brasil. A pena da "Débora do Batom" cai de 14 anos para 9 anos e 6 meses.
+- **19 de dezembro de 2026:** mais 40 penas são recalculadas, segundo o portal Rede 98, que cita o STF. O total chegaria a 107. O pedido de Bolsonaro continua sem decisão.
 
 A redução de pena **não é automática**: cada condenado precisa pedir ao STF que recalcule a sua pena, e Moraes analisa caso a caso. No voto, ele defendeu que as penas continuem somadas quando os crimes vierem de mais de uma ação. Veja o que isso pode mudar para Bolsonaro em [Lei da Dosimetria: o que o STF decidiu e o que muda para Bolsonaro](/blog/lei-da-dosimetria-stf-bolsonaro).
 
@@ -105,13 +110,13 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 
 - **Quantos foram presos.** Os números de presos no dia 8 e no dia 9 variam entre as fontes, porque misturam detidos no local, no acampamento e os liberados depois da triagem. O número usado aqui é o de condenados, divulgado pelo próprio STF.
 - **"Bolsonaro está solto."** Não está. Ele cumpre a pena em prisão domiciliar humanitária, com monitoramento e restrições, por decisão de Moraes.
-- **"A Lei da Dosimetria já reduziu as penas."** Ainda não. O STF validou a lei em 15 de dezembro de 2026, mas cada condenado precisa pedir o recálculo, e Moraes decide caso a caso.
+- **"A Lei da Dosimetria já reduziu as penas."** Em parte. O STF validou a lei em 15 de dezembro de 2026, e Moraes já recalculou as penas de dezenas de condenados do 8 de janeiro. Mas cada condenado precisa pedir o recálculo, e a pena de Bolsonaro ainda não mudou.
 - **O papel do general Gonçalves Dias.** As imagens do Planalto foram interpretadas de formas opostas: como omissão, por críticos do governo, e como tentativa de conduzir os invasores para fora, segundo a defesa do general. Ele deixou o cargo em abril de 2023.
 
 ## O que ainda não se sabe
 
 - Quanto cada condenado, incluindo Bolsonaro, terá a pena reduzida, já que os pedidos serão analisados um a um.
-- Qual será a decisão sobre o pedido de revisão criminal de Bolsonaro.
+- Qual será a decisão sobre os pedidos de revisão criminal de Bolsonaro e quando o plenário vai julgá-los. Até a data desta atualização, não encontramos data marcada.
 - Se o novo Congresso, a partir de 2027, vai voltar a discutir a anistia.
 
 ## Como ler
@@ -133,7 +138,7 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 - Até abril de 2026: 1.402 condenados pelos atos (431 com prisão, 419 com penas alternativas, 552 acordos), segundo o STF.
 - 11 de setembro de 2025: Bolsonaro condenado a 27 anos e 3 meses pela Primeira Turma do STF, por 4 a 1. Trânsito em julgado em 25 de novembro de 2025.
 - Desde 24 de março de 2026, Bolsonaro cumpre pena em prisão domiciliar humanitária, mantida em 3 de julho.
-- Lei 15.402/2026 (Dosimetria): promulgada em 8 de maio de 2026, suspensa em 9 de maio por Moraes e validada pelo STF em 15 de dezembro de 2026. A redução depende de pedido individual.
+- Lei 15.402/2026 (Dosimetria): promulgada em 8 de maio de 2026, suspensa em 9 de maio por Moraes e validada pelo STF em 15 de dezembro de 2026. A redução depende de pedido individual. Moraes começou a recalcular as penas em 17 de dezembro; o pedido de Bolsonaro, de 16 de dezembro, ainda não foi decidido.
 - Bolsonaro está inelegível até 2030 por decisão do TSE de 2023.
 
 ## Fontes consultadas para este artigo
@@ -146,6 +151,10 @@ Desde 2023, o Congresso discute uma **anistia**, um perdão coletivo, para os co
 - Congresso em Foco e Correio da Manhã, sobre a liberação das ações para julgamento (19 de novembro de 2026)
 - SBT News, Correio Braziliense, Migalhas, Conjur e CNN Brasil, sobre o julgamento que validou a Lei da Dosimetria (15 e 16 de dezembro de 2026)
 - SBT News, sobre o pedido de recálculo da defesa de Bolsonaro (17 de dezembro de 2026)
+- Agência Brasil, "Moraes inicia revisão de penas de condenados pelo 8 de janeiro" (17 de dezembro de 2026) e "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1" (18 de dezembro de 2026)
+- Rede 98, "Moraes reduz 107 penas do 8 de janeiro; Bolsonaro aguarda decisão" (19 de dezembro de 2026), e SBT News, sobre a pena de Débora Rodrigues dos Santos (18 de dezembro de 2026)
+- Gazeta do Povo e InfoMoney, sobre o parecer da PGR na primeira revisão criminal (16 e 17 de junho de 2026)
+- Congresso em Foco, "Nunes Marques levará revisão da condenação de Bolsonaro ao Plenário" (7 de outubro de 2026) e "PGR se manifesta contra revisão da condenação de Bolsonaro" (novembro de 2026)
 - Band, Conjur, O Liberal e O Povo, sobre a condenação, os recursos e o trânsito em julgado da ação penal da trama golpista
 - Gazeta do Povo, sobre a trajetória da prisão de Bolsonaro
 - Relatório final da CPMI do 8 de janeiro (Congresso Nacional, outubro de 2023)

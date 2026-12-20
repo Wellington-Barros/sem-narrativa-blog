@@ -1,7 +1,8 @@
 ---
 title: 'Lei da Dosimetria: o que o STF decidiu e o que muda para Bolsonaro'
-description: 'O STF validou a lei que muda o cálculo das penas do 8 de janeiro e da trama golpista. Veja o que a lei muda, como votou cada ministro, quanto a pena de Bolsonaro pode cair e o que é verdade no que circula.'
+description: 'O STF validou a lei que muda o cálculo das penas do 8 de janeiro e da trama golpista, e Moraes começou a recalcular as penas. Veja o que a lei muda, como votou cada ministro, as primeiras revisões, quanto a pena de Bolsonaro pode cair e o que é verdade no que circula.'
 pubDate: 'Dec 17 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-lei-dosimetria.jpg'
 ---
@@ -10,7 +11,7 @@ Em **15 de dezembro de 2026**, o Supremo Tribunal Federal terminou o julgamento 
 
 Nas redes, a notícia chegou de jeitos opostos: que o STF teria aprovado uma anistia, que a pena de Bolsonaro já teria caído, que o Supremo teria proibido qualquer anistia no futuro. Este artigo separa o que foi decidido do que ainda depende de cada pedido. Ele **não defende nem ataca a lei**.
 
-**Atenção:** as informações abaixo valem até 17 de dezembro de 2026. Os pedidos de recálculo das penas ainda serão analisados.
+**Atualização em 20 de dezembro de 2026:** em 17 de dezembro, Moraes começou a recalcular as penas dos condenados do 8 de janeiro. O pedido de Bolsonaro ainda não foi analisado. Veja a seção "As primeiras revisões".
 
 ## Resumo rápido
 
@@ -18,7 +19,8 @@ Nas redes, a notícia chegou de jeitos opostos: que o STF teria aprovado uma ani
 - **O que muda:** quem foi condenado por golpe de Estado e por abolição violenta do Estado democrático no mesmo contexto deixa de ter as duas penas somadas. A lei também reduz penas de quem agiu em meio a uma multidão e acelera a mudança de regime.
 - **O julgamento:** o STF validou a lei. A maioria dos jornais fala em **8 votos a 2**.
 - **Não é automático:** cada condenado precisa pedir o recálculo, e quem decide é o ministro **Alexandre de Moraes**, caso a caso.
-- **Bolsonaro:** na quarta-feira (16), a defesa pediu que a pena de **27 anos e 3 meses** caia para **22 anos, 1 mês e 10 dias**. Moraes ainda vai decidir, e indicou no voto um critério que pode limitar essa redução.
+- **As primeiras revisões:** desde 17 de dezembro, Moraes recalculou as penas de dezenas de condenados do 8 de janeiro, começando pelos que estão presos e pelas penas menores. A pena da "Débora do Batom" caiu de 14 anos para 9 anos e 6 meses.
+- **Bolsonaro:** na quarta-feira (16), a defesa pediu que a pena de **27 anos e 3 meses** caia para **22 anos, 1 mês e 10 dias**. Até 20 de dezembro, Moraes não tinha decidido. Se ele usar o mesmo critério das primeiras revisões, a pena iria para **24 anos e 10 meses**, segundo o Estado de Minas.
 - **Não é anistia:** as condenações continuam. O que muda é o tamanho da pena e o tempo para mudar de regime.
 
 ## O que a lei muda
@@ -61,7 +63,7 @@ Bolsonaro foi condenado em setembro de 2025 pela Primeira Turma do STF. Hoje, el
 
 **A redução por multidão:** como foi condenado como líder da trama, Bolsonaro não deve receber esse benefício.
 
-**O pedido:** na quarta-feira (16), a defesa pediu a Moraes o recálculo da pena, uma redução de 5 anos, 1 mês e 20 dias. Também pediu a correção da guia de execução e um novo cálculo do tempo já cumprido. O advogado Paulo Cunha Bueno, que anunciou o pedido, disse que a redução não atende tudo o que a defesa quer, porque ela continua questionando a condenação. Quem decide é Moraes, que cuida da execução da pena de Bolsonaro. Até lá, a pena original continua valendo.
+**O pedido:** na quarta-feira (16), a defesa pediu a Moraes o recálculo da pena, uma redução de 5 anos, 1 mês e 20 dias. Também pediu a correção da guia de execução e um novo cálculo do tempo já cumprido. O advogado Paulo Cunha Bueno, que anunciou o pedido, disse que a redução não atende tudo o que a defesa quer, porque ela continua questionando a condenação. Quem decide é Moraes, que cuida da execução da pena de Bolsonaro. Até 20 de dezembro, não encontramos decisão sobre o pedido, e a pena original continua valendo.
 
 ## E os condenados do 8 de janeiro
 
@@ -73,6 +75,24 @@ A redução por multidão foi pensada para quem participou dos atos sem liderar 
 - **88** que estão em prisão domiciliar, pelo abatimento de dias com trabalho ou estudo.
 
 Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedido, mesmo nos processos que já terminaram, porque a Constituição manda aplicar a lei penal mais branda também a casos já julgados.
+
+## As primeiras revisões
+
+*Seção acrescentada em 20 de dezembro de 2026.*
+
+Moraes começou a recalcular as penas logo depois do julgamento. Segundo o gabinete dele, citado pela Agência Brasil, a prioridade são os condenados que estão presos e os que receberam as menores penas.
+
+- **17 de dezembro:** Moraes revisou as penas de **37** condenados, segundo a Agência Brasil.
+- **18 de dezembro:** revisou mais **30**, e o total chegou a **67**, segundo a Agência Brasil.
+- **19 de dezembro:** revisou mais **40**, segundo o portal Rede 98, que cita o STF. Com isso, seriam **107** penas recalculadas.
+
+**Exemplos.** A pena de Débora Rodrigues dos Santos, a "Débora do Batom", caiu de **14 anos para 9 anos e 6 meses**. Ela escreveu "perdeu, mané" com batom na estátua A Justiça, em frente ao STF. Segundo o Estadão Conteúdo, ela está em prisão domiciliar e já tinha cumprido 3 anos, 6 meses e 22 dias. Em outro caso citado pelo Estadão Conteúdo, uma pena de 10 anos e 3 meses de reclusão caiu para 6 anos e 3 meses.
+
+**O critério.** Segundo o Estado de Minas e o Diário do Centro do Mundo, nas primeiras 37 decisões Moraes deu a menor redução que a lei permite. Se usar o mesmo critério com Bolsonaro, a pena cairia de 27 anos e 3 meses para **24 anos e 10 meses**, uma redução de 2 anos e 5 meses. É uma estimativa dos jornais, não uma decisão.
+
+**Outros pedidos da trama golpista.** Além de Bolsonaro, o ex-ministro Walter Braga Netto e o ex-ministro Anderson Torres pediram o recálculo. Braga Netto pede que a pena caia para 14 anos, 1 mês e 10 dias, segundo a Folha de Pernambuco.
+
+**Quantos podem ser alcançados.** Segundo a Agência Brasil, a decisão do STF pode beneficiar diretamente **454** condenados pelos atos de 8 de janeiro e outros **28** condenados da trama golpista, incluindo Bolsonaro.
 
 ## O que cada lado diz
 
@@ -91,7 +111,7 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"A pena de Bolsonaro já caiu para 22 anos"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Ainda não caiu. O STF decidiu que a lei vale, e a defesa pediu esse recálculo na quarta-feira (16). Agora é Moraes quem decide, e o próprio voto dele traz um critério que pode manter a soma das penas. Até a decisão, a pena continua de 27 anos e 3 meses</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Ainda não caiu. O STF decidiu que a lei vale, e a defesa pediu esse recálculo na quarta-feira (16). Até 20 de dezembro, Moraes não tinha decidido. Nas primeiras revisões do 8 de janeiro, ele deu a menor redução que a lei permite. Com esse critério, a pena de Bolsonaro iria para 24 anos e 10 meses, segundo o Estado de Minas. Até a decisão, a pena continua de 27 anos e 3 meses</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-nao">Ainda não aconteceu</span></p></div>
 </div>
 
@@ -123,13 +143,15 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 ## Onde as versões não batem
 
 - **O placar.** A maioria das reportagens fala em 8 a 2, e alguns veículos falam em 9 a 1, por causa do voto de Fux.
-- **A nova pena de Bolsonaro.** A defesa pede 22 anos, 1 mês e 10 dias, com o aumento mínimo. Com o aumento máximo, seriam 24 anos e 10 meses. Também há quem avalie que o critério de Moraes pode manter a soma das penas.
+- **A nova pena de Bolsonaro.** A defesa pede 22 anos, 1 mês e 10 dias, com o aumento mínimo. Com o aumento máximo, seriam 24 anos e 10 meses, que é a estimativa do Estado de Minas com o critério das primeiras revisões. Também há quem avalie que o critério de Moraes pode manter a soma das penas.
+- **O dia do pedido de Bolsonaro.** O SBT News diz que o pedido foi feito na quarta-feira (16). O Diário do Comércio fala na madrugada de quinta-feira (17). Mantivemos o dia 16; a diferença é de poucas horas.
+- **Quantos podem ser beneficiados.** A Asfav, citada pela CNN Brasil, fala em até 549 réus, sendo 453 já condenados. A Agência Brasil fala em 454 condenados do 8 de janeiro e 28 da trama golpista. As contas usam critérios diferentes.
 - **A data da mudança de regime.** As datas vão do fim de 2027, em estimativas feitas antes do voto de Moraes, ao fim de 2028, no cálculo do O Globo com o pedido da defesa. Todas mudam conforme a pena que Moraes fixar.
 
 ## O que ainda não se sabe
 
 - Se Moraes vai considerar que os crimes de Bolsonaro vieram de uma única ação ou de várias.
-- Qual aumento ele vai aplicar à pena de golpe: um sexto, a metade ou algo entre os dois.
+- Qual aumento ele vai aplicar à pena de golpe: um sexto, a metade ou algo entre os dois. Nas primeiras revisões do 8 de janeiro, segundo o Estado de Minas, ele deu a menor redução que a lei permite.
 - Quanto tempo Moraes vai levar para decidir o pedido da defesa.
 - Se o Congresso vai revisar a lei, como pediu Flávio Dino.
 - Se o novo Congresso, a partir de 2027, vai voltar a discutir a anistia.
@@ -155,7 +177,8 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 - Em 15 de dezembro de 2026, o STF validou a lei. A maioria das reportagens fala em 8 votos a 2.
 - A redução não é automática: cada condenado precisa pedir o recálculo.
 - Bolsonaro foi condenado a 27 anos e 3 meses em setembro de 2025 e cumpre pena em prisão domiciliar humanitária.
-- Em 16 de dezembro de 2026, a defesa de Bolsonaro pediu que a pena caia para 22 anos, 1 mês e 10 dias.
+- Em 16 de dezembro de 2026, a defesa de Bolsonaro pediu que a pena caia para 22 anos, 1 mês e 10 dias. Até 20 de dezembro, Moraes não tinha decidido.
+- Em 17 e 18 de dezembro, Moraes recalculou as penas de 67 condenados do 8 de janeiro, segundo a Agência Brasil. A pena da "Débora do Batom" caiu de 14 anos para 9 anos e 6 meses.
 - Segundo a Asfav, até 453 condenados do 8 de janeiro podem ser beneficiados pela nova regra de progressão.
 
 ## Fontes consultadas para este artigo
@@ -178,5 +201,11 @@ Como no caso de Bolsonaro, nada é automático. Cada defesa precisa fazer o pedi
 - Nill Júnior, "PT e oposição criticam maioria no STF pela validade da Lei da Dosimetria, mas por razões distintas" (6 de dezembro de 2026)
 - SBT News, Jornal do Brasil e Diário de Pernambuco, sobre as penas de cada crime na condenação de Bolsonaro (11 de setembro de 2025)
 - Wikipédia, "Lei da Dosimetria", para as datas de aprovação, veto e promulgação
+- Agência Brasil, "Moraes inicia revisão de penas de condenados pelo 8 de janeiro" (17 de dezembro de 2026) e "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1" (18 de dezembro de 2026)
+- Rede 98, "Moraes reduz 107 penas do 8 de janeiro; Bolsonaro aguarda decisão" (19 de dezembro de 2026)
+- SBT News, "Moraes reduz pena de 'Débora do Batom' para 9 anos e 6 meses" (18 de dezembro de 2026), e Estadão Conteúdo, via O Liberal e Diário de Pernambuco (18 de dezembro de 2026)
+- Estado de Minas, "Saiba qual é a nova pena que Moraes deve impor a Bolsonaro" (18 de dezembro de 2026), e Diário do Centro do Mundo, "A nova pena de Bolsonaro se Moraes aplicar mudanças da Dosimetria" (dezembro de 2026)
+- Folha de Pernambuco, "Lei da Dosimetria: três condenados pela trama golpista já pediram recálculo da pena" (dezembro de 2026)
+- Diário do Comércio, "Defesa de Bolsonaro pede redução de pena por trama golpista para 22 anos após STF validar dosimetria" (17 de dezembro de 2026)
 
 Veja também: [Linha do tempo: os atos de 8 de janeiro de 2023 e seus desdobramentos](/blog/linha-do-tempo-8-de-janeiro) e [Decisões monocráticas do STF](/blog/decisoes-monocraticas-stf).

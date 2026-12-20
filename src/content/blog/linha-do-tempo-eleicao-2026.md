@@ -1,13 +1,15 @@
 ---
 title: 'Linha do tempo: a corrida eleitoral de 2026'
-description: 'Da liderança de Lula nas pesquisas no início do ano, passando pelo primeiro turno surpreendente, até a reeleição no segundo turno, entenda a cronologia da eleição presidencial de 2026.'
+description: 'Da liderança de Lula nas pesquisas no início do ano, passando pelo primeiro turno surpreendente, até a reeleição no segundo turno e a diplomação de Lula e Alckmin, entenda a cronologia da eleição presidencial de 2026.'
 pubDate: 'Oct 05 2026'
-updatedDate: 'Nov 22 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-linha-do-tempo-eleicao-2026.jpg'
 ---
 
 A eleição presidencial de 2026 foi decidida no segundo turno, no domingo (25 de outubro): Lula (PT) foi reeleito, derrotando Flávio Bolsonaro (PL). O caminho até aqui teve uma virada em relação às pesquisas do início do ano e um primeiro turno que surpreendeu boa parte do país. Vamos reconstruir como chegamos até aqui.
+
+> **Atualização e correção (20 de dezembro de 2026):** Lula e Alckmin foram diplomados pelo TSE em 10 de dezembro. A versão anterior deste artigo dizia que a posse seria em 1º de janeiro de 2027. Isso estava errado: a posse está marcada para **5 de janeiro de 2027**, como consta no próprio diploma, segundo o TSE. Também acrescentamos o que aconteceu com Flávio Bolsonaro depois da eleição.
 
 ## Resumo rápido
 
@@ -83,10 +85,14 @@ O ministro Cristiano Zanin, do STF, determinou que a votação seguisse até as 
 - **25 a 27 de outubro:** segundo reportagens, o STF havia determinado a entrega dos passaportes de Flávio à Polícia Federal. O senador deixou o país com a esposa e as filhas e chegou aos Estados Unidos, o que foi confirmado pela agência Reuters. O governo americano informou que concederia vistos a ele e à família. Os detalhes da saída, e se houve ajuda de governos estrangeiros, são alvo de questionamentos no Brasil e no Congresso americano; Flávio nega ter recebido ajuda.
 - **28 de outubro:** dos Estados Unidos, Flávio divulgou uma carta em que se declara "verdadeiro presidente eleito" e alega, **sem apresentar provas**, que houve fraude. Ele afirmou que pretende liderar a oposição a partir do exterior.
 - **Pesquisa pós-eleitoral:** levantamento da Quaest feito de 30 de outubro a 2 de novembro (2.004 entrevistas, margem de 2 pontos) mostrou que **61%** consideram a eleição limpa e justa e **30%** acreditam em fraude. Entre os eleitores de Flávio no 2º turno, **64%** disseram acreditar em fraude. Para 59% dos entrevistados, é errado Flávio questionar o resultado.
+- **30 de novembro:** a Primeira Turma do STF manteve, por unanimidade, a apreensão dos passaportes de Flávio e as outras medidas contra ele, segundo O Liberal.
+- **4 de dezembro:** o TSE aprovou, por unanimidade e sem ressalvas, as contas da campanha de Lula e Alckmin, segundo A Crítica.
+- **10 de dezembro:** o TSE diplomou Lula e Alckmin. O diploma os habilita a tomar posse perante o Congresso Nacional em 5 de janeiro de 2027, segundo o TSE.
+- **11 de dezembro:** em entrevista à CNN Brasil, Flávio disse que não volta ao Brasil "por enquanto" e que vai liderar a oposição dos Estados Unidos, segundo a TV Sim Brasil. Detalhes na [linha do tempo sobre a saída de Flávio](/blog/flavio-passaporte-paradeiro-2026).
 
 ## O que vem agora
 
-Com o resultado definido, a sequência é a diplomação do presidente eleito pela Justiça Eleitoral e a posse, prevista para 1º de janeiro de 2027. As auditorias oficiais do dia da votação, como o Teste de Integridade, não encontraram divergências, como explicado no artigo sobre a [segurança das urnas](/blog/urnas-eletronicas-seguranca).
+Com a diplomação feita em 10 de dezembro, o próximo passo é a posse de Lula e Alckmin, marcada para 5 de janeiro de 2027, em sessão do Congresso Nacional. O mandato de senador de Flávio Bolsonaro termina em 31 de janeiro de 2027, e o novo Congresso toma posse em fevereiro. As auditorias oficiais do dia da votação, como o Teste de Integridade, não encontraram divergências, como explicado no artigo sobre a [segurança das urnas](/blog/urnas-eletronicas-seguranca).
 
 ## Onde as versões não batem
 
@@ -98,7 +104,8 @@ Com o resultado definido, a sequência é a diplomação do presidente eleito pe
 
 - Por que tantos eleitores mudaram de voto ou de comportamento entre os turnos. Como o voto é secreto, só há indícios, discutidos no artigo sobre a [virada no 2º turno](/blog/virada-segundo-turno-2026).
 - Como será a relação do governo reeleito com o novo Congresso, que toma posse em fevereiro de 2027.
-- Se Flávio Bolsonaro vai voltar ao Brasil e qual será a situação dele nas investigações em curso.
+- Se Flávio Bolsonaro vai voltar ao Brasil. Em 11 de dezembro, ele disse que não volta "por enquanto".
+- Qual será a situação dele nas duas investigações que tramitam no STF depois que o mandato terminar, em 31 de janeiro de 2027.
 
 ## Como ler
 
@@ -120,6 +127,7 @@ Com o resultado definido, a sequência é a diplomação do presidente eleito pe
 - No segundo turno, em 25 de outubro, Lula foi reeleito com 51,79% dos votos válidos, contra 48,21% de Flávio Bolsonaro, segundo a totalização do TSE.
 - O ministro Zanin (STF) prorrogou a votação até as 19h, mas só para as seções ainda abertas. Urnas já encerradas não foram reabertas.
 - Depois da derrota, Flávio Bolsonaro foi para os Estados Unidos e alegou fraude, sem provas. O PL reconheceu o resultado. Segundo a Quaest, 61% dos brasileiros consideram a eleição limpa e justa.
+- Lula e Alckmin foram diplomados pelo TSE em 10 de dezembro de 2026, e a posse está marcada para 5 de janeiro de 2027.
 
 ## Fontes consultadas para este artigo
 
@@ -137,5 +145,9 @@ Com o resultado definido, a sequência é a diplomação do presidente eleito pe
 - Wikipédia, verbete "Eleição presidencial no Brasil em 2026"
 - Correio 24 Horas, Correio da Manhã (com Reuters), BP Money, SBT News e Times Brasil (com o New York Times), sobre a viagem de Flávio Bolsonaro e a carta de 28 de outubro
 - Quaest, "O Brasil depois das urnas", via Estado de Minas, O Liberal e Viva (novembro de 2026)
+- TSE, "TSE diploma presidente e vice-presidente da República eleitos" (10 de dezembro de 2026)
+- A Crítica, "Lula e Alckmin recebem diplomas do TSE para novo mandato presidencial" (10 de dezembro de 2026)
+- O Liberal, "STF rejeita recurso de Flávio Bolsonaro e mantém passaportes suspensos" (30 de novembro de 2026)
+- TV Sim Brasil, "Flávio Bolsonaro descarta volta e diz que vai liderar oposição dos EUA" (12 de dezembro de 2026)
 
 Veja também: [A virada no 2º turno de 2026](/blog/virada-segundo-turno-2026), [Como os votos mudaram entre os turnos](/blog/votos-entre-os-turnos-2026) e [Voto nulo e voto em branco](/blog/voto-nulo-e-voto-em-branco).

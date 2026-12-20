@@ -1,17 +1,26 @@
 ---
 title: 'Linha do tempo: o passaporte de Flávio Bolsonaro, a saída pela Argentina, a chegada a Miami e o que o Fantástico revelou'
-description: 'Do pedido da PF sete minutos após o resultado à chegada a Miami, com os registros da Argentina, a reportagem do Fantástico, o New York Times e o secretário de Estado Marco Rubio. Veja o que está confirmado, o que vem de fontes anônimas e o que ninguém sabe ainda.'
+description: 'Do pedido da PF sete minutos após o resultado à chegada a Miami, com os registros da Argentina, a reportagem do Fantástico, o New York Times e o secretário de Estado Marco Rubio. E o que veio depois: o STF manteve as medidas, e Flávio diz que vai liderar a oposição dos EUA. Veja o que está confirmado, o que vem de fontes anônimas e o que ninguém sabe ainda.'
 pubDate: 'Oct 27 2026'
-updatedDate: 'Nov 04 2026'
+updatedDate: 'Dec 20 2026'
 category: 'Linha do Tempo'
 heroImage: '../../assets/capa-flavio-passaporte-paradeiro-2026.jpg'
 ---
 
+> **Atualização (20 de dezembro de 2026):** Flávio continua nos Estados Unidos. Em 30 de novembro, a Primeira Turma do STF manteve, por unanimidade, a apreensão dos passaportes e as outras medidas. Em 11 de dezembro, ele disse que não volta "por enquanto" e que vai liderar a oposição de lá. O mandato de senador termina em 31 de janeiro de 2027. Veja a seção "De 5 de novembro a 20 de dezembro".
+
 Poucas horas depois do fim do segundo turno, o senador Flávio Bolsonaro (PL-RJ) se viu no centro de uma história que mistura uma decisão judicial sigilosa, uma reportagem de um site argentino, várias negativas e, depois, relatos de que ele teria viajado aos Estados Unidos. Em 27 de outubro de 2026, a pergunta que circulava nas redes era: **onde está Flávio Bolsonaro?** Na madrugada de 28 de outubro, a Argentina divulgou um registro oficial que respondeu parte dela. Nos dias seguintes, o Fantástico, o New York Times e o secretário de Estado americano trouxeram novos documentos e declarações.
 
-Este artigo organiza os fatos em ordem cronológica e separa três coisas que costumam se misturar: o que **está confirmado**, o que é **relato de fontes anônimas** e o que **ainda não se sabe**. A história continua em andamento, então tudo aqui reflete as informações publicadas até a manhã de 4 de novembro de 2026.
+Este artigo organiza os fatos em ordem cronológica e separa três coisas que costumam se misturar: o que **está confirmado**, o que é **relato de fontes anônimas** e o que **ainda não se sabe**. A história continua em andamento, então tudo aqui reflete as informações publicadas até 20 de dezembro de 2026. A parte de 5 de novembro em diante está numa seção própria, no fim da linha do tempo.
 
 ## Resumo rápido
+
+**O que há de novo desde 4 de novembro** (atualização de 20 de dezembro)
+
+- **Flávio segue nos EUA:** em 11 de dezembro, disse à CNN Brasil que não volta "por enquanto" e que vai liderar a oposição de lá, segundo a TV Sim Brasil. Na mesma semana, comunicou ao presidente do PL, Valdemar Costa Neto, que não pretende voltar, segundo O Globo, citado pelo BNews.
+- **STF:** a Primeira Turma rejeitou, por unanimidade, o recurso da defesa e manteve as medidas, em sessão virtual encerrada em 30 de novembro, segundo O Liberal. Até 12 de dezembro, não havia mandado de prisão contra ele, segundo a TV Sim Brasil.
+- **Investigações:** são duas no STF, uma sobre suspeita de lavagem de dinheiro com o advogado Willer Tomaz e outra sobre o financiamento do filme "Dark Horse". Flávio nega irregularidades.
+- **Mandato:** termina em 31 de janeiro de 2027. Ele não disputou a reeleição para o Senado, porque concorreu à Presidência.
 
 **O que há de novo desde 28 de outubro**
 
@@ -256,6 +265,22 @@ Ponto de atenção: a negativa de Rubio e a informação do New York Times, de q
 
 Segundo o ICL Notícias (3 de novembro), cerca de uma semana depois da saída, Flávio ainda não havia explicado como deixou o país, quem o ajudou ou quanto a viagem custou. Até a manhã de 4 de novembro, não encontramos decisão de Moraes sobre prisão preventiva nem sobre o pedido do PT, decisão do STF sobre o recurso da defesa ou resposta da Globo à nota de Flávio.
 
+### De 5 de novembro a 20 de dezembro: o que veio depois
+
+*Seção acrescentada em 20 de dezembro de 2026.*
+
+- **Começo de novembro, "não vou repetir o erro":** na segunda semana nos EUA, Flávio disse em entrevista que não quer cometer o mesmo "erro" do pai, que voltou ao Brasil em 2023 depois de cerca de três meses na Flórida, segundo o SBT News.
+- **Novembro, os recursos:** a defesa pediu, em um agravo, que Moraes reconsiderasse as medidas e, se ele as mantivesse, que a Primeira Turma do STF analisasse o caso. Pediu também o afastamento de Moraes, em um pedido dirigido ao presidente do STF, Edson Fachin, segundo o Correio 24 Horas.
+- **20 a 30 de novembro, a Primeira Turma mantém as medidas:** em sessão virtual, a Primeira Turma rejeitou o recurso por unanimidade. Moraes, relator, votou para manter as medidas e foi acompanhado por Cristiano Zanin, Flávio Dino e Cármen Lúcia, segundo O Liberal. Moraes disse que a defesa não trouxe argumentos capazes de mudar a decisão e citou a "possível atuação" de Flávio para atrapalhar as investigações, incluindo a saída do país. A PGR também se manifestou contra o recurso, por não ver fatos novos.
+- **As duas investigações:** além do inquérito sobre suspeita de lavagem de dinheiro com o advogado Willer Tomaz, há um segundo, relatado pelo ministro André Mendonça, sobre suposta irregularidade no financiamento do filme "Dark Horse", com supostas tratativas com Daniel Vorcaro, do Banco Master. Em outubro, a PF pediu mais 90 dias para essa investigação, incluindo diligências nos EUA, segundo O Liberal. Flávio nega irregularidades e não foi condenado em nenhuma das duas, segundo a TV Sim Brasil.
+- **Começo de dezembro, uma volta condicionada:** aliados disseram à imprensa que Flávio cogita voltar se Rogério Marinho (PL-RN) vencer a eleição para a presidência do Senado, prevista para 1º de fevereiro de 2027, segundo o Aos Fatos (7 de dezembro).
+- **11 de dezembro, "vou liderar daqui":** em entrevista à CNN Brasil, Flávio disse que não volta "por enquanto" e que vai liderar a oposição dos Estados Unidos, segundo a TV Sim Brasil. Ele também rebateu a fala de Valdemar Costa Neto, presidente do PL, de que a oposição "tomou um baile" na eleição.
+- **11 ou 12 de dezembro, a reunião com Valdemar:** Valdemar viajou aos EUA dizendo que tentaria convencer Flávio a voltar, segundo o SBT News. Segundo O Globo, citado pelo BNews, Flávio comunicou a ele que não volta ao Brasil. Segundo uma publicação do PL, citada pelo Estadão, Flávio e Eduardo pediram mais participação de lideranças bolsonaristas nas instâncias de decisão do partido. O g1, citado pelo SpaceMoney, diz que eles pediram também o comando da fundação do PL. A data da reunião diverge (veja "Onde as versões não batem").
+- **16 de dezembro, Eduardo:** segundo o UOL, citado pelo Boatos.org, Eduardo Bolsonaro disse que o irmão não pretende voltar ao Brasil.
+- **O mandato:** o mandato de senador de Flávio termina em 31 de janeiro de 2027. Como disputou a Presidência, ele não concorreu à reeleição para o Senado, segundo o Jornal Opção. Com isso, deixa de ter foro privilegiado pelo cargo. Pela regra que o STF definiu em 2025, porém, a Corte pode continuar responsável por casos de crimes supostamente cometidos no cargo e em razão da função, segundo a Jovem Pan. Os textos que consultamos não dizem como essa regra será aplicada a cada uma das investigações.
+- **Prisão:** até 12 de dezembro, não havia mandado de prisão contra ele, segundo a TV Sim Brasil. Não encontramos decisão sobre o pedido de prisão preventiva feito por deputados do PT.
+- **Vídeos antigos:** gravações antigas circularam como se mostrassem a volta de Flávio ao Brasil. O Aos Fatos (7 de dezembro) e o Boatos.org (dezembro) checaram e mostraram que os vídeos são de antes da viagem.
+
 ### Onde as versões não batem
 
 - **A entrada na Argentina.** O comunicado de Migrações, de 28 de outubro, fala em entrada às 22h50 pela Ponte Internacional Tancredo Neves, com a esposa e as duas filhas. Os documentos do Fantástico mostram três registros de Flávio entre 22h37 e 23h11, com documentos diferentes.
@@ -263,6 +288,7 @@ Segundo o ICL Notícias (3 de novembro), cerca de uma semana depois da saída, F
 - **O intervalo dos registros.** Os veículos falam em três registros "em 40 minutos". Pelos horários que eles próprios informam (22h37, 22h40 e 23h11), o intervalo entre o primeiro e o último é de 34 minutos.
 - **Quem providenciou o voo.** O New York Times, com fonte anônima, cita Jason Miller. Rubio diz que o governo americano não participou dos arranjos. O dono da empresa fala em um intermediário nos EUA e diz não saber quem era o contratante final.
 - **O avião de Willer Tomaz.** O programa apresenta como hipótese investigada, e a assessoria dele nega.
+- **A data da reunião com Valdemar.** O Metrópoles, o g1 (citado pelo SpaceMoney) e o Times Brasil falam em sexta-feira, 11 de dezembro. O Estadão, citado pelo O Liberal, fala em sábado, 12.
 - **Título e texto.** Alguns veículos usam "fuga" ou "ajudou a fugir" no título. O advogado Frederick Wassef nega que tenha sido fuga, e Flávio diz que "saiu pelo Brasil". Em matérias como a do NSC Total, o corpo do texto fala em suspeita.
 
 ### O que as novas informações mudam
@@ -278,9 +304,10 @@ Segundo o ICL Notícias (3 de novembro), cerca de uma semana depois da saída, F
 - **O papel do israelense e das outras pessoas nas vans.** Nas matérias que consultamos, nenhum deles se manifestou. Halevy foi liberado depois de prestar depoimento à PF, segundo o NSC Total e a Gazeta Brasil.
 - **Se houve participação de autoridades argentinas.** A deputada Marcela Pagano fala em irregularidades, a Justiça argentina mandou preservar imagens e o governo disse não ter nada a declarar. Nada foi confirmado oficialmente.
 - **Por que a Argentina negou a entrada na terça e mudou de versão na quarta**, e como o comunicado (entrada às 22h50) se concilia com os registros mostrados pelo Fantástico.
-- **Quando Flávio dará as entrevistas que anunciou e se volta ao Brasil.** A nota diz que ele falará com veículos "nos próximos dias" e não fala em retorno.
-- **O que Moraes e o STF decidirão.** Há o recurso da defesa e o pedido de prisão preventiva feito por deputados do PT. Não encontramos decisão sobre nenhum dos dois.
-- **O que a PF apurou.** Segundo O Tempo, ela investiga as circunstâncias da viagem e o descumprimento das medidas. Não há resultado público.
+- **Se e quando Flávio volta ao Brasil.** Em 11 de dezembro, ele disse que não volta "por enquanto". Aliados falam numa volta ligada à eleição para a presidência do Senado, em fevereiro de 2027, e Eduardo diz que ele não pretende voltar.
+- **O que o STF decidirá sobre os outros pedidos.** A Primeira Turma manteve as medidas em 30 de novembro. Não encontramos decisão sobre o pedido de afastamento de Moraes, dirigido a Fachin, nem sobre o pedido de prisão preventiva feito por deputados do PT.
+- **O que a PF apurou.** Segundo O Tempo, ela investiga as circunstâncias da viagem e o descumprimento das medidas. Na investigação sobre o filme "Dark Horse", a PF pediu mais 90 dias em outubro, segundo O Liberal. Não há resultado público.
+- **Como ficam as investigações depois de 31 de janeiro de 2027**, quando termina o mandato. A regra do STF de 2025 pode manter os casos na Corte, mas os textos que consultamos não dizem como ela será aplicada a cada investigação.
 - **Se Flávio pedirá asilo ou residência permanente.** O New York Times, segundo a CNN Brasil, diz que ele deve pedir o green card em algum momento. Não há confirmação oficial.
 - **O conteúdo completo da decisão de Moraes.** O processo é sigiloso, e a defesa e a PF não divulgaram o texto.
 - **A resposta da Globo à nota de Flávio.** Não encontramos.
@@ -332,8 +359,10 @@ Este espaço não vai dar uma resposta pronta.
 - Segundo o New York Times, com fonte anônima, o jato foi providenciado por Jason Miller, funcionário de comunicação da Casa Branca. Em 31 de outubro, Rubio disse que o governo americano não participou dos arranjos da saída, que Flávio já tinha visto e que Trump decidiu permitir a entrada, com parole.
 - Em "Nota ao Brasil", Flávio escreveu "Não saí do Brasil, saí pelo Brasil" e disse que a decisão judicial foi tomada "com base em mentiras". Segundo ele, a Globo desistiu de uma entrevista que ele aceitou dar sem cortes. As matérias que consultamos não trazem resposta da emissora.
 - Frederick Wassef disse ao Fantástico que nenhuma informação sobre o trajeto é oficial ou confirmada e negou que tenha sido fuga. A assessoria de Willer Tomaz disse ser falso que aeronave dele ou de empresas da família tenha sido usada.
-- A defesa recorreu em 30 de outubro ao presidente do STF, Edson Fachin, pedindo a revogação das medidas e o afastamento de Moraes. Até a manhã de 4 de novembro, não encontramos decisão sobre o recurso nem decisão de Moraes sobre prisão.
-- Este artigo não afirma que Flávio fugiu nem avalia a decisão dele. Ele reúne o que foi publicado até a manhã de 4 de novembro de 2026 e atribui cada informação à sua fonte.
+- A defesa recorreu ao STF pedindo a revogação das medidas e o afastamento de Moraes. Em 30 de novembro, a Primeira Turma rejeitou, por unanimidade, o recurso contra as medidas. Não encontramos decisão sobre o pedido de afastamento de Moraes nem sobre o pedido de prisão.
+- Flávio é investigado em dois inquéritos no STF: um sobre suspeita de lavagem de dinheiro com Willer Tomaz e outro sobre o financiamento do filme "Dark Horse". Ele nega irregularidades.
+- Em 11 de dezembro, Flávio disse que não volta ao Brasil "por enquanto" e que vai liderar a oposição dos EUA. O mandato de senador termina em 31 de janeiro de 2027.
+- Este artigo não afirma que Flávio fugiu nem avalia a decisão dele. Ele reúne o que foi publicado até 20 de dezembro de 2026 e atribui cada informação à sua fonte.
 
 ## Fontes consultadas para este artigo
 
@@ -389,5 +418,13 @@ Este espaço não vai dar uma resposta pronta.
 - BNews, "Flávio Bolsonaro acusa Globo de desistir de entrevista após exigência" (1º de novembro de 2026), e ND Mais, "Fantástico revela bastidores da saída de Flávio Bolsonaro do Brasil e senador acusa emissora" (2 de novembro de 2026); a "Nota ao Brasil" foi publicada por Flávio na rede X, e não consultamos a publicação original
 - O Tempo, "Flávio Bolsonaro recorre ao STF contra apreensão de passaportes" (2 de novembro de 2026), e CartaCapital, "Flávio Bolsonaro recorre contra ordem de apreensão de passaportes e pede impedimento de Moraes no caso" (2 de novembro de 2026)
 - ICL Notícias, "Fuga milionária de Flávio Bolsonaro ainda tem rota e cúmplices sob investigação" (3 de novembro de 2026)
+- SBT News, "Flávio diz que não repetirá 'erro' de Jair de deixar os EUA" (novembro de 2026)
+- Correio 24 Horas, sobre o pedido da defesa para liberar os passaportes e afastar Moraes (novembro de 2026)
+- O Liberal, com Estadão Conteúdo, "Moraes vota para deixar Flávio Bolsonaro sem passaportes e proibido de contatar Willer Tomaz" (20 de novembro de 2026), e O Liberal, "STF rejeita recurso de Flávio Bolsonaro e mantém passaportes suspensos" (30 de novembro de 2026)
+- Aos Fatos, checagem sobre vídeo de Flávio nos bastidores do debate (7 de dezembro de 2026), e Boatos.org, "Flávio Bolsonaro acabou de chegar no aeroporto de São Paulo em dezembro de 2026?" (dezembro de 2026, citando o UOL de 16 de dezembro)
+- TV Sim Brasil, "Flávio Bolsonaro descarta volta e diz que vai liderar oposição dos EUA" (12 de dezembro de 2026, sobre entrevista à CNN Brasil)
+- SBT News, sobre a viagem de Valdemar para tentar convencer Flávio a voltar (dezembro de 2026); Metrópoles e Times Brasil, sobre a reunião de 11 de dezembro; SpaceMoney, citando o g1 (dezembro de 2026)
+- O Liberal, com Estadão Conteúdo, "Nos EUA, Valdemar se reúne com Flávio e Eduardo Bolsonaro para discutir reorganização do PL" (13 de dezembro de 2026), e BNews, sobre a conversa em que Flávio descartou a volta (dezembro de 2026, citando O Globo)
+- Jornal Opção, "Flávio Bolsonaro ficará sem mandato e poderá perder foro privilegiado em 2027" (26 de outubro de 2026), e Jovem Pan, "Derrotado por Lula, Flávio Bolsonaro ficará sem mandato e foro privilegiado em 2027" (outubro de 2026)
 
 Veja também: [Linha do tempo: a corrida eleitoral de 2026](/blog/linha-do-tempo-eleicao-2026) e [A virada no segundo turno de 2026](/blog/virada-segundo-turno-2026).
