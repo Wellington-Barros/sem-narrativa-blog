@@ -1,0 +1,227 @@
+---
+title: 'Os EUA atacaram Cuba, e Cuba rompeu relações: o que se sabe, o que cada lado diz e como se chegou até aqui'
+description: 'Na madrugada de 28 de dezembro de 2026, caças dos Estados Unidos bombardearam um estaleiro naval em Havana. Horas depois, Cuba rompeu relações diplomáticas com os EUA. Veja o que está confirmado, o que cada governo afirma, o que falta verificar, a reação do mundo e do Brasil e a linha do tempo da crise.'
+pubDate: 'Dec 28 2026'
+category: 'Fato ou Narrativa'
+heroImage: '../../assets/capa-eua-atacam-cuba.jpg'
+---
+
+Na madrugada desta segunda-feira, **28 de dezembro de 2026**, os **Estados Unidos bombardearam alvos militares em Havana**, a capital de Cuba. O ataque foi anunciado pelo presidente **Donald Trump** e confirmado pelo Pentágono e pelo governo cubano. Horas depois, **Cuba rompeu relações diplomáticas com os Estados Unidos**.
+
+Veículos como a agência AP e a rede Al Jazeera descrevem a ação como o confronto militar mais direto entre os dois países desde a invasão da **Baía dos Porcos, em 1961**.
+
+Este artigo separa o que está confirmado do que cada lado afirma. Ele **não defende nem ataca nenhum dos dois governos**. Como o caso está em andamento, os fatos podem mudar. Tudo aqui reflete o que foi publicado até as **11h40 de 28 de dezembro de 2026** (horário de Brasília). Trump tinha uma entrevista coletiva marcada para as 11h30, e o que ele disse nela ainda não está neste texto.
+
+## Resumo rápido
+
+- **O que aconteceu:** caças F-35 dos EUA atacaram um estaleiro naval no Porto de Havana por volta das **4h da manhã** (horário de Brasília). Segundo autoridades americanas, foram atingidos **quatro galpões**.
+- **O motivo dado pelos EUA:** destruir **drones de ataque**, aéreos e submarinos, que Cuba estaria montando e testando em segredo e que, segundo Trump, ameaçavam os Estados Unidos.
+- **O que diz Cuba:** o presidente **Miguel Díaz-Canel** chamou o ataque de limitado, mas injustificado, e negou que o país tenha armas ofensivas.
+- **Rompimento:** no fim da manhã, o ministro das Relações Exteriores de Cuba, **Bruno Rodríguez**, anunciou o fim das relações diplomáticas com os EUA. Os diplomatas americanos terão um prazo para sair do país.
+- **Vítimas:** o governo cubano informou **uma pessoa ferida**. Até agora, não há registro de mortes.
+- **Novos ataques:** Trump disse ao Wall Street Journal que **não está buscando novos ataques**, mas avisou que, se Cuba retaliar, a resposta será muito mais forte.
+- **Congresso dos EUA:** o ataque **não teve autorização do Congresso**. Democratas e alguns republicanos questionaram a legalidade. Republicanos da Flórida apoiaram.
+- **O mundo:** México, França, Rússia, China e África do Sul condenaram. Os presidentes da Argentina e da Colômbia apoiaram. Reino Unido e Alemanha foram cautelosos.
+- **O Brasil:** o Itamaraty condenou o ataque "nos mais veementes termos". No Congresso brasileiro, deputados do PT e do PSOL criticaram, e deputados do PL apoiaram.
+
+## O que está confirmado
+
+Estes pontos foram confirmados pelos dois governos ou por várias agências de notícias:
+
+- **Quando:** a operação começou às **2h da manhã** no horário de Washington, **4h** no horário de Brasília, segundo autoridades ouvidas pela CBS. Em alguns textos aparece "3h", que é a hora de Havana: Cuba está uma hora à frente de Washington, porque não atrasou o relógio em novembro.
+- **Onde:** um estaleiro naval em **Casablanca**, no município de Regla, dentro do **Porto de Havana**. Trump chamou o local de instalação militar e estaleiro naval. Segundo autoridades americanas ouvidas pela CBS, foram atingidos quatro galpões que guardariam drones.
+- **Como:** caças **F-35**, sob o comando do Comando Sul dos EUA. Trump disse à Fox News que foram lançadas **32 bombas guiadas** e que não houve resistência cubana.
+- **Tropas em terra:** Trump disse ao New York Times que **não houve** soldados em solo cubano.
+- **Danos:** Díaz-Canel confirmou danos na instalação, um incêndio que os bombeiros apagaram e **uma pessoa ferida**.
+- **Relações diplomáticas:** Cuba anunciou o rompimento e a suspensão dos voos que levavam de volta migrantes cubanos que estavam nos EUA.
+- **Voos:** a agência de aviação dos EUA, a FAA, proibiu companhias americanas de voar no espaço aéreo cubano da madrugada até a tarde, por causa da atividade militar.
+
+## O que cada governo diz
+
+**O governo dos Estados Unidos**
+
+- **Donald Trump** disse que o ataque foi para "eliminar" o programa de drones e mísseis de Cuba e que foi um sucesso completo. Ele chamou o governo cubano de ditadura brutal e avisou que qualquer movimento ofensivo de Cuba terá uma resposta muito mais forte.
+- **Pete Hegseth**, secretário de Defesa, afirmou que Cuba vinha comprando, montando, guardando e testando drones de ataque em segredo. Além das fotos divulgadas, o governo americano não apresentou provas que possam ser verificadas de forma independente.
+- **Marco Rubio**, secretário de Estado e filho de cubanos, disse que o programa de drones era uma ameaça à segurança nacional dos EUA.
+- Depois do ataque, Trump disse que Cuba está pronta para conversar e que os EUA também aceitam negociar. Perguntado se quer derrubar o governo cubano, ele evitou responder.
+
+**O governo de Cuba**
+
+- **Miguel Díaz-Canel** chamou a ação de "um ataque limitado, mas totalmente injustificado" e disse que o pretexto americano é falso. Ele afirmou que Cuba **não comprou nem desenvolveu armas ofensivas** e que as Forças Armadas estão prontas para responder a qualquer nova agressão.
+- O **Ministério das Comunicações** de Cuba disse que o ataque viola o direito internacional e exigiu respeito à soberania do país.
+- **Bruno Rodríguez**, ministro das Relações Exteriores, disse que **não havia armas ofensivas** no local atingido. Ele negou qualquer conversa com os EUA antes, durante ou depois do ataque e afirmou que os líderes cubanos ficarão no país.
+
+## As alegações que circulam, uma por uma
+
+<div class="promessas-lista">
+<div class="promessa-card">
+<div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"Os Estados Unidos bombardearam Cuba"</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>O ataque foi confirmado pelo Pentágono, por Trump e pelo próprio presidente de Cuba. Os alvos foram galpões de um estaleiro naval no Porto de Havana.</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-ok">Verdadeiro</span></p></div>
+</div>
+<div class="promessa-card">
+<div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"Cuba tinha drones de ataque que ameaçavam os Estados Unidos"</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>É a justificativa do governo americano. Trump divulgou fotos de equipamentos que, segundo ele, são drones cubanos, mas não houve verificação independente. Em maio, o site Axios publicou, com base em informações sigilosas dos EUA, que Cuba tinha comprado mais de 300 drones militares da Rússia e do Irã, mas que um ataque não era iminente. Em 24 de dezembro, o Wall Street Journal publicou que autoridades americanas avaliavam que Cuba tinha poucos drones e que não havia sinal claro de intenção de usá-los contra os EUA. Cuba nega ter armas ofensivas.</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-ressalva">Sem prova independente</span></p></div>
+</div>
+<div class="promessa-card">
+<div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"É o primeiro ataque dos EUA contra Cuba na história"</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Os EUA já intervieram militarmente em Cuba antes, como na guerra de 1898. Em 1961, apoiaram a invasão da Baía dos Porcos, feita por exilados cubanos treinados pela CIA. A AP e a Al Jazeera descrevem o ataque de hoje como o mais direto desde 1961.</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-parcial">Impreciso: o mais direto desde 1961</span></p></div>
+</div>
+<div class="promessa-card">
+<div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"O ataque deixou muitos mortos"</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>O governo cubano informou uma pessoa ferida, sem dizer a gravidade. Nenhum dos dois governos informou mortes até a publicação deste artigo.</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-nao">Sem registro de mortes até agora</span></p></div>
+</div>
+<div class="promessa-card">
+<div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"Os Estados Unidos vão invadir Cuba"</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Autoridades americanas disseram à CBS que a operação foi limitada e que não há novos ataques planejados. Trump disse que não houve tropas em terra e que não busca novos ataques. Ao mesmo tempo, ameaçou uma resposta mais forte se Cuba retaliar e disse que o governo cubano não deveria continuar de pé.</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-neutro">Não há anúncio de invasão</span></p></div>
+</div>
+<div class="promessa-card">
+<div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"O Congresso americano autorizou o ataque"</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Não houve votação nem declaração de guerra. Os republicanos Mike Lee, Rand Paul e Thomas Massie questionaram a falta de autorização. Em abril, os republicanos do Senado tinham barrado, numa votação de procedimento por 51 a 47, uma resolução que exigiria essa autorização para ações contra Cuba.</p></div>
+<div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-nao">Falso</span></p></div>
+</div>
+</div>
+
+## Como se chegou até aqui
+
+- **1898:** os EUA entram na guerra de independência de Cuba contra a Espanha. Depois da guerra, mantêm forte influência sobre a ilha e a base de Guantánamo, que existe até hoje.
+- **Janeiro de 1959:** a Revolução Cubana derruba o ditador Fulgencio Batista, que tinha apoio americano. Fidel Castro assume o poder.
+- **Janeiro de 1961:** os dois países rompem relações diplomáticas pela primeira vez.
+- **Abril de 1961:** exilados cubanos treinados pela CIA invadem a Baía dos Porcos. A invasão fracassa.
+- **1962:** começa o embargo comercial americano. Em outubro, na Crise dos Mísseis, a União Soviética retira seus mísseis nucleares da ilha, e os EUA se comprometem a não invadir Cuba.
+- **2015:** os dois países retomam as relações e reabrem as embaixadas, no governo de Barack Obama.
+- **3 de janeiro de 2026:** os EUA capturam Nicolás Maduro em Caracas. **32 militares cubanos** morrem na operação, segundo o governo cubano.
+- **Depois da captura de Maduro:** a Venezuela suspende o envio de petróleo a Cuba, e os EUA passam a interceptar navios com combustível para a ilha. O México também suspende seus envios, ao menos temporariamente. Apagões em todo o país se tornam frequentes.
+- **25 de fevereiro de 2026:** a guarda costeira cubana mata quatro pessoas de uma lancha registrada nos EUA. Havana diz que o grupo estava armado e tentava se infiltrar na ilha.
+- **28 de abril de 2026:** os republicanos do Senado americano barram, por 51 a 47, a resolução que limitaria ações militares contra Cuba.
+- **17 de maio de 2026:** o Axios publica que Cuba teria comprado mais de 300 drones militares. Cuba nega ser uma ameaça.
+- **20 de maio de 2026:** os EUA divulgam a acusação criminal contra o ex-presidente Raúl Castro pela derrubada de dois aviões civis de um grupo de exilados cubanos, em 1996. Na mesma semana, o porta-aviões **Nimitz** chega ao Caribe.
+- **13 de dezembro de 2026:** Trump diz que os EUA não tratariam com leveza a fabricação de armas ou drones por Cuba.
+- **22 de dezembro de 2026:** o New York Times informa que os EUA intensificaram o planejamento de ataques a Cuba, incluindo a frota de drones.
+- **23 de dezembro de 2026:** os EUA confirmam exercícios militares perto de Cuba. O Itamaraty repudia a possibilidade de uso da força.
+- **27 de dezembro de 2026:** a Comunidade do Caribe (Caricom) se oferece para mediar uma conversa entre os dois países.
+- **28 de dezembro de 2026:** os EUA atacam Havana. Horas depois, Cuba rompe relações diplomáticas.
+
+## A reação no mundo
+
+- **Condenaram:** o **México**, cuja presidente, Claudia Sheinbaum, escreveu que "a força não pode substituir o direito"; a **França**, cujo presidente, Emmanuel Macron, disse que a ação violou o direito internacional e pediu contenção aos EUA, mas também pediu ao governo cubano que ouça o desejo de liberdade do seu povo; a **Rússia**, que falou em agressão sem provocação; a **China**, que condenou o ataque com veemência; a **África do Sul**, que pediu uma ação da ONU; e o **Irã**, que chamou o ataque de ilegal.
+- **Apoiaram:** o presidente da **Argentina**, Javier Milei, que classificou a ação como "excelente", e o da **Colômbia**, Abelardo De La Espriella, que aplaudiu a ação militar.
+- **Cautela:** o **Reino Unido** disse estar preocupado e defendeu o respeito ao direito internacional. O governo da **Alemanha** disse que ainda não tem informação suficiente para avaliar se a ação foi justificada.
+- **Na ONU:** Cuba pediu uma reunião de emergência do Conselho de Segurança. Os EUA são membro permanente e podem vetar resoluções. Até o fechamento deste texto, não havia reunião marcada.
+
+## A reação no Brasil
+
+**O governo**
+
+O Itamaraty publicou nota na manhã de 28 de dezembro. Os principais pontos:
+
+- condena o ataque "nos mais veementes termos" e diz que ele viola o direito internacional e a Carta da ONU;
+- pede o fim imediato das hostilidades e uma solução por meio do diálogo;
+- diz estar preocupado com as consequências humanitárias;
+- cobra o fim do embargo americano, que chama de bloqueio ilegal.
+
+No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o possível uso da força. Nesta segunda-feira, segundo a CNN Brasil, o presidente Lula se reuniu com assessores para tratar do ataque, e o governo avalia pedir uma reunião de emergência do Conselho de Segurança da ONU. Não encontramos declaração pessoal de Lula sobre o ataque até o fechamento deste texto.
+
+**Entre os políticos brasileiros**, segundo a CNN Brasil:
+
+| Quem critica o ataque | Quem apoia o ataque |
+|---|---|
+| **Edinho Silva**, presidente do PT: chamou o ataque de criminoso e disse que ele fere o direito internacional | **Sóstenes Cavalcante** (PL-RJ), líder do PL na Câmara: disse que a ajuda de fora pode ajudar a libertar e democratizar Cuba |
+| **Paulo Pimenta** (PT-RS), líder do governo na Câmara: disse que o objetivo dos EUA é a dominação econômica e territorial | **Sanderson** (PL-RS), vice-líder da oposição: disse que os cubanos serão libertados de um regime que chamou de totalitário e corrupto |
+| **Sâmia Bomfim** (PSOL-SP): chamou o ataque de violação da soberania do povo cubano | **Carlos Jordy** (PL-RJ), vice-líder da oposição: chamou o ataque de primeiro passo para acabar com décadas de tirania |
+
+## Os dois lados do debate
+
+**Quem apoia o ataque**
+
+- Diz que Cuba montava drones de ataque a cerca de 150 quilômetros da Flórida e que os EUA tinham o direito de se defender antes de serem atacados. Cita as informações publicadas em maio sobre a compra de mais de 300 drones.
+- Afirma que o governo cubano é uma ditadura de partido único há mais de 60 anos, que prende opositores e não permite eleições livres.
+- Afirma que o ataque mirou o governo, e não a população. O deputado americano Carlos Gimenez, nascido em Cuba, disse apoiar a ação "150%" e chamou o regime cubano de ameaça permanente aos EUA.
+- Aponta que cubanos exilados em Miami comemoraram a notícia nas ruas.
+
+**Quem critica o ataque**
+
+- Diz que um país não pode bombardear outro sem autorização da ONU ou sem estar sendo atacado, e que isso viola a Carta da ONU.
+- Afirma que os EUA não mostraram prova de uma ameaça imediata. Cita a avaliação de autoridades americanas, publicada em dezembro, de que Cuba tinha poucos drones.
+- Lembra que o ataque não teve aprovação do Congresso americano. A deputada democrata Pramila Jayapal chamou a ação de "escalada ilegal e perigosa".
+- Alerta que o ataque pode piorar a crise humanitária na ilha, que já sofre com apagões e falta de combustível, e provocar uma guerra maior.
+
+## Onde as versões não batem
+
+- **O que foi atingido.** Os EUA falam em galpões de drones num estaleiro naval militar. Cuba fala em uma instalação do sistema empresarial das Forças Armadas e nega que houvesse armas ofensivas no local.
+- **Se houve aviso e conversa.** Trump disse que os EUA avisaram os líderes cubanos antes do ataque e que eles querem conversar. O ministro cubano Bruno Rodríguez negou qualquer contato antes, durante ou depois.
+- **De onde os caças atacaram.** A CBS informou que eles dispararam de fora do espaço aéreo cubano. Trump disse à Fox News que os aviões passaram sobre a ilha.
+- **Quais aviões participaram.** O secretário de Defesa citou caças **F-35**. O site brasileiro Força Aérea publicou que também participaram caças **F-15E**. O site não informa a fonte, e o Pentágono não confirmou.
+- **O nome da pressão sobre o combustível.** A AP e a Reuters chamam de **bloqueio do petróleo**. A CBS descreve como interceptação de cargas de combustível. O Itamaraty usa "bloqueio" para se referir ao embargo comercial, que existe desde 1962.
+
+## O que ainda não se sabe
+
+- **Quantos drones havia e o que eles podiam fazer.** Não há verificação independente das fotos divulgadas por Trump nem do que estava nos galpões.
+- **O estado da pessoa ferida.** O governo cubano não informou a gravidade.
+- **Se Cuba vai responder militarmente.** Até agora, a resposta foi o rompimento das relações. Díaz-Canel disse que as Forças Armadas estão prontas para reagir a uma nova agressão.
+- **Quando os diplomatas americanos terão de sair.** O prazo não foi informado.
+- **Se haverá novos ataques.** As autoridades americanas falam em operação limitada, mas Trump deixou a porta aberta.
+- **O que o Congresso americano vai fazer.** Os democratas assumem o controle da Câmara e do Senado em janeiro, e já tentaram limitar ações militares contra Cuba neste ano.
+- **O que a ONU vai fazer.** Cuba, Rússia e África do Sul pediram que o Conselho de Segurança trate do caso.
+
+## Como ler
+
+- **Diferencie o que foi confirmado do que foi afirmado.** O ataque está confirmado pelos dois lados. O que havia nos galpões e o tamanho da ameaça são, por enquanto, afirmações do governo americano, negadas por Cuba.
+- **Desconfie de números de mortos sem fonte.** Até agora, o único dado oficial é de uma pessoa ferida.
+- **Veja de onde vem cada imagem.** Em casos assim, é comum circularem vídeos antigos ou de outros conflitos como se fossem novos.
+- **Separe o fato da opinião.** Criticar o governo cubano e criticar o ataque não são posições que se excluem. O presidente da França, por exemplo, condenou o ataque e, ao mesmo tempo, pediu ao governo cubano que ouça o desejo de liberdade do seu povo.
+
+## Perguntas para pensar
+
+- Um país pode atacar outro para impedir uma ameaça que ainda não aconteceu? Quem deveria decidir isso?
+- Que tipo de prova você esperaria ver antes de aceitar a justificativa de um ataque militar?
+- O presidente dos EUA deveria precisar da aprovação do Congresso para uma ação como esta?
+- Sanções e bloqueios econômicos pressionam mais o governo ou a população de um país?
+
+## Fatos Relevantes
+
+- O ataque aconteceu por volta das 4h (horário de Brasília) de 28 de dezembro de 2026, no Porto de Havana.
+- Foi feito por caças F-35, segundo o secretário de Defesa dos EUA, Pete Hegseth.
+- Segundo autoridades americanas, foram atingidos quatro galpões que guardariam drones.
+- Cuba informou uma pessoa ferida. Nenhum dos dois governos informou mortes.
+- Cuba rompeu relações diplomáticas com os EUA horas depois do ataque.
+- Os EUA dizem que a operação foi limitada, e Trump disse que não busca novos ataques.
+- O Congresso americano não autorizou o ataque.
+- O Itamaraty condenou o ataque e pediu o fim das hostilidades.
+- A AP e a Al Jazeera descrevem a ação como o confronto mais direto entre EUA e Cuba desde a Baía dos Porcos, em 1961.
+
+## Fontes consultadas para este artigo
+
+- CBS News, "U.S. military launches strikes against Cuba following weeks of anticipated action" (28 de dezembro de 2026)
+- AP, via PBS NewsHour, "Trump says U.S. has launched strikes on Cuba after months of rising tensions" (28 de dezembro de 2026)
+- Al Jazeera, "US launches strike against Cuba, Trump says" (28 de dezembro de 2026)
+- Reuters, via Yahoo News, "US attack on Cuba divides Washington's allies" (28 de dezembro de 2026)
+- Exame, SBT News, Jornal Opção, Diário de Notícias e 24 Notícias, sobre o rompimento das relações diplomáticas (28 de dezembro de 2026)
+- The Wall Street Journal, via InvestNews e CNN Brasil, entrevista de Trump sobre o ataque (28 de dezembro de 2026)
+- The Wall Street Journal, via To Vima, "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution" (24 de dezembro de 2026)
+- Axios, "Exclusive: U.S. eyes attack-drone threat from Cuba" (17 de maio de 2026)
+- El Tiempo, "Minuto a minuto" do ataque (28 de dezembro de 2026)
+- MS NOW, WSPA e Il Sole 24 Ore, sobre as declarações de Trump (28 de dezembro de 2026)
+- Agência Brasil e Buenos Aires Herald, sobre a reação de outros países (28 de dezembro de 2026)
+- CNN Brasil, "Brasil avalia pedir reunião de emergência do Conselho de Segurança da ONU sobre ataques a Cuba" (28 de dezembro de 2026)
+- Unbiased Headlines, sobre a divisão no Congresso americano (28 de dezembro de 2026)
+- Departamento de Justiça dos EUA, sobre a acusação contra Raúl Castro (20 de maio de 2026)
+- ABC News (Austrália), cobertura ao vivo do ataque (28 de dezembro de 2026)
+- Common Dreams, sobre as reações internacionais (28 de dezembro de 2026)
+- Fox News, NBC News e Local 10, sobre as reações de parlamentares americanos (28 de dezembro de 2026)
+- Infobae, Excélsior e eldiario, sobre as declarações de Miguel Díaz-Canel (28 de dezembro de 2026)
+- Gazeta do Povo e Jovem Pan, sobre a nota do Itamaraty (28 de dezembro de 2026)
+- CNN Brasil, "Presidente do PT critica ataques dos EUA a Cuba, e líder do PL na Câmara fala em 'libertação'; veja repercussão" (28 de dezembro de 2026)
+- Força Aérea, "EUA atacam Cuba" (28 de dezembro de 2026)
+- PBS NewsHour e CBS News, sobre a votação da resolução de poderes de guerra no Senado (28 de abril de 2026)
+- The New York Times, via Rio Times e Anadolu, sobre o planejamento de ataques (22 a 24 de dezembro de 2026)
+- CNN en Español, sobre os 32 militares cubanos mortos em Caracas (janeiro de 2026)
+- NPR e AP, sobre a suspensão do envio de petróleo do México a Cuba (janeiro de 2026)
+- Expansión, sobre o confronto com a lancha registrada nos EUA (fevereiro de 2026)
+- CNN Brasil, "Cuba sob pressão: relembre as intervenções dos EUA na ilha desde 1898"
+
+Veja também: [Eleições nos Estados Unidos 2026: democratas retomam a Câmara e o Senado](/blog/eleicoes-estados-unidos-2026-midterms), [Como identificar fake news políticas](/blog/fake-news-politicas) e [Afeganistão, Talibã e o nome "Bibi"](/blog/afeganistao-taliba-mulheres-bibi).
