@@ -11,7 +11,7 @@ Na madrugada desta segunda-feira, **28 de dezembro de 2026**, os **Estados Unido
 
 Veículos como a agência AP e a rede Al Jazeera descrevem a ação como o confronto militar mais direto entre os dois países desde a invasão da **Baía dos Porcos, em 1961**.
 
-Este artigo separa o que está confirmado do que cada lado afirma. Ele **não defende nem ataca nenhum dos dois governos**. Como o caso está em andamento, os fatos podem mudar. Tudo aqui reflete o que foi publicado até a **0h30 de 29 de dezembro de 2026** (horário de Brasília). O texto foi atualizado para incluir a entrevista coletiva de Trump, a carta de Lula e a reunião marcada na ONU.
+Este artigo separa o que está confirmado do que cada lado afirma. Ele **não defende nem ataca nenhum dos dois governos**. Como o caso está em andamento, os fatos podem mudar. Tudo aqui reflete o que foi publicado até a **1h de 29 de dezembro de 2026** (horário de Brasília). O texto foi atualizado para incluir a entrevista coletiva de Trump, a carta de Lula, a reunião marcada na ONU e as fotos dos drones.
 
 ## Resumo rápido
 
@@ -54,6 +54,31 @@ Estes pontos foram confirmados pelos dois governos ou por várias agências de n
 - **Bruno Rodríguez**, ministro das Relações Exteriores, disse que **não havia armas ofensivas** no local atingido. Ele negou qualquer conversa com os EUA antes, durante ou depois do ataque e afirmou que os líderes cubanos ficarão no país.
 - Na tarde do dia 28, Díaz-Canel liderou uma marcha de milhares de pessoas em frente à embaixada dos EUA em Havana. Ele voltou a negar que haja conversas com Washington, disse que nenhuma ação estrangeira levará Cuba a fazer concessões e afirmou que o país aceita um entendimento, mas não sob ameaça.
 
+## As fotos dos drones: o que elas mostram e o que não provam
+
+Minutos antes de anunciar o ataque, Trump publicou **dez fotos** na rede Truth Social. Segundo ele, são armas do programa de drones de Cuba. O Pentágono publicou no seu site oficial as duas fotos abaixo.
+
+![Drone laranja com faixas brancas, de asas longas, apoiado em um suporte dentro de uma oficina](../../assets/cuba-foto-drone-laranja.jpg)
+
+*Drone aéreo que, segundo o governo dos EUA, foi alvo do ataque. A origem não foi verificada de forma independente. Foto: Comando Sul dos EUA, divulgação.*
+
+![Equipamento cinza, comprido e em forma de torpedo, sobre um reboque dentro de um galpão](../../assets/cuba-foto-veiculo-submarino.jpg)
+
+*Equipamento que o governo dos EUA descreve como um veículo submarino não tripulado de Cuba. A origem não foi verificada de forma independente. Foto: Comando Sul dos EUA, divulgação.*
+
+**O que as fotos mostram:** drones pequenos com asas, cascos de barcos pequenos e um equipamento comprido, parecido com um torpedo. Só as duas imagens aéreas trazem o nome do estaleiro de Havana. As outras não informam data nem lugar.
+
+**O que as fotos não provam:** a que distância os drones chegam, se levavam explosivos, se estavam prontos para uso e onde foram fotografados. Até agora, nenhum especialista independente confirmou o modelo nem a origem dos equipamentos.
+
+**O que dizem os especialistas**
+
+- **Quem vê pouca ameaça:** Fabian Hoffmann, do Instituto Norueguês de Estudos de Defesa, disse ao New York Times que os drones das fotos são pequenos e têm alcance limitado. Jeffrey Lewis, do Foreign Policy Research Institute, disse que eles são "coisa de criança". Sete pesquisadores ouvidos pela NBC News também viram pouca ameaça aos EUA.
+- **Quem vê risco:** Gil Guerra, do Hudson Institute, disse que mesmo programas simples podem evoluir rápido. Rafael Ch, da consultoria Signum Global Advisors, disse que um único ataque bem-sucedido em território americano já teria grande impacto. Shashank Joshi, da revista The Economist, avaliou que os drones poderiam ameaçar a base americana de Guantánamo, que fica em Cuba, mas não a Flórida.
+- **O que diz Trump:** que as armas eram muito sofisticadas e que existem outras imagens que não serão divulgadas.
+- **O que diz Cuba:** que não tem armas ofensivas.
+
+*O uso destas imagens não significa apoio do governo dos Estados Unidos a este site.*
+
 ## As alegações que circulam, uma por uma
 
 <div class="promessas-lista">
@@ -64,7 +89,7 @@ Estes pontos foram confirmados pelos dois governos ou por várias agências de n
 </div>
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"Cuba tinha drones de ataque que ameaçavam os Estados Unidos"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>É a justificativa do governo americano. Trump divulgou fotos de equipamentos que, segundo ele, são drones cubanos, mas não houve verificação independente. Em maio, o site Axios publicou, com base em informações sigilosas dos EUA, que Cuba tinha comprado mais de 300 drones militares da Rússia e do Irã, mas que um ataque não era iminente. Em 24 de dezembro, o Wall Street Journal publicou que autoridades americanas avaliavam que Cuba tinha poucos drones e que não havia sinal claro de intenção de usá-los contra os EUA. Cuba nega ter armas ofensivas.</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>É a justificativa do governo americano. Trump divulgou fotos de equipamentos que, segundo ele, são drones cubanos, mas não houve verificação independente. Vários especialistas que analisaram as fotos viram pouca ameaça aos EUA, e outros apontaram riscos. Em maio, o site Axios publicou, com base em informações sigilosas dos EUA, que Cuba tinha comprado mais de 300 drones militares da Rússia e do Irã, mas que um ataque não era iminente. Em 24 de dezembro, o Wall Street Journal publicou que autoridades americanas avaliavam que Cuba tinha poucos drones e que não havia sinal claro de intenção de usá-los contra os EUA. Cuba nega ter armas ofensivas.</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-ressalva">Sem prova independente</span></p></div>
 </div>
 <div class="promessa-card">
@@ -208,6 +233,8 @@ No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o p
 - Exame, SBT News, Jornal Opção, Diário de Notícias e 24 Notícias, sobre o rompimento das relações diplomáticas (28 de dezembro de 2026)
 - Transcrição da entrevista coletiva de Trump em Mar-a-Lago, por The Singju Post e C-SPAN (28 de dezembro de 2026)
 - CartaCapital, Gazeta do Povo, InvestNews e Times Brasil, sobre a entrevista coletiva (28 de dezembro de 2026)
+- Departamento de Guerra dos EUA (Pentágono), "Trump: Precision Strike 'Successful' Against Cuban Drone Threat", com as fotos (28 de dezembro de 2026)
+- ABC News, NBC News, The New York Times (via Seattle Times), Newser, InfoMoney, Clash Report e Digital Nexus, sobre as fotos dos drones (28 de dezembro de 2026)
 - Agência Brasil, SBT News e O Liberal, sobre a carta de Lula (28 de dezembro de 2026)
 - Il Sole 24 Ore e MS NOW, sobre a reunião do Conselho de Segurança e a reação no Congresso americano (28 de dezembro de 2026)
 - EFE, via Infobae, e El Dínamo, sobre a marcha em Havana (28 de dezembro de 2026)
