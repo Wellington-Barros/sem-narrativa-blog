@@ -2,6 +2,7 @@
 title: 'Os EUA atacaram Cuba, e Cuba rompeu relações: o que se sabe, o que cada lado diz e como se chegou até aqui'
 description: 'Na madrugada de 28 de dezembro de 2026, caças dos Estados Unidos bombardearam um estaleiro naval em Havana. Horas depois, Cuba rompeu relações diplomáticas com os EUA. Veja o que está confirmado, o que cada governo afirma, o que falta verificar, a reação do mundo e do Brasil e a linha do tempo da crise.'
 pubDate: 'Dec 28 2026'
+updatedDate: 'Dec 29 2026'
 category: 'Fato ou Narrativa'
 heroImage: '../../assets/capa-eua-atacam-cuba.jpg'
 ---
@@ -10,7 +11,7 @@ Na madrugada desta segunda-feira, **28 de dezembro de 2026**, os **Estados Unido
 
 Veículos como a agência AP e a rede Al Jazeera descrevem a ação como o confronto militar mais direto entre os dois países desde a invasão da **Baía dos Porcos, em 1961**.
 
-Este artigo separa o que está confirmado do que cada lado afirma. Ele **não defende nem ataca nenhum dos dois governos**. Como o caso está em andamento, os fatos podem mudar. Tudo aqui reflete o que foi publicado até as **13h40 de 28 de dezembro de 2026** (horário de Brasília). O texto foi atualizado nesse horário para incluir a entrevista coletiva de Trump.
+Este artigo separa o que está confirmado do que cada lado afirma. Ele **não defende nem ataca nenhum dos dois governos**. Como o caso está em andamento, os fatos podem mudar. Tudo aqui reflete o que foi publicado até a **0h30 de 29 de dezembro de 2026** (horário de Brasília). O texto foi atualizado para incluir a entrevista coletiva de Trump, a carta de Lula e a reunião marcada na ONU.
 
 ## Resumo rápido
 
@@ -22,7 +23,8 @@ Este artigo separa o que está confirmado do que cada lado afirma. Ele **não de
 - **Novos ataques:** na entrevista coletiva, Trump **não descartou novos ataques**. Ele disse que aceita conversar com Cuba "por um curto período" e que os EUA podem agir de novo se não ficarem satisfeitos. Horas antes, tinha dito ao Wall Street Journal que não buscava novos ataques.
 - **Congresso dos EUA:** o ataque **não teve autorização do Congresso**. Democratas e alguns republicanos questionaram a legalidade. Republicanos da Flórida apoiaram.
 - **O mundo:** México, França, Rússia, China e África do Sul condenaram. Os presidentes da Argentina e da Colômbia apoiaram. Reino Unido e Alemanha foram cautelosos.
-- **O Brasil:** o Itamaraty condenou o ataque "nos mais veementes termos". No Congresso brasileiro, deputados do PT e do PSOL criticaram, e deputados do PL apoiaram.
+- **A ONU:** o Conselho de Segurança marcou uma reunião de emergência para **29 de dezembro**, a pedido da Rússia e da China.
+- **O Brasil:** o Itamaraty condenou o ataque "nos mais veementes termos", e o presidente **Lula** chamou as ações militares de "inaceitáveis" em carta aberta. No Congresso brasileiro, deputados do PT e do PSOL criticaram, e deputados do PL apoiaram.
 
 ## O que está confirmado
 
@@ -34,7 +36,7 @@ Estes pontos foram confirmados pelos dois governos ou por várias agências de n
 - **Tropas em terra:** Trump disse ao New York Times que **não houve** soldados em solo cubano.
 - **Danos:** Díaz-Canel confirmou danos na instalação, um incêndio que os bombeiros apagaram e **uma pessoa ferida**.
 - **Relações diplomáticas:** Cuba anunciou o rompimento e a suspensão dos voos que levavam de volta migrantes cubanos que estavam nos EUA.
-- **Voos:** a agência de aviação dos EUA, a FAA, proibiu companhias americanas de voar no espaço aéreo cubano da madrugada até a tarde, por causa da atividade militar.
+- **Voos:** a agência de aviação dos EUA, a FAA, proibiu companhias americanas de voar no espaço aéreo cubano até a manhã de 29 de dezembro, segundo a Reuters, por causa da atividade militar.
 
 ## O que cada governo diz
 
@@ -50,6 +52,7 @@ Estes pontos foram confirmados pelos dois governos ou por várias agências de n
 - **Miguel Díaz-Canel** chamou a ação de "um ataque limitado, mas totalmente injustificado" e disse que o pretexto americano é falso. Ele afirmou que Cuba **não comprou nem desenvolveu armas ofensivas** e que as Forças Armadas estão prontas para responder a qualquer nova agressão.
 - O **Ministério das Comunicações** de Cuba disse que o ataque viola o direito internacional e exigiu respeito à soberania do país.
 - **Bruno Rodríguez**, ministro das Relações Exteriores, disse que **não havia armas ofensivas** no local atingido. Ele negou qualquer conversa com os EUA antes, durante ou depois do ataque e afirmou que os líderes cubanos ficarão no país.
+- Na tarde do dia 28, Díaz-Canel liderou uma marcha de milhares de pessoas em frente à embaixada dos EUA em Havana. Ele voltou a negar que haja conversas com Washington, disse que nenhuma ação estrangeira levará Cuba a fazer concessões e afirmou que o país aceita um entendimento, mas não sob ameaça.
 
 ## As alegações que circulam, uma por uma
 
@@ -66,7 +69,7 @@ Estes pontos foram confirmados pelos dois governos ou por várias agências de n
 </div>
 <div class="promessa-card">
 <div class="promessa-bloco"><span class="promessa-rotulo">Alegação</span><p>"É o primeiro ataque dos EUA contra Cuba na história"</p></div>
-<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Os EUA já intervieram militarmente em Cuba antes, como na guerra de 1898. Em 1961, apoiaram a invasão da Baía dos Porcos, feita por exilados cubanos treinados pela CIA. A AP e a Al Jazeera descrevem o ataque de hoje como o mais direto desde 1961.</p></div>
+<div class="promessa-bloco"><span class="promessa-rotulo">O que os fatos mostram</span><p>Os EUA já intervieram militarmente em Cuba antes, como na guerra de 1898. Em 1961, apoiaram a invasão da Baía dos Porcos, feita por exilados cubanos treinados pela CIA. A AP e a Al Jazeera descrevem o ataque de 28 de dezembro como o mais direto desde 1961.</p></div>
 <div class="promessa-bloco promessa-situacao"><span class="promessa-rotulo">Selo</span><p><span class="selo selo-parcial">Impreciso: o mais direto desde 1961</span></p></div>
 </div>
 <div class="promessa-card">
@@ -104,14 +107,14 @@ Estes pontos foram confirmados pelos dois governos ou por várias agências de n
 - **22 de dezembro de 2026:** o New York Times informa que os EUA intensificaram o planejamento de ataques a Cuba, incluindo a frota de drones.
 - **23 de dezembro de 2026:** os EUA confirmam exercícios militares perto de Cuba. O Itamaraty repudia a possibilidade de uso da força.
 - **27 de dezembro de 2026:** a Comunidade do Caribe (Caricom) se oferece para mediar uma conversa entre os dois países.
-- **28 de dezembro de 2026:** os EUA atacam Havana. Horas depois, Cuba rompe relações diplomáticas, e Trump diz que não descarta novas ações.
+- **28 de dezembro de 2026:** os EUA atacam Havana. Horas depois, Cuba rompe relações diplomáticas, e Trump diz que não descarta novas ações. À noite, Lula divulga uma carta aberta ao Conselho de Segurança da ONU.
 
 ## A reação no mundo
 
 - **Condenaram:** o **México**, cuja presidente, Claudia Sheinbaum, escreveu que "a força não pode substituir o direito"; a **França**, cujo presidente, Emmanuel Macron, disse que a ação violou o direito internacional e pediu contenção aos EUA, mas também pediu ao governo cubano que ouça o desejo de liberdade do seu povo; a **Rússia**, que falou em agressão sem provocação; a **China**, que condenou o ataque com veemência; a **África do Sul**, que pediu uma ação da ONU; e o **Irã**, que chamou o ataque de ilegal.
 - **Apoiaram:** o presidente da **Argentina**, Javier Milei, que classificou a ação como "excelente", e o da **Colômbia**, Abelardo De La Espriella, que aplaudiu a ação militar.
 - **Cautela:** o **Reino Unido** disse estar preocupado e defendeu o respeito ao direito internacional. O governo da **Alemanha** disse que ainda não tem informação suficiente para avaliar se a ação foi justificada.
-- **Na ONU:** Cuba pediu uma reunião de emergência do Conselho de Segurança. Os EUA são membro permanente e podem vetar resoluções. Até o fechamento deste texto, não havia reunião marcada.
+- **Na ONU:** Cuba pediu uma reunião de emergência do Conselho de Segurança. O encontro foi marcado para 29 de dezembro, a pedido da Rússia e da China. Os EUA são membro permanente e podem vetar resoluções.
 
 ## A reação no Brasil
 
@@ -124,7 +127,7 @@ O Itamaraty publicou nota na manhã de 28 de dezembro. Os principais pontos:
 - diz estar preocupado com as consequências humanitárias;
 - cobra o fim do embargo americano, que chama de bloqueio ilegal.
 
-No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o possível uso da força. Nesta segunda-feira, segundo a CNN Brasil, o presidente Lula se reuniu com assessores para tratar do ataque, e o governo avalia pedir uma reunião de emergência do Conselho de Segurança da ONU. Não encontramos declaração pessoal de Lula sobre o ataque até o fechamento deste texto.
+No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o possível uso da força. Na noite de 28 de dezembro, o presidente **Lula** divulgou uma carta aberta aos membros permanentes do Conselho de Segurança da ONU. Ele chamou as ações militares dos EUA de "inaceitáveis", pediu uma reunião urgente, criticou o embargo a Cuba e o uso abusivo do poder de veto. O Brasil não ocupa uma cadeira no Conselho e pediu para participar da reunião sem direito a voto.
 
 **Entre os políticos brasileiros**, segundo a CNN Brasil:
 
@@ -156,7 +159,7 @@ No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o p
 - **Se houve aviso e conversa.** Trump disse que os EUA avisaram os líderes cubanos antes do ataque e que eles querem conversar. O ministro cubano Bruno Rodríguez negou qualquer contato antes, durante ou depois.
 - **De onde os caças atacaram.** A CBS informou que eles dispararam de fora do espaço aéreo cubano. Trump disse à Fox News que os aviões passaram sobre a ilha.
 - **Quais aviões participaram.** O secretário de Defesa citou caças **F-35**. O site brasileiro Força Aérea publicou que também participaram caças **F-15E**. Segundo o general Dan Caine, só os F-35 lançaram bombas. Os F-15E e os aviões A-10 estavam na região, prontos para agir se Cuba reagisse.
-- **Se o Congresso foi avisado.** Trump disse que o governo informou o Congresso. O líder dos democratas no Senado, Chuck Schumer, disse que o Congresso não foi consultado. Avisar não é o mesmo que pedir autorização, e não houve votação.
+- **Se o Congresso foi avisado.** Trump disse que o governo informou o Congresso. O líder dos democratas no Senado, Chuck Schumer, disse que o Congresso não foi consultado. Avisar não é o mesmo que pedir autorização, e não houve votação. Na tarde do dia 28, Rubio e outras autoridades se reuniram com líderes dos dois partidos no Congresso. Schumer disse que Rubio não apontou uma ameaça imediata.
 - **O nome da pressão sobre o combustível.** A AP e a Reuters chamam de **bloqueio do petróleo**. A CBS descreve como interceptação de cargas de combustível. O Itamaraty usa "bloqueio" para se referir ao embargo comercial, que existe desde 1962.
 
 ## O que ainda não se sabe
@@ -164,10 +167,10 @@ No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o p
 - **Quantos drones havia e o que eles podiam fazer.** Não há verificação independente das fotos divulgadas por Trump nem do que estava nos galpões.
 - **O estado da pessoa ferida.** O governo cubano não informou a gravidade.
 - **Se Cuba vai responder militarmente.** Até agora, a resposta foi o rompimento das relações. Díaz-Canel disse que as Forças Armadas estão prontas para reagir a uma nova agressão.
-- **Quando os diplomatas americanos terão de sair.** O ministro cubano disse que haverá um prazo que não poderá ser adiado, mas não informou qual.
-- **Se haverá novos ataques.** Trump disse que não trabalha com prazos e que vai esperar o resultado das conversas. Ele afirma que o secretário Marco Rubio falará com líderes cubanos hoje e amanhã. Cuba nega que haja conversas.
-- **O que o Congresso americano vai fazer.** Os democratas assumem o controle da Câmara e do Senado em janeiro, e já tentaram limitar ações militares contra Cuba neste ano.
-- **O que a ONU vai fazer.** Cuba, Rússia e África do Sul pediram que o Conselho de Segurança trate do caso.
+- **Quando os diplomatas americanos terão de sair.** O ministro cubano disse que haverá um prazo que não poderá ser adiado, mas não informou qual. Segundo a NBC News, os funcionários da embaixada não estavam sendo retirados.
+- **Se haverá novos ataques.** Trump disse que não trabalha com prazos e que vai esperar o resultado das conversas. Ele afirma que o secretário Marco Rubio falaria com líderes cubanos nos dias 28 e 29. Cuba nega que haja conversas.
+- **O que o Congresso americano vai fazer.** Os democratas assumem o controle da Câmara e do Senado em janeiro, e já tentaram limitar ações militares contra Cuba neste ano. O líder democrata na Câmara, Hakeem Jeffries, disse que os deputados votarão na próxima semana uma resolução para encerrar as ações militares contra Cuba. Schumer disse que os democratas apresentarão uma medida parecida no Senado.
+- **O que a ONU vai fazer.** O Conselho de Segurança se reúne em 29 de dezembro, mas os EUA podem vetar qualquer resolução.
 
 ## Como ler
 
@@ -192,7 +195,8 @@ No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o p
 - Cuba rompeu relações diplomáticas com os EUA horas depois do ataque.
 - Trump não descartou novos ataques e disse que aceita conversar com Cuba por um curto período.
 - O Congresso americano não autorizou o ataque.
-- O Itamaraty condenou o ataque e pediu o fim das hostilidades.
+- O Itamaraty condenou o ataque e pediu o fim das hostilidades. Lula chamou as ações militares de "inaceitáveis".
+- O Conselho de Segurança da ONU marcou reunião sobre o caso para 29 de dezembro.
 - A AP e a Al Jazeera descrevem a ação como o confronto mais direto entre EUA e Cuba desde a Baía dos Porcos, em 1961.
 
 ## Fontes consultadas para este artigo
@@ -204,6 +208,10 @@ No dia 23, o Itamaraty já tinha repudiado as declarações americanas sobre o p
 - Exame, SBT News, Jornal Opção, Diário de Notícias e 24 Notícias, sobre o rompimento das relações diplomáticas (28 de dezembro de 2026)
 - Transcrição da entrevista coletiva de Trump em Mar-a-Lago, por The Singju Post e C-SPAN (28 de dezembro de 2026)
 - CartaCapital, Gazeta do Povo, InvestNews e Times Brasil, sobre a entrevista coletiva (28 de dezembro de 2026)
+- Agência Brasil, SBT News e O Liberal, sobre a carta de Lula (28 de dezembro de 2026)
+- Il Sole 24 Ore e MS NOW, sobre a reunião do Conselho de Segurança e a reação no Congresso americano (28 de dezembro de 2026)
+- EFE, via Infobae, e El Dínamo, sobre a marcha em Havana (28 de dezembro de 2026)
+- NBC News e Reuters, via Yahoo News, sobre a embaixada e a reunião com o Congresso (28 de dezembro de 2026)
 - The Wall Street Journal, via InvestNews e CNN Brasil, entrevista de Trump sobre o ataque (28 de dezembro de 2026)
 - The Wall Street Journal, via To Vima, "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution" (24 de dezembro de 2026)
 - Axios, "Exclusive: U.S. eyes attack-drone threat from Cuba" (17 de maio de 2026)
