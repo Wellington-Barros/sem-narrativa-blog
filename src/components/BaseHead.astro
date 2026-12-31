@@ -2,6 +2,7 @@
 // Import the global.css file here so that it is included on
 // all pages through the use of the <BaseHead /> component.
 import '../styles/global.css';
+import '../styles/jornal.css';
 import type { ImageMetadata } from 'astro';
 import FallbackImage from '../assets/capa-sobre.jpg';
 import { SITE_TITLE } from '../consts';
@@ -53,9 +54,9 @@ const articleJsonLd =
 <script is:inline>
 	try {
 		var saved = localStorage.getItem('theme');
-		document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+		document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
 	} catch (e) {
-		document.documentElement.setAttribute('data-theme', 'dark');
+		document.documentElement.setAttribute('data-theme', 'light');
 	}
 </script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
